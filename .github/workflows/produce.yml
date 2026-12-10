@@ -13,6 +13,10 @@ on:
         description: "Subir a YouTube (si no, solo produce y guarda los archivos)"
         type: boolean
         default: false
+      fake_images:
+        description: "Prueba: imágenes falsas, no gasta cuota de Cloudflare (no subir con esto)"
+        type: boolean
+        default: false
       publish_at:
         description: "Programar publicación (UTC, ej. 2026-12-14T17:00:00Z). Vacío = queda privado"
         required: false
@@ -49,6 +53,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          FAKE_IMAGES: ${{ inputs.fake_images }}
           VIDEO: ${{ inputs.video || 'valdivia-1960' }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
           PUBLISH_AT: ${{ github.event_name == 'schedule' && '2026-12-11T17:00:00Z' || inputs.publish_at }}
@@ -58,7 +63,7 @@ jobs:
           if [ -n "$PUBLISH_AT" ]; then args="$args --publish-at $PUBLISH_AT"; fi
           python pipeline/run.py "videos/$VIDEO/video.json" $args
       - name: Guardar imágenes en caché (también si algo falla)
-        if: ${{ always() }}
+        if: ${{ always() && !inputs.fake_images }}
         uses: actions/cache/save@v4
         with:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg

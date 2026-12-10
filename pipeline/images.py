@@ -38,6 +38,13 @@ def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps
     """Genera una imagen; si ya existe en caché no gasta cuota."""
     if out.exists():
         return out
+    if os.environ.get("FAKE_IMAGES") == "true":  # prueba del montaje sin gastar cuota
+        from PIL import Image, ImageDraw
+        h = int(prompt_key(prompt)[:4], 16) % 360
+        im = Image.new("HSV", (width, height), (h * 255 // 360, 160, 140)).convert("RGB")
+        ImageDraw.Draw(im).ellipse((width * 0.35, height * 0.25, width * 0.65, height * 0.75), fill=(220, 60, 40))
+        im.save(out, "JPEG")
+        return out
     use_size = True
     last_err = None
     for attempt in range(4):

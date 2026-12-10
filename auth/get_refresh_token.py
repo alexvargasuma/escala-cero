@@ -11,7 +11,11 @@ import urllib.parse
 import urllib.request
 
 REDIRECT = "http://127.0.0.1:8080"
-SCOPE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube"
+SCOPE = (
+    "https://www.googleapis.com/auth/youtube.upload "
+    "https://www.googleapis.com/auth/youtube "
+    "https://www.googleapis.com/auth/yt-analytics.readonly"
+)
 
 client_id = input("client_id: ").strip()
 client_secret = getpass.getpass("client_secret (no se ve al escribir): ").strip()

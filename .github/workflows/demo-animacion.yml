@@ -7,7 +7,7 @@ on:
         default: "48542060084"
       scenes:
         description: "Escenas de la demo (a-b)"
-        default: "1-9"
+        default: "1-4"
 permissions:
   contents: write
   actions: read

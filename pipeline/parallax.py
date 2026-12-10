@@ -13,7 +13,7 @@ _PIPE = None
 def estimate_depth(image: Path, cache: Path) -> np.ndarray:
     """Devuelve un mapa 0..1 (1 = cerca) con el tamaño de la imagen. Se guarda en caché."""
     if cache.exists():
-        return np.load(cache)
+        return np.nan_to_num(np.load(cache), nan=0.5)
     global _PIPE
     from PIL import Image
     if _PIPE is None:
@@ -25,7 +25,9 @@ def estimate_depth(image: Path, cache: Path) -> np.ndarray:
     lo, hi = np.percentile(d, 2), np.percentile(d, 98)
     d = np.clip((d - lo) / max(hi - lo, 1e-6), 0, 1)
     d = cv2.GaussianBlur(d, (0, 0), 3)  # bordes suaves: menos estiramientos
+    d = np.nan_to_num(d, nan=0.5, posinf=1.0, neginf=0.0)
     np.save(cache, d)
+    print(f"profundidad {image.name}: min {d.min():.2f} max {d.max():.2f} media {d.mean():.2f}")
     return d
 
 
@@ -160,6 +162,8 @@ def render_scene(index: int, image: Path, depth: np.ndarray, duration: float, ou
                     pop = min(lt * FPS / 7, 1.0)
                     fade = min(1.0, (c["dur"] - lt) * FPS / 5)
                     _blend(frame, c["layer"], W // 2, c["y"], 1.25 - 0.25 * pop * (2 - pop), min(pop * 1.5, 1.0) * fade)
+            if f == nfr // 2 and frame.mean() < 3:
+                print(f"AVISO: fotograma casi negro en escena {index + 1}, plano {si} (lateral={lateral:.1f}, cx={cx:.1f}, cy={cy:.1f}, s={s:.3f})")
             proc.stdin.write(frame.tobytes())
             frame_no += 1
     proc.stdin.close()

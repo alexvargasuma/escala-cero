@@ -1,0 +1,49 @@
+name: Demo animación (parallax y sonido)
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Ejecución de la que recuperar las imágenes"
+        default: "48542060084"
+      scenes:
+        description: "Escenas de la demo (a-b)"
+        default: "1-9"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: animacion
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
+      - run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts
+      - uses: actions/download-artifact@v4
+        with:
+          name: valdivia-1960
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Recuperar imágenes (sin gastar cuota)
+        run: |
+          src=$(find original -name video.mp4 | head -1)
+          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg
+      - name: Producir con animación
+        run: python pipeline/run.py videos/valdivia-1960/video_animado.json --skip-thumbs --scenes ${{ inputs.scenes }}
+      - name: Comprimir y guardar
+        run: |
+          rm -rf demo3 && mkdir -p demo3
+          ffmpeg -loglevel error -i build/valdivia-1960/video.mp4 -vf scale=854:480 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 112k demo3/animado_480p.mp4
+          ls -la demo3
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo3
+          git commit -m "Demo de animación" && git pull -q --rebase origin animacion && git push origin HEAD:animacion

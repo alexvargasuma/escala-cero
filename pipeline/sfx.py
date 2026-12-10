@@ -147,7 +147,9 @@ def mix(wavs: list[Path], durations: list[float], scenes: list[dict], out_wav: P
     mixed = voice * 1.0
     if with_sound:
         mixed += sfx * 0.22
-        mixed += music(total / SR, mood) * 0.07
+        m = music(total / SR, mood)
+        k = min(len(m), len(mixed))
+        mixed[:k] += m[:k] * 0.07
     mixed = mixed[: total - SR + int(0.5 * SR)]
     pcm = (np.clip(mixed, -1, 1) * 32767).astype("<i2").tobytes()
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", str(out_wav)],

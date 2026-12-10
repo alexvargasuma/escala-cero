@@ -42,22 +42,17 @@ def main() -> None:
     if repeated:
         sys.exit(f"Escenas repetidas de vídeos anteriores: {repeated}")
 
-    # 2. Voz
-    voice = meta.get("voice", tts.DEFAULT_VOICE)
-    voices_dir = ROOT / ".voices"
-    tts.ensure_voice(voice, voices_dir)
-    durations = []
-    for i, s in enumerate(scenes, 1):
-        wav = out / f"voice_{i:02d}.wav"
-        durations.append(tts.synth(s["narration"], wav, voice, voices_dir) + PAUSE)
-        print(f"voz {i}/{len(scenes)}: {durations[-1]:.1f}s")
+    # 2. Voz (con respaldo automático entre motores)
+    wavs, engine = tts.synth_all([s["narration"] for s in scenes], out)
+    durations = [tts.wav_duration(w) + PAUSE for w in wavs]
+    print(f"voz lista con {engine}: {sum(durations) / 60:.1f} min")
 
     # 3. Imágenes y clips
     clips, t, chapters, srt = [], 0.0, [], []
     for i, s in enumerate(scenes, 1):
         img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
         clip = out / "clips" / f"clip_{i:02d}.mp4"
-        assemble.scene_clip(i - 1, img, out / f"voice_{i:02d}.wav", durations[i - 1], clip)
+        assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
         clips.append(clip)
         if s.get("chapter"):
             chapters.append(f"{assemble.fmt_ts(t)} {s['chapter']}")

@@ -1,0 +1,22 @@
+name: Probar voz y respaldo
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+      - run: pip install piper-tts kokoro-onnx soundfile edge-tts
+      - name: Normal (debe usar edge-tts)
+        run: python pipeline/test_voz.py
+      - name: Con edge-tts desactivado (debe usar Kokoro)
+        env:
+          TTS_SKIP: edge
+        run: python pipeline/test_voz.py
+      - name: Con edge-tts y Kokoro desactivados (debe usar Piper)
+        env:
+          TTS_SKIP: edge,kokoro
+        run: python pipeline/test_voz.py

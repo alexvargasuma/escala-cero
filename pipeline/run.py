@@ -19,7 +19,7 @@ REGISTRY = ROOT / "registry.json"
 PAUSE = 0.55  # segundos de silencio al final de cada escena
 
 
-def main() -> None:
+def main(force_classic: bool = False) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("video_json")
     ap.add_argument("--upload", action="store_true", help="sube a YouTube (si no, solo produce)")
@@ -37,7 +37,7 @@ def main() -> None:
         a0, b0 = (int(x) for x in args.scenes.split("-"))
         scenes = scenes[a0 - 1:b0]
     style = meta["style"]
-    anim = meta.get("animation", {})  # {"parallax": true, "sound": true}; sin esto, producción clásica
+    anim = {} if force_classic else meta.get("animation", {})  # {"parallax": true, "sound": true}; sin esto, producción clásica
 
     # 1. Escenas únicas: ni dentro del vídeo ni respecto a los vídeos anteriores.
     registry = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
@@ -145,4 +145,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # noqa: BLE001
+        # Red de seguridad: si la versión animada falla, se repite con la clásica para no perder la subida.
+        import traceback
+        animated = bool(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")).get("animation"))
+        if not animated:
+            raise
+        traceback.print_exc()
+        print(f"AVISO: la versión animada ha fallado ({e!r}). Se repite con la versión clásica.")
+        main(force_classic=True)

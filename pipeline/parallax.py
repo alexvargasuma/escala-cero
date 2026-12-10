@@ -59,38 +59,113 @@ def plan_shots(duration: float, index: int) -> list[dict]:
     return shots
 
 
-def _caption_layer(text: str, width: int, gold: bool = True):
-    from PIL import Image, ImageDraw, ImageFont
-    font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    text = text.upper()
-    for size in range(96, 40, -4):
-        font = ImageFont.truetype(font_path, size)
-        tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
-        w = tmp.textlength(text, font=font)
-        if w <= width * 0.88:
-            break
-    pad = 24
-    img = Image.new("RGBA", (int(w) + pad * 2, size + pad * 2), (0, 0, 0, 0))
+FONT_FILE = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "Oswald.ttf"
+INK, GOLD, RED = (245, 240, 228), (227, 168, 87), (214, 58, 47)
+
+
+def _font(size: int, weight: int = 700):
+    from PIL import ImageFont
+    try:
+        f = ImageFont.truetype(str(FONT_FILE), size)
+        f.set_variation_by_axes([weight])
+        return f
+    except Exception:  # sin la fuente: cualquier negrita del sistema
+        return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", int(size * 0.85))
+
+
+def _num(v: float, decimals: int = 0) -> str:
+    s = f"{v:,.{decimals}f}"
+    return s.replace(",", "§").replace(".", ",").replace("§", ".")
+
+
+def _ease_out_back(x: float) -> float:
+    x = min(max(x, 0.0), 1.0)
+    c1, c3 = 1.4, 2.4
+    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+
+
+def _ease_out(x: float) -> float:
+    x = min(max(x, 0.0), 1.0)
+    return 1 - (1 - x) ** 3
+
+
+def _caption_text(cap: dict, lt: float) -> str:
+    """Texto visible en el instante lt (cuenta hacia arriba o máquina de escribir)."""
+    kind = cap.get("kind", "pop")
+    if kind == "count":
+        prog = _ease_out((lt - 0.12) / 1.0)
+        v = cap["value"] * prog
+        dec = cap.get("decimals", 0)
+        v = round(v, dec) if prog < 1 else cap["value"]
+        return f"{cap.get('prefix', '')}{_num(v, dec)}{cap.get('suffix', '')}"
+    text = cap["text"].upper()
+    if kind == "type":
+        n = int(max(0.0, lt - 0.15) * 26)
+        shown = text[:n]
+        return shown + ("_" if n < len(text) or int(lt * 3) % 2 == 0 else "")
+    return text
+
+
+def _caption_layer(cap: dict, lt: float):
+    """Rótulo tipo documental: caja oscura, barra roja, cifra grande y etiqueta dorada."""
+    from PIL import Image, ImageDraw
+    big = _font(150)
+    small = _font(44, 500)
+    text = _caption_text(cap, lt)
+    label = cap.get("label", "").upper()
+    # el ancho se calcula con el texto final para que la caja no "respire" al contar
+    final = cap["text"].upper() if cap.get("kind") in ("type", "pop", None) else (
+        f"{cap.get('prefix', '')}{_num(cap['value'], cap.get('decimals', 0))}{cap.get('suffix', '')}")
+    meas = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    w_text = meas.textlength(final + "_", font=big)
+    w_label = meas.textlength(label, font=small) + len(label) * 3.5
+    w = int(max(w_text, w_label)) + 110
+    h = 190 + (70 if label else 0)
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    fill = (255, 214, 10, 255) if gold else (255, 255, 255, 255)
-    d.text((pad + 5, pad + 6), text, font=font, fill=(0, 0, 0, 170), stroke_width=7, stroke_fill=(0, 0, 0, 170))
-    d.text((pad, pad), text, font=font, fill=fill, stroke_width=7, stroke_fill=(0, 0, 0, 255))
-    return np.array(img)  # RGBA
+    d.rectangle((0, 0, w, h), fill=(8, 12, 16, 150))
+    d.rectangle((0, 0, 12, h), fill=RED + (255,))
+    d.text((50, 0), text, font=big, fill=INK + (255,))
+    if label:
+        x = 52
+        for ch in label:
+            d.text((x, 190), ch, font=small, fill=GOLD + (255,))
+            x += d.textlength(ch, font=small) + 3.5
+    return np.array(img)
 
 
-def _blend(frame: np.ndarray, layer: np.ndarray, cx: int, cy: int, scale: float, alpha: float) -> None:
+def _blend(frame: np.ndarray, layer: np.ndarray, x: int, y: int, scale: float, alpha: float) -> None:
+    """Pega el rótulo con su esquina inferior izquierda en (x, y); `scale` se aplica desde ese punto."""
     if scale != 1.0:
         layer = cv2.resize(layer, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
     lh, lw = layer.shape[:2]
-    x0, y0 = int(cx - lw / 2), int(cy - lh / 2)
-    x1, y1 = x0 + lw, y0 + lh
-    fx0, fy0, fx1, fy1 = max(x0, 0), max(y0, 0), min(x1, frame.shape[1]), min(y1, frame.shape[0])
-    if fx0 >= fx1 or fy0 >= fy1:
+    x0, y0 = int(x), int(y - lh)
+    fx0, fy0 = max(x0, 0), max(y0, 0)
+    fx1, fy1 = min(x0 + lw, frame.shape[1]), min(y0 + lh, frame.shape[0])
+    if fx0 >= fx1 or fy0 >= fy1 or alpha <= 0:
         return
     sub = layer[fy0 - y0:fy1 - y0, fx0 - x0:fx1 - x0]
-    a = (sub[..., 3:4].astype(np.float32) / 255.0) * alpha
+    a = (sub[..., 3:4].astype(np.float32) / 255.0) * min(alpha, 1.0)
     reg = frame[fy0:fy1, fx0:fx1].astype(np.float32)
     frame[fy0:fy1, fx0:fx1] = (reg * (1 - a) + sub[..., 2::-1].astype(np.float32) * a).astype(np.uint8)
+
+
+def draw_captions(frame: np.ndarray, caps: list, t_now: float, W: int, H: int) -> None:
+    for c in caps:
+        lt = t_now - c["at"]
+        dur = c.get("dur", 2.6)
+        if not 0 <= lt < dur:
+            continue
+        pin = _ease_out_back(lt / 0.42)                       # entrada con rebote
+        slide = (1 - pin) * -140                               # desde la izquierda
+        pop = 0.92 + 0.08 * pin                                # y un ligero "pop" de escala
+        out = min(1.0, (dur - lt) / 0.3)                       # salida suave
+        alpha = min(lt / 0.18, 1.0) * out
+        yoff = (1 - out) * 22
+        sh = c.get("shake", 0.0)
+        jx = sh * np.sin(t_now * 43 + 1.3) if sh else 0.0
+        jy = sh * np.sin(t_now * 51 + 0.4) if sh else 0.0
+        _blend(frame, _caption_layer(c, lt), 110 + slide + jx, H - 105 + yoff + jy, pop, alpha)
 
 
 def render_scene(index: int, image: Path, depth: np.ndarray, duration: float, out: Path,
@@ -107,10 +182,7 @@ def render_scene(index: int, image: Path, depth: np.ndarray, duration: float, ou
     ph = rng.uniform(0, 6.28, 4)
     shots = plan_shots(duration, index)
     total_frames = max(2, round(duration * FPS))
-    caps = []
-    for c in captions or []:
-        caps.append({"layer": _caption_layer(c["text"], W, c.get("gold", True)), "at": c.get("at", 0.4),
-                     "dur": c.get("dur", 2.4), "y": c.get("y", H - 190)})
+    caps = [dict(c, at=c.get("at", 0.4)) for c in (captions or [])]
     proc = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", str(out)],
@@ -156,12 +228,7 @@ def render_scene(index: int, image: Path, depth: np.ndarray, duration: float, ou
                 a = (0.45 if trans == "flash" else 0.25) * (1 - f / 5)
                 frame = cv2.addWeighted(frame, 1 - a, np.full_like(frame, 255), a, 0)
             t_now = frame_no / FPS
-            for c in caps:
-                lt = t_now - c["at"]
-                if 0 <= lt < c["dur"]:
-                    pop = min(lt * FPS / 7, 1.0)
-                    fade = min(1.0, (c["dur"] - lt) * FPS / 5)
-                    _blend(frame, c["layer"], W // 2, c["y"], 1.25 - 0.25 * pop * (2 - pop), min(pop * 1.5, 1.0) * fade)
+            draw_captions(frame, caps, t_now, W, H)
             if f == nfr // 2 and frame.mean() < 3:
                 print(f"AVISO: fotograma casi negro en escena {index + 1}, plano {si} (lateral={lateral:.1f}, cx={cx:.1f}, cy={cy:.1f}, s={s:.3f})")
             proc.stdin.write(frame.tobytes())

@@ -51,6 +51,7 @@ jobs:
           name: ${{ inputs.video }}
           path: |
             build/${{ inputs.video }}/video.mp4
+            build/${{ inputs.video }}/short_*.mp4
             build/${{ inputs.video }}/subtitulos.srt
             build/${{ inputs.video }}/descripcion.txt
             build/${{ inputs.video }}/thumbs/thumb_*.jpg

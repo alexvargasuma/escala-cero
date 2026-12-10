@@ -6,6 +6,7 @@ Uso: python pipeline/run.py videos/valdivia-1960/video.json [--upload] [--publis
 import argparse
 import json
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import assemble
@@ -73,10 +74,21 @@ def main() -> None:
     (out / "descripcion.txt").write_text(description, encoding="utf-8")
     print(f"vídeo: {final} ({t / 60:.1f} min)")
 
-    # 5. Miniaturas
+    # 5. Shorts verticales con los mismos clips (voz e imágenes ya generadas)
+    shorts = []
+    for n, sh in enumerate(meta.get("shorts", []), 1):
+        a, b = sh["scenes"]
+        path = out / f"short_{n}.mp4"
+        secs = assemble.short_clip(clips[a - 1:b], path)
+        if secs > 59:
+            sys.exit(f"El Short {n} dura {secs:.0f}s: debe durar menos de 60s.")
+        shorts.append((sh, path))
+        print(f"short {n}: {path.name} ({secs:.0f}s)")
+
+    # 6. Miniaturas
     thumb = thumbnails.build(meta["thumbnails"], style, out / "thumbs")
 
-    # 6. Subida
+    # 7. Subida
     if args.upload:
         import upload
         vid = upload.upload_video(final, {**meta, "description": description}, args.publish_at)
@@ -85,6 +97,14 @@ def main() -> None:
             upload.set_thumbnail(vid, thumb)
         except Exception as e:  # p. ej. canal sin verificar por teléfono
             print(f"AVISO: no se pudo poner la miniatura: {e}")
+        for n, (sh, path) in enumerate(shorts, 1):
+            when = None
+            if args.publish_at:
+                base = datetime.strptime(args.publish_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                when = (base + timedelta(hours=sh.get("publish_offset_hours", 24))).strftime("%Y-%m-%dT%H:%M:%SZ")
+            desc = f"{sh['description']}\n\nVídeo completo: https://youtu.be/{vid}\nNarración e ilustraciones generadas con inteligencia artificial."
+            sid = upload.upload_video(path, {**meta, "title": sh["title"], "description": desc}, when)
+            print(f"short {n} subido: https://youtu.be/{sid} (publicación: {when or 'privado'})")
         for k in keys:
             registry[k] = {"video": meta["id"]}
         REGISTRY.write_text(json.dumps(registry, indent=1))

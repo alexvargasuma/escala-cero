@@ -160,5 +160,25 @@
    "prompt": "Illustrated screaming face with a wave reflected in the eyes",
    "text": "El más fuerte"
   }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    7,
+    12
+   ],
+   "title": "El terremoto más fuerte de la historia duró 8 minutos #Shorts",
+   "publish_offset_hours": 24,
+   "description": "A las 15:11 del 22 de mayo de 1960 el sur de Chile empezó a temblar. Magnitud 9,5, el mayor terremoto medido por la humanidad."
+  },
+  {
+   "scenes": [
+    14,
+    19
+   ],
+   "title": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
+   "publish_offset_hours": 48,
+   "description": "Tras el terremoto de Valdivia de 1960, las olas cruzaron el Pacífico y llegaron a Hawái y Japón."
+  }
  ]
 }

@@ -74,3 +74,32 @@ def fmt_ts(seconds: float) -> str:
 def srt_ts(t: float) -> str:
     ms = int(round(t * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def short_clip(clips: list[Path], out: Path, music: Path | None = None) -> float:
+    """Vertical 1080x1920: el clip horizontal centrado sobre su propio fondo desenfocado."""
+    lst = out.with_suffix(".txt")
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    joined = out.with_name(out.stem + "_h.mp4")
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
+        check=True,
+    )
+    fc = (
+        "[0:v]split[a][b];"
+        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:6[bg];"
+        "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p[v]"
+    )
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-filter_complex", fc,
+            "-map", "[v]", "-map", "0:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k", str(out),
+        ],
+        check=True,
+    )
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(out)],
+        capture_output=True, text=True, check=True,
+    )
+    return float(r.stdout.strip())

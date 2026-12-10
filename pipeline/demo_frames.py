@@ -14,8 +14,21 @@ for i, d in enumerate(D, 1):
     # zoom casi 1.0 al inicio (tipo 0) o al final (tipo 1); en los paneos se coge el centro
     at = t + 0.35 if kind == 0 else (t + d - 0.15 if kind == 1 else t + d / 2)
     dst = out / f"scene_{i:02d}.jpg"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(src), "-frames:v", "1",
-                    "-vf", "scale=1344:768", "-q:v", "2", str(dst)], check=True)
+    # prueba varios instantes cercanos y se queda con el más luminoso (evita fotogramas negros)
+    from PIL import Image, ImageStat
+    best, best_b = None, -1.0
+    for dt in (0, -0.4, 0.4, -0.8, 0.8, -1.5, 1.5):
+        cand = max(t + 0.1, min(at + dt, t + d - 0.05))
+        tmp = out / f"_cand.jpg"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cand:.2f}", "-i", str(src), "-frames:v", "1",
+                        "-vf", "scale=1344:768", "-q:v", "2", str(tmp)], check=True)
+        b = ImageStat.Stat(Image.open(tmp).convert("L")).mean[0]
+        if b > best_b:
+            best_b = b
+            tmp.replace(dst)
+        if b > 25:
+            break
+    print(f"escena {i}: brillo {best_b:.0f}")
     if i == 19:
         subprocess.run(["cp", str(dst), str(thumb)], check=True)
     t += d

@@ -34,7 +34,7 @@ def _call(prompt: str, width: int, height: int, steps: int, use_size: bool) -> b
     return base64.b64decode(data["result"]["image"])
 
 
-def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps: int = 6) -> Path:
+def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps: int = 4) -> Path:
     """Genera una imagen; si ya existe en caché no gasta cuota."""
     if out.exists():
         return out

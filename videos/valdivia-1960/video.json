@@ -26,7 +26,7 @@
   },
   {
    "narration": "Y lo más inquietante: la Tierra avisó un día antes.",
-   "prompt": "Close detail of a 1960s seismograph, the needle jumping wildly across the paper roll"
+   "prompt": "Close-up of a 1960s seismograph: a rotating paper drum with a pen drawing a violent jagged zigzag line, wooden instrument box"
   },
   {
    "narration": "21 de mayo de 1960. De madrugada, un sismo de magnitud 8,3 sacude la costa de Lota, en el sur de Chile. Por sí solo ya sería uno de los grandes terremotos del siglo.",
@@ -39,11 +39,11 @@
   },
   {
    "narration": "Durante las horas siguientes llegan más sismos: ocho de ellos superan la magnitud 5,8, y uno alcanza el 7,8. Se equivocan.",
-   "prompt": "Map of southern Chile with red dots appearing along the coast, aftershock infographic style"
+   "prompt": "Top-down stylized map of the Chilean coast: ochre land on the east side, blue Pacific ocean on the west side, red dots clustered along the coastline"
   },
   {
    "narration": "Domingo 22 de mayo de 1960, 15:11.",
-   "prompt": "Close-up of a wall clock showing eleven past three on a sunny Sunday afternoon, the minute hand about to jump",
+   "prompt": "Quiet sunny Sunday afternoon in a southern Chilean town square, long shadows, a few people walking calmly, the calm before the disaster",
    "chapter": "Las 15:11"
   },
   {
@@ -52,7 +52,7 @@
   },
   {
    "narration": "La fractura se abre a lo largo de más de mil kilómetros, como una cremallera que se rasga de norte a sur.",
-   "prompt": "Map view of a long coastline with a glowing red zipper-like rupture line running from north to south"
+   "prompt": "Stylized map of the long Chilean coastline with one straight glowing red zipper-like line running along the coast from north to south"
   },
   {
    "narration": "En Valdivia, los edificios se balancean, se agrietan y caen.",
@@ -64,7 +64,7 @@
   },
   {
    "narration": "La energía liberada fue unas 25 veces mayor que la del terremoto de Chile de 2010.",
-   "prompt": "Infographic: one small circle next to a huge circle, size comparison, minimalist, ochre and red"
+   "prompt": "Flat infographic: a tiny orange circle on the left next to a giant red circle on the right, minimalist, no people"
   },
   {
    "narration": "Entonces el mar hace algo extraño: se retira. Deja al descubierto el fondo, barcas varadas, peces saltando en la arena.",
@@ -81,7 +81,7 @@
   },
   {
    "narration": "En algunos puntos de la costa, la tierra misma se ha hundido más de un metro, y el mar ya no se irá.",
-   "prompt": "Split screen before and after: a coastal village street dry, then the same street flooded at the doorsteps"
+   "prompt": "Street of a small southern Chilean town with wooden houses and corrugated metal roofs, flooded up to the doorsteps, calm muddy water"
   },
   {
    "narration": "El tsunami no se detiene en Chile. Cruza el Pacífico a la velocidad de un avión.",
@@ -107,7 +107,7 @@
   },
   {
    "narration": "El agua sube cada día. Si el tapón revienta de golpe, una ola arrasará Valdivia y los pueblos del valle.",
-   "prompt": "Side view infographic of a lake with a rising water level marker in meters, a small town far below"
+   "prompt": "Calm lake surface in front of green mountains with a red water level gauge post standing in the water near the shore, a small town in the distance"
   },
   {
    "narration": "Cientos de trabajadores cavan a mano y con máquinas durante semanas para abrir un canal y vaciar el lago poco a poco. Es la lucha contra el reloj del Riñihuazo.",

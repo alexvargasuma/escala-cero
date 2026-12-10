@@ -13,7 +13,7 @@ SIZE = (1280, 720)
 
 def _fit_text(draw, text: str):
     text = text.upper()
-    for size in range(190, 59, -10):
+    for size in range(125, 59, -5):
         font = ImageFont.truetype(FONT, size)
         for width in (99, 14, 9):
             lines = textwrap.wrap(text, width=width) or [text]
@@ -34,12 +34,17 @@ def _compose(src: Path, text: str, out: Path) -> None:
         top = (h - target_h) // 2
         img = img.crop((0, top, w, top + target_h))
     img = img.resize(SIZE, Image.LANCZOS)
+    # banda oscura degradada abajo para que el texto se lea sin tapar el motivo
+    band = Image.new("L", (1, SIZE[1]), 0)
+    for y in range(SIZE[1]):
+        band.putpixel((0, y), int(185 * max(0, (y - SIZE[1] * 0.55) / (SIZE[1] * 0.45))))
+    img.paste(Image.new("RGB", SIZE, (0, 0, 0)), (0, 0), band.resize(SIZE))
     draw = ImageDraw.Draw(img)
     font, lines = _fit_text(draw, text)
     line_h = font.size + 10
     y = SIZE[1] - 40 - line_h * len(lines)
     for line in lines:
-        draw.text((60, y), line, font=font, fill="white", stroke_width=10, stroke_fill="black")
+        draw.text((60, y), line, font=font, fill="white", stroke_width=7, stroke_fill="black")
         y += line_h
     img.save(out, "JPEG", quality=88)
 

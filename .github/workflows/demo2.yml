@@ -1,0 +1,55 @@
+name: Demo con voz nueva
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Ejecución de la que recuperar las imágenes"
+        default: "48542060084"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
+      - run: pip install piper-tts pillow kokoro-onnx soundfile edge-tts
+      - uses: actions/download-artifact@v4
+        with:
+          name: valdivia-1960
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Recuperar imágenes del vídeo anterior (sin gastar cuota)
+        run: |
+          src=$(find original -name video.mp4 | head -1)
+          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg
+      - name: Producir con la voz nueva
+        run: python pipeline/run.py videos/valdivia-1960/video.json --skip-thumbs
+      - name: Miniatura con el diseño nuevo y comprimir
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "pipeline")
+          from pathlib import Path
+          import thumbnails
+          thumbnails._compose(Path("build/thumb_base.jpg"), "Llegó a Japón", Path("build/miniatura_nueva.jpg"))
+          PY
+          rm -rf demo2 && mkdir -p demo2
+          ffmpeg -loglevel error -i build/valdivia-1960/video.mp4 -vf scale=854:480 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k demo2/video_480p.mp4
+          for n in 1 2; do
+            ffmpeg -loglevel error -i build/valdivia-1960/short_$n.mp4 -vf scale=540:960 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k demo2/short_$n.mp4
+          done
+          cp build/miniatura_nueva.jpg demo2/
+          ls -la demo2
+      - name: Guardar
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull -q --rebase origin main
+          git add demo2
+          git commit -m "Demo con voz Álvaro" && git push

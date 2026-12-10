@@ -24,6 +24,7 @@ def main() -> None:
     ap.add_argument("video_json")
     ap.add_argument("--upload", action="store_true", help="sube a YouTube (si no, solo produce)")
     ap.add_argument("--publish-at", help="fecha ISO 8601 UTC para programar la publicación")
+    ap.add_argument("--skip-thumbs", action="store_true", help="no generar miniaturas (demos)")
     ap.add_argument("--out", default=str(ROOT / "build"))
     args = ap.parse_args()
 
@@ -81,7 +82,7 @@ def main() -> None:
         print(f"short {n}: {path.name} ({secs:.0f}s)")
 
     # 6. Miniaturas
-    thumb = thumbnails.build(meta["thumbnails"], style, out / "thumbs")
+    thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs")
 
     # 7. Subida
     if args.upload:

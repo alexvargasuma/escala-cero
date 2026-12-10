@@ -3,6 +3,7 @@ import base64
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -12,8 +13,13 @@ MODEL = "@cf/black-forest-labs/flux-1-schnell"
 
 
 def _call(prompt: str, width: int, height: int, steps: int, use_size: bool) -> bytes:
-    account = os.environ["CLOUDFLARE_ACCOUNT_ID"]
-    token = os.environ["CLOUDFLARE_API_TOKEN"]
+    account = os.environ["CLOUDFLARE_ACCOUNT_ID"].strip()
+    token = os.environ["CLOUDFLARE_API_TOKEN"].strip()
+    if not re.fullmatch(r"[0-9a-f]{32}", account):
+        raise RuntimeError(
+            f"CLOUDFLARE_ACCOUNT_ID no tiene el formato esperado (32 caracteres hexadecimales); "
+            f"tiene {len(account)} caracteres."
+        )
     url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{MODEL}"
     body = {"prompt": prompt, "steps": steps}
     if use_size:

@@ -1,0 +1,66 @@
+name: Producir vídeo
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Carpeta del vídeo dentro de videos/"
+        default: "valdivia-1960"
+      upload:
+        description: "Subir a YouTube (si no, solo produce y guarda los archivos)"
+        type: boolean
+        default: false
+      publish_at:
+        description: "Programar publicación (UTC, ej. 2026-12-14T17:00:00Z). Vacío = queda privado"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar FFmpeg y fuentes
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Instalar Piper y Pillow
+        run: pip install piper-tts pillow
+      - name: Producir
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          VIDEO: ${{ inputs.video }}
+          UPLOAD: ${{ inputs.upload }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: |
+          args=""
+          if [ "$UPLOAD" = "true" ]; then args="--upload"; fi
+          if [ -n "$PUBLISH_AT" ]; then args="$args --publish-at $PUBLISH_AT"; fi
+          python pipeline/run.py "videos/$VIDEO/video.json" $args
+      - name: Guardar archivos producidos
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.video }}
+          path: |
+            build/${{ inputs.video }}/video.mp4
+            build/${{ inputs.video }}/subtitulos.srt
+            build/${{ inputs.video }}/descripcion.txt
+            build/${{ inputs.video }}/thumbs/thumb_*.jpg
+            build/${{ inputs.video }}/thumbs/scores.json
+          retention-days: 14
+      - name: Registrar escenas usadas
+        if: ${{ inputs.upload }}
+        continue-on-error: true
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add registry.json
+          git commit -m "Registra escenas de ${{ inputs.video }}" && git push

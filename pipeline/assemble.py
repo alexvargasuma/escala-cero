@@ -1,0 +1,76 @@
+"""Montaje con FFmpeg: imagen con movimiento + voz por escena, y unión final."""
+import subprocess
+from pathlib import Path
+
+FPS = 25
+W, H = 1920, 1080
+
+
+def _motion(index: int, frames: int) -> str:
+    """Movimiento de cámara distinto según la escena (zoom in, zoom out, paneo)."""
+    kind = index % 4
+    zoom_in = f"1+0.22*on/{frames}"
+    zoom_out = f"1.22-0.22*on/{frames}"
+    center = "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+    if kind == 0:
+        return f"zoompan=z='{zoom_in}':{center}"
+    if kind == 1:
+        return f"zoompan=z='{zoom_out}':{center}"
+    if kind == 2:
+        return f"zoompan=z='1.18':x='(iw-iw/zoom)*on/{frames}':y='ih/2-(ih/zoom/2)'"
+    return f"zoompan=z='1.18':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)'"
+
+
+def scene_clip(index: int, image: Path, wav: Path, duration: float, out: Path) -> None:
+    frames = max(1, round(duration * FPS))
+    vf = (
+        f"scale=2880:-2,{_motion(index, frames)}:d={frames}:s={W}x{H}:fps={FPS},"
+        f"fade=t=in:st=0:d=0.25"
+    )
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-loglevel", "error",
+            "-loop", "1", "-framerate", str(FPS), "-t", f"{duration:.3f}", "-i", str(image),
+            "-i", str(wav),
+            "-vf", vf,
+            "-af", f"apad=whole_dur={duration:.3f},aresample=48000",
+            "-ac", "2", "-t", f"{duration:.3f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", str(out),
+        ],
+        check=True,
+    )
+
+
+def concat(clips: list[Path], out: Path, music: Path | None = None) -> None:
+    lst = out.with_suffix(".txt")
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    joined = out.with_name("joined.mp4")
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)],
+        check=True,
+    )
+    if music and music.exists():
+        cmd = [
+            "ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-stream_loop", "-1", "-i", str(music),
+            "-filter_complex",
+            "[1:a]volume=0.12[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out),
+        ]
+    else:
+        cmd = [
+            "ffmpeg", "-y", "-loglevel", "error", "-i", str(joined),
+            "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", str(out),
+        ]
+    subprocess.run(cmd, check=True)
+
+
+def fmt_ts(seconds: float) -> str:
+    s = int(seconds)
+    return f"{s // 60}:{s % 60:02d}"
+
+
+def srt_ts(t: float) -> str:
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"

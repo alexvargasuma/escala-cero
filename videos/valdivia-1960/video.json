@@ -1,0 +1,164 @@
+{
+ "id": "valdivia-1960",
+ "title": "El día que la Tierra tembló 8 minutos: el terremoto más fuerte de la historia",
+ "description": "El 22 de mayo de 1960, a las 15:11, el sur de Chile empezó a temblar y no paró durante unos 8 minutos. Fue el terremoto de Valdivia, de magnitud 9,5: el más fuerte que ha medido la humanidad. Un día antes ya había avisado con un sismo de 8,3. Después llegaron el tsunami, un volcán que despertó 38 horas más tarde, un lago a punto de arrasar ciudades enteras y unas olas que cruzaron el Pacífico hasta Hawái y Japón.\n\n{chapters}\n\nFuentes: La Tercera, National Geographic Education, NCEI.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "terremoto Valdivia",
+  "terremoto 1960",
+  "terremoto más fuerte de la historia",
+  "tsunami 1960",
+  "Chile",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "es_ES-davefx-medium",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Durante ocho minutos, el suelo de Chile no dejó de moverse.",
+   "prompt": "Top-down view of a tiled floor splitting open with a bright red crack, dust rising",
+   "chapter": "Introducción"
+  },
+  {
+   "narration": "Fue el terremoto más fuerte que la humanidad ha medido jamás. Tan fuerte que, casi un día después, mató a gente al otro lado del planeta.",
+   "prompt": "Planet Earth seen from space, a red shock wave spreading from the coast of South America across the Pacific ocean"
+  },
+  {
+   "narration": "Y lo más inquietante: la Tierra avisó un día antes.",
+   "prompt": "Close detail of a 1960s seismograph, the needle jumping wildly across the paper roll"
+  },
+  {
+   "narration": "21 de mayo de 1960. De madrugada, un sismo de magnitud 8,3 sacude la costa de Lota, en el sur de Chile. Por sí solo ya sería uno de los grandes terremotos del siglo.",
+   "prompt": "Small Chilean coastal town at night, street lamps swaying, cracked walls, deep blue sky",
+   "chapter": "El aviso del día anterior"
+  },
+  {
+   "narration": "La gente duerme en la calle. Piensan que lo peor ya ha pasado.",
+   "prompt": "Families sleeping on the street wrapped in blankets around a small campfire, night, 1960s clothing, seen from afar"
+  },
+  {
+   "narration": "Durante las horas siguientes llegan más sismos: ocho de ellos superan la magnitud 5,8, y uno alcanza el 7,8. Se equivocan.",
+   "prompt": "Map of southern Chile with red dots appearing along the coast, aftershock infographic style"
+  },
+  {
+   "narration": "Domingo 22 de mayo de 1960, 15:11.",
+   "prompt": "Close-up of a wall clock showing eleven past three on a sunny Sunday afternoon, the minute hand about to jump",
+   "chapter": "Las 15:11"
+  },
+  {
+   "narration": "Bajo el océano Pacífico, la placa de Nazca lleva siglos empujándose por debajo de Sudamérica, atascada. Ese domingo se suelta.",
+   "prompt": "Cross-section diagram of the Nazca tectonic plate sliding under South America, glowing red friction zone"
+  },
+  {
+   "narration": "La fractura se abre a lo largo de más de mil kilómetros, como una cremallera que se rasga de norte a sur.",
+   "prompt": "Map view of a long coastline with a glowing red zipper-like rupture line running from north to south"
+  },
+  {
+   "narration": "En Valdivia, los edificios se balancean, se agrietan y caen.",
+   "prompt": "Low angle view of a 1960s city street in southern Chile, buildings swaying and collapsing, dust clouds"
+  },
+  {
+   "narration": "Ocho minutos. Cuenta ocho minutos en tu cabeza y piensa que el suelo no para en ningún momento.",
+   "prompt": "Pure black background with a large stylized hourglass-shaped clock face glowing red, minimalist"
+  },
+  {
+   "narration": "La energía liberada fue unas 25 veces mayor que la del terremoto de Chile de 2010.",
+   "prompt": "Infographic: one small circle next to a huge circle, size comparison, minimalist, ochre and red"
+  },
+  {
+   "narration": "Entonces el mar hace algo extraño: se retira. Deja al descubierto el fondo, barcas varadas, peces saltando en la arena.",
+   "prompt": "Wide beach where the sea has withdrawn, stranded wooden boats and fish on wet sand, eerie calm",
+   "chapter": "El mar se retira"
+  },
+  {
+   "narration": "Muchos bajan a mirar.",
+   "prompt": "A child seen from behind standing on the exposed seabed looking at an empty horizon"
+  },
+  {
+   "narration": "Entre quince y treinta minutos después, vuelve en forma de muro. Diez metros de agua en Corral, nueve en Puerto Saavedra.",
+   "prompt": "Extreme low angle of a giant ten meter wall of water rushing toward a small coastal village"
+  },
+  {
+   "narration": "En algunos puntos de la costa, la tierra misma se ha hundido más de un metro, y el mar ya no se irá.",
+   "prompt": "Split screen before and after: a coastal village street dry, then the same street flooded at the doorsteps"
+  },
+  {
+   "narration": "El tsunami no se detiene en Chile. Cruza el Pacífico a la velocidad de un avión.",
+   "prompt": "Map of the Pacific ocean with a wave front racing across it next to a small airplane in parallel",
+   "chapter": "Olas al otro lado del mundo"
+  },
+  {
+   "narration": "Horas después llega a Hawái: en la ciudad de Hilo mueren 61 personas.",
+   "prompt": "Hilo harbor at night, red flashing lights, people running uphill away from the water, 1960s"
+  },
+  {
+   "narration": "Casi un día después alcanza Japón, a más de diecisiete mil kilómetros, con olas de más de seis metros. Allí mueren más de 130 personas que ni siquiera habían sentido el terremoto.",
+   "prompt": "Japanese fishing port at dawn, calm sea and small boats, a large wave rising behind them"
+  },
+  {
+   "narration": "Treinta y ocho horas después, el complejo volcánico Puyehue–Cordón Caulle entra en erupción.",
+   "prompt": "Wide-angle view of a volcano with a tall column of ash and lightning over a forest",
+   "chapter": "El volcán y el Riñihuazo"
+  },
+  {
+   "narration": "Pero el mayor peligro es silencioso. Los deslizamientos han taponado el río San Pedro, la salida del lago Riñihue.",
+   "prompt": "Aerial view of hills collapsing into a river valley, a natural dam of earth and rock blocking the river"
+  },
+  {
+   "narration": "El agua sube cada día. Si el tapón revienta de golpe, una ola arrasará Valdivia y los pueblos del valle.",
+   "prompt": "Side view infographic of a lake with a rising water level marker in meters, a small town far below"
+  },
+  {
+   "narration": "Cientos de trabajadores cavan a mano y con máquinas durante semanas para abrir un canal y vaciar el lago poco a poco. Es la lucha contra el reloj del Riñihuazo.",
+   "prompt": "Fast montage style collage of workers with shovels and old excavators digging a channel in mud, rain"
+  },
+  {
+   "narration": "El balance oficial habla de entre 1.600 y más de 2.000 muertos, miles de heridos y más de 58.000 viviendas destruidas. Los geólogos calculan que un terremoto así se repite en esa zona cada 300 años o más. Pero la placa de Nazca sigue empujando. Hoy mismo. Mientras ves esto. Si quieres saber cuál es el próximo gran desastre que los científicos están vigilando, ese es nuestro siguiente vídeo.",
+   "prompt": "Slow zoom out from a map of Chile with the Nazca plate pulsing red to the whole Earth fading into black",
+   "chapter": "¿Puede volver a pasar?"
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Map of Chile split in two by a glowing red crack",
+   "text": "9,5"
+  },
+  {
+   "prompt": "Giant wall of water over a tiny village",
+   "text": "Nadie escapó"
+  },
+  {
+   "prompt": "Wall clock with cracked glass showing 3:11",
+   "text": "8 minutos"
+  },
+  {
+   "prompt": "Globe with a red shock wave from Chile to Japan",
+   "text": "Llegó a Japón"
+  },
+  {
+   "prompt": "Child from behind watching the sea withdrawn from the beach",
+   "text": "No bajes"
+  },
+  {
+   "prompt": "Seismograph with the needle going off the paper",
+   "text": "Se salió de la escala"
+  },
+  {
+   "prompt": "Volcano erupting behind a ruined city",
+   "text": "Y luego esto"
+  },
+  {
+   "prompt": "Before and after of a house sunk in water",
+   "text": "1960"
+  },
+  {
+   "prompt": "Overflowing lake with an earth dam about to break",
+   "text": "38 horas"
+  },
+  {
+   "prompt": "Illustrated screaming face with a wave reflected in the eyes",
+   "text": "El más fuerte"
+  }
+ ]
+}

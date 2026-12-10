@@ -103,3 +103,31 @@ def short_clip(clips: list[Path], out: Path, music: Path | None = None) -> float
         capture_output=True, text=True, check=True,
     )
     return float(r.stdout.strip())
+
+
+def short_from_video(final: Path, start: float, end: float, out: Path) -> float:
+    """Short vertical cortado del vídeo final (conserva efectos y música)."""
+    fc = (
+        "[0:v]split[a][b];"
+        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:6[bg];"
+        "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p[v]"
+    )
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{end - start:.2f}", "-i", str(final),
+         "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+         "-c:a", "aac", "-b:a", "160k", str(out)],
+        check=True,
+    )
+    return end - start
+
+
+def mux_video_audio(clips: list[Path], audio: Path, out: Path) -> None:
+    """Une clips de vídeo sin audio con una pista de audio ya mezclada."""
+    lst = out.with_suffix(".txt")
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
+         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+         "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)],
+        check=True,
+    )

@@ -19,11 +19,12 @@ REGISTRY = ROOT / "registry.json"
 PAUSE = 0.55  # segundos de silencio al final de cada escena
 
 
-def main() -> None:
+def main(force_classic: bool = False) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("video_json")
     ap.add_argument("--upload", action="store_true", help="sube a YouTube (si no, solo produce)")
     ap.add_argument("--publish-at", help="fecha ISO 8601 UTC para programar la publicación")
+    ap.add_argument("--scenes", help="solo las escenas a-b, para demos (ej. 1-9)")
     ap.add_argument("--skip-thumbs", action="store_true", help="no generar miniaturas (demos)")
     ap.add_argument("--out", default=str(ROOT / "build"))
     args = ap.parse_args()
@@ -32,7 +33,11 @@ def main() -> None:
     out = Path(args.out) / meta["id"]
     (out / "clips").mkdir(parents=True, exist_ok=True)
     scenes = meta["scenes"]
+    if args.scenes:
+        a0, b0 = (int(x) for x in args.scenes.split("-"))
+        scenes = scenes[a0 - 1:b0]
     style = meta["style"]
+    anim = {} if force_classic else meta.get("animation", {})  # {"parallax": true, "sound": true}; sin esto, producción clásica
 
     # 1. Escenas únicas: ni dentro del vídeo ni respecto a los vídeos anteriores.
     registry = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
@@ -49,12 +54,28 @@ def main() -> None:
     print(f"voz lista con {engine}: {sum(durations) / 60:.1f} min")
 
     # 3. Imágenes y clips
-    clips, t, chapters, srt = [], 0.0, [], []
+    use_new = bool(anim.get("parallax") or anim.get("sound"))
+    clips, t, chapters, srt, starts, events = [], 0.0, [], [], [], []
     for i, s in enumerate(scenes, 1):
         img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
         clip = out / "clips" / f"clip_{i:02d}.mp4"
-        assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
+        if use_new:
+            if anim.get("parallax"):
+                import parallax
+                depth = parallax.estimate_depth(img, out / f"depth_{i:02d}.npy")
+                cuts = parallax.render_scene(i - 1, img, depth, durations[i - 1], clip,
+                                             shake=s.get("shake", 0.0), captions=s.get("captions"))
+                for c in cuts:  # golpe de sonido en cada corte; más fuerte en el gancho (primeros 20 s)
+                    when = t + c
+                    events.append((when, "impact", 0.9) if when < 20 else (when, "whoosh", 0.5))
+                if i == 1:
+                    events.append((0.0, "impact", 1.0))
+            else:
+                assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
+        else:
+            assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
         clips.append(clip)
+        starts.append(t)
         if s.get("chapter"):
             chapters.append(f"{assemble.fmt_ts(t)} {s['chapter']}")
         srt.append(f"{i}\n{assemble.srt_ts(t)} --> {assemble.srt_ts(t + durations[i - 1] - PAUSE)}\n{s['narration']}\n")
@@ -62,9 +83,19 @@ def main() -> None:
         print(f"escena {i}/{len(scenes)} lista")
 
     # 4. Montaje final
-    music_files = sorted((ROOT / "assets" / "music").glob("*.mp3")) if (ROOT / "assets" / "music").exists() else []
     final = out / "video.mp4"
-    assemble.concat(clips, final, music_files[0] if music_files else None)
+    if use_new:
+        import sfx
+        mixwav = out / "mezcla.wav"
+        sfx.mix(wavs, durations, scenes, mixwav, mood=anim.get("music", "tension"), with_sound=bool(anim.get("sound")), events=events)
+        if anim.get("parallax"):
+            assemble.mux_video_audio(clips, mixwav, final)
+        else:
+            # clips clásicos: se usa solo su vídeo y la mezcla completa como audio
+            assemble.mux_video_audio(clips, mixwav, final)
+    else:
+        music_files = sorted((ROOT / "assets" / "music").glob("*.mp3")) if (ROOT / "assets" / "music").exists() else []
+        assemble.concat(clips, final, music_files[0] if music_files else None)
     (out / "subtitulos.srt").write_text("\n".join(srt), encoding="utf-8")
     description = meta["description"].replace("{chapters}", "\n".join(chapters))
     (out / "descripcion.txt").write_text(description, encoding="utf-8")
@@ -74,8 +105,13 @@ def main() -> None:
     shorts = []
     for n, sh in enumerate(meta.get("shorts", []), 1):
         a, b = sh["scenes"]
+        if args.scenes and b > len(scenes):
+            continue
         path = out / f"short_{n}.mp4"
-        secs = assemble.short_clip(clips[a - 1:b], path)
+        if use_new:
+            secs = assemble.short_from_video(final, starts[a - 1], starts[b - 1] + durations[b - 1], path)
+        else:
+            secs = assemble.short_clip(clips[a - 1:b], path)
         if secs > 59:
             sys.exit(f"El Short {n} dura {secs:.0f}s: debe durar menos de 60s.")
         shorts.append((sh, path))
@@ -109,4 +145,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # noqa: BLE001
+        # Red de seguridad: si la versión animada falla, se repite con la clásica para no perder la subida.
+        import traceback
+        animated = bool(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")).get("animation"))
+        if not animated:
+            raise
+        traceback.print_exc()
+        print(f"AVISO: la versión animada ha fallado ({e!r}). Se repite con la versión clásica.")
+        main(force_classic=True)

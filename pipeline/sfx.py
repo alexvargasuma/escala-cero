@@ -118,7 +118,7 @@ def _load(wav: Path) -> np.ndarray:
 
 
 def mix(wavs: list[Path], durations: list[float], scenes: list[dict], out_wav: Path,
-        mood: str = "tension", with_sound: bool = True) -> None:
+        mood: str = "tension", with_sound: bool = True, events: list | None = None) -> None:
     """Voz de todas las escenas + efectos por escena + música baja. Escribe un WAV mono 44,1 kHz."""
     total = int(sum(durations) * SR) + SR
     voice = np.zeros(total)
@@ -138,6 +138,12 @@ def mix(wavs: list[Path], durations: list[float], scenes: list[dict], out_wav: P
                     gain = 0.8
                 sfx[a:a + len(x)] += x[: total - a] * gain
         t0 += d
+    if with_sound:
+        for when, kind, gain in events or []:  # golpes de sonido en los cortes
+            a = int(when * SR)
+            x = make(kind, 1.2, f"ev{a}")
+            if a < total:
+                sfx[a:a + len(x)] += x[: total - a] * gain
     mixed = voice * 1.0
     if with_sound:
         mixed += sfx * 0.22

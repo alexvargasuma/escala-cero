@@ -55,7 +55,7 @@ def main() -> None:
 
     # 3. Imágenes y clips
     use_new = bool(anim.get("parallax") or anim.get("sound"))
-    clips, t, chapters, srt, starts = [], 0.0, [], [], []
+    clips, t, chapters, srt, starts, events = [], 0.0, [], [], [], []
     for i, s in enumerate(scenes, 1):
         img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
         clip = out / "clips" / f"clip_{i:02d}.mp4"
@@ -63,7 +63,13 @@ def main() -> None:
             if anim.get("parallax"):
                 import parallax
                 depth = parallax.estimate_depth(img, out / f"depth_{i:02d}.npy")
-                parallax.render_clip(i - 1, img, depth, durations[i - 1], clip, shake=s.get("shake", 0.0))
+                cuts = parallax.render_scene(i - 1, img, depth, durations[i - 1], clip,
+                                             shake=s.get("shake", 0.0), captions=s.get("captions"))
+                for c in cuts:  # golpe de sonido en cada corte; más fuerte en el gancho (primeros 20 s)
+                    when = t + c
+                    events.append((when, "impact", 0.9) if when < 20 else (when, "whoosh", 0.5))
+                if i == 1:
+                    events.append((0.0, "impact", 1.0))
             else:
                 assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
         else:
@@ -81,7 +87,7 @@ def main() -> None:
     if use_new:
         import sfx
         mixwav = out / "mezcla.wav"
-        sfx.mix(wavs, durations, scenes, mixwav, mood=anim.get("music", "tension"), with_sound=bool(anim.get("sound")))
+        sfx.mix(wavs, durations, scenes, mixwav, mood=anim.get("music", "tension"), with_sound=bool(anim.get("sound")), events=events)
         if anim.get("parallax"):
             assemble.mux_video_audio(clips, mixwav, final)
         else:

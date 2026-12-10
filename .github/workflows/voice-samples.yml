@@ -1,0 +1,23 @@
+name: Muestras de voz
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+      - run: pip install piper-tts kokoro-onnx soundfile edge-tts
+      - name: Generar muestras
+        run: python pipeline/voice_samples.py
+      - name: Guardar muestras
+        run: |
+          ls -la demo/voz
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo/voz
+          git commit -m "Muestras de voz" && git push

@@ -42,6 +42,13 @@ jobs:
         run: |
           rm -rf demo3 && mkdir -p demo3
           ffmpeg -loglevel error -i build/valdivia-1960/video.mp4 -vf scale=854:480 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 112k demo3/animado_480p.mp4
+          mkdir -p demo3/debug
+          cp build/valdivia-1960/scene_0[1-4].jpg demo3/debug/ 2>/dev/null || true
+          python - <<'PY'
+          import numpy as np, cv2, glob
+          for f in sorted(glob.glob("build/valdivia-1960/depth_0[1-4].npy")):
+              d = np.load(f); cv2.imwrite("demo3/debug/" + f.split("/")[-1].replace(".npy", ".png"), (d * 255).astype("uint8"))
+          PY
           ls -la demo3
           git config user.name "escala-cero-bot"
           git config user.email "bot@users.noreply.github.com"

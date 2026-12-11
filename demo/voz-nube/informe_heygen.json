@@ -13,10 +13,82 @@
  },
  {
   "proveedor": "heygen",
+  "voz": "bram",
+  "ok": true,
+  "segundos": 3.8,
+  "bytes": 2633344,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "gareth",
+  "ok": true,
+  "segundos": 3.9,
+  "bytes": 2882176,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "lucian",
+  "ok": true,
+  "segundos": 3.9,
+  "bytes": 2682496,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "weston",
+  "ok": true,
+  "segundos": 3.7,
+  "bytes": 2706100,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "vincent",
+  "ok": true,
+  "segundos": 4.5,
+  "bytes": 2649728,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "soren",
+  "ok": true,
+  "segundos": 3.4,
+  "bytes": 2780800,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
   "voz": "nadine",
   "ok": true,
-  "segundos": 4.1,
-  "bytes": 2986624,
+  "segundos": 4.7,
+  "bytes": 3035776,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "tabitha",
+  "ok": true,
+  "segundos": 3.9,
+  "bytes": 2978872,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "noelle",
+  "ok": true,
+  "segundos": 3.8,
+  "bytes": 2836096,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "meredith",
+  "ok": true,
+  "segundos": 4.6,
+  "bytes": 2795136,
   "limites": {}
  }
 ]

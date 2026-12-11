@@ -1,0 +1,27 @@
+name: Poner miniatura a un vídeo
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Ejecución de Producir vídeo que generó las miniaturas"
+        required: true
+      video_id:
+        description: "Id del vídeo de YouTube"
+        required: true
+jobs:
+  thumb:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: valdivia-1960
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Poner miniatura
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: python pipeline/set_thumb.py "$(dirname "$(find original -name scores.json | head -1)")" "$VIDEO_ID"

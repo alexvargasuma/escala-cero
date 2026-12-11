@@ -141,7 +141,35 @@ def heygen():
     # Voz inválida a propósito: el error suele listar las voces válidas
     st, hd, raw = post(url, hdr, {"model": "heygen/heygen-voice-1-turbo:free", "input": "Hola.", "voice": "zzz_no_existe", "response_format": "pcm"})
     log(proveedor="heygen", sondeo="voz inexistente", http=st, error=raw[:1500].decode("utf8", "replace"))
-    for v in HEYGEN_VOICES:
+    voices = list(HEYGEN_VOICES)
+    try:
+        for u in ("https://openrouter.ai/api/v1/audio/speech/models/heygen/heygen-voice-1-turbo",
+                  "https://openrouter.ai/api/v1/audio/speech/models/heygen/heygen-voice-1-turbo:free"):
+            req = urllib.request.Request(u, headers=hdr)
+            body = urllib.request.urlopen(req, timeout=30).read().decode("utf8", "replace")
+            log(proveedor="heygen", sondeo="lista de voces", url=u, cuerpo=body[:4000])
+            try:
+                found = []
+                def walk(o):
+                    if isinstance(o, dict):
+                        for k, x in o.items():
+                            if k in ("voice", "voice_id", "id", "name") and isinstance(x, str) and 2 < len(x) < 30 and "/" not in x and " " not in x:
+                                found.append(x)
+                            walk(x)
+                    elif isinstance(o, list):
+                        for x in o:
+                            walk(x)
+                walk(json.loads(body))
+                for x in found:
+                    if x not in voices:
+                        voices.append(x)
+            except Exception:  # noqa: BLE001
+                pass
+            break
+    except Exception as e:  # noqa: BLE001
+        log(proveedor="heygen", sondeo="lista de voces", ok=False, error=repr(e))
+    voices = voices[:14]
+    for v in voices:
         t0 = time.time()
         st, hd, raw = post(url, hdr, {"model": "heygen/heygen-voice-1-turbo:free", "input": TEXT, "voice": v, "response_format": "pcm"})
         if st == 200 and len(raw) > 5000:

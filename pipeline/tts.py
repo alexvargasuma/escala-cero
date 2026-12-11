@@ -22,7 +22,7 @@ GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
 GEMINI_STYLE = ("Narrador de documental serio y tenso, voz grave y pausada, español de España, "
                 "tono de suspense contenido, sin exagerar ni sonar publicitario")
-GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "6"))  # segundos mínimos entre llamadas (cuota por minuto)
+GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "21"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
 PIPER_VOICE = "es_ES-davefx-medium"

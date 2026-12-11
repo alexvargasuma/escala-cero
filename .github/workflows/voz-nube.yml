@@ -29,6 +29,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SOLO_HEYGEN: ${{ inputs.solo_heygen && '1' || '' }}
+          HEYGEN_EXPERIMENTO: '1'
           HEYGEN_VOICES: ${{ inputs.heygen_voices }}
           GEMINI_VOICES: ${{ inputs.gemini_voices }}
         run: python pipeline/voice_cloud.py

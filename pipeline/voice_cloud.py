@@ -181,6 +181,18 @@ def heygen():
         else:
             log(proveedor="heygen", voz=v, ok=False, http=st, error=raw[:600].decode("utf8", "replace"))
         time.sleep(3)
+    if os.environ.get("HEYGEN_EXPERIMENTO"):
+        for tag, extra in (("lang_es", {"language": "es"}), ("lang_esES", {"language": "es-ES", "locale": "es-ES"})):
+            body = {"model": "heygen/heygen-voice-1-turbo:free", "input": TEXT, "voice": "bram", "response_format": "pcm", **extra}
+            st, hd, raw = post(url, hdr, body)
+            if st == 200 and len(raw) > 5000:
+                pth = WORK / f"exp_{tag}.pcm"
+                pth.write_bytes(raw)
+                to_mp3(pth, f"heygen_bram_{tag}", ["-f", "s16le", "-ar", "44100", "-ac", "1"])
+                log(proveedor="heygen", experimento=tag, ok=True, bytes=len(raw))
+            else:
+                log(proveedor="heygen", experimento=tag, ok=False, http=st, error=raw[:500].decode("utf8", "replace"))
+            time.sleep(3)
 
 
 for fn in ((heygen,) if os.environ.get("SOLO_HEYGEN") else (edge, gemini, heygen)):
@@ -188,4 +200,4 @@ for fn in ((heygen,) if os.environ.get("SOLO_HEYGEN") else (edge, gemini, heygen
         fn()
     except Exception as e:  # noqa: BLE001
         log(paso=fn.__name__, ok=False, error=repr(e))
-(OUT / ("informe_heygen.json" if os.environ.get("SOLO_HEYGEN") else "informe.json")).write_text(json.dumps(REPORT, ensure_ascii=False, indent=1))
+(OUT / ("informe_heygen2.json" if os.environ.get("SOLO_HEYGEN") else "informe.json")).write_text(json.dumps(REPORT, ensure_ascii=False, indent=1))

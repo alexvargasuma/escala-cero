@@ -1,16 +1,13 @@
-name: Probar cuota de Cloudflare
+name: Probar generadores de imágenes
 on: workflow_dispatch
 jobs:
   t:
     runs-on: ubuntu-24.04
     steps:
-      - name: Una imagen pequeña
-        env:
-          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - name: Pollinations (gratis, sin clave)
         run: |
           date -u
-          curl -s -o /tmp/o.json -D /tmp/h.txt -w "HTTP %{http_code}\n" -X POST "https://api.cloudflare.com/client/v4/accounts/$A/ai/run/@cf/black-forest-labs/flux-1-schnell" \
-            -H "Authorization: Bearer $T" -H "Content-Type: application/json" -d '{"prompt":"a red circle on a beige background, flat illustration","steps":1}'
-          head -c 300 /tmp/o.json; echo
-          grep -iE "^(date|retry-after|cf-ai|x-)" /tmp/h.txt || true
+          curl -s -m 90 -o /tmp/p.img -D /tmp/ph.txt -w "HTTP %{http_code} %{content_type} %{size_download} bytes\n" \
+            "https://image.pollinations.ai/prompt/flat%202D%20editorial%20illustration%20of%20a%201960s%20seismograph%20with%20a%20pen%20drawing%20a%20jagged%20line%20on%20a%20paper%20drum?model=flux&width=1344&height=768&nologo=true&seed=7" || true
+          head -c 200 /tmp/p.img | file - || true
+          head -n 3 /tmp/ph.txt

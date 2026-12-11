@@ -225,7 +225,7 @@
    ]
   },
   {
-   "narration": "El Badger no tiene tanta suerte. La ola lo lanza por encima de la lengua de tierra de la entrada y se hunde. Los Swanson escapan en un bote y los rescatan pasada la medianoche.",
+   "narration": "El Badger no tiene tanta suerte: la ola lo lanza por encima de la lengua de tierra y se hunde. Los Swanson escapan en un bote.",
    "prompt": "Fishing boat being thrown over a gravel spit into the open sea, a tiny rowing skiff bobbing nearby",
    "sfx": [
     "water",
@@ -319,7 +319,7 @@
  "shorts": [
   {
    "scenes": [
-    10,
+    11,
     15
    ],
    "title": "La ola más alta de la historia subió 524 metros #Shorts",
@@ -329,7 +329,7 @@
   {
    "scenes": [
     16,
-    21
+    20
    ],
    "title": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
    "publish_offset_hours": 43,

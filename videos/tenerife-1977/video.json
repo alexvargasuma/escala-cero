@@ -36,7 +36,7 @@
    ]
   },
   {
-   "narration": "Es el peor accidente de la historia de la aviación: 583 muertos. Y ninguno de los dos aviones tenía que estar en Tenerife ese día.",
+   "narration": "Es el peor accidente de la historia de la aviación: 583 muertos. Y ninguno de los dos aviones debía estar allí.",
    "prompt": "Two stylized jumbo jet silhouettes facing each other on a foggy runway at dusk, red alert lights blinking",
    "sfx": [
     "wind"
@@ -52,7 +52,7 @@
    ]
   },
   {
-   "narration": "27 de marzo de 1977, 13:15. Estalla una bomba en la terminal del aeropuerto de Gran Canaria. La ha puesto un grupo independentista canario.",
+   "narration": "27 de marzo de 1977, 13:15. Estalla una bomba de un grupo independentista en el aeropuerto de Gran Canaria.",
    "prompt": "1970s airport terminal hall filled with smoke after an explosion, broken glass on the floor, seen from a distance",
    "chapter": "Una bomba en Gran Canaria",
    "sfx": [
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "narration": "Ante la amenaza de una segunda bomba, cierran el aeropuerto. Los vuelos se desvían a Los Rodeos, en el norte de Tenerife: un aeródromo pequeño, con una sola pista.",
+   "narration": "Ante la amenaza de otra bomba, cierran el aeropuerto. Los vuelos se desvían a Los Rodeos, en Tenerife: un aeródromo pequeño, con una sola pista.",
    "prompt": "Small mountain airport on a green island with a single runway, surrounded by hills and low clouds, seen from above",
    "sfx": [
     "wind"
@@ -84,15 +84,11 @@
    ]
   },
   {
-   "narration": "Dos de ellos son Boeing 747: el vuelo 4805 de KLM, desde Ámsterdam, y el 1736 de Pan Am, que viene de Los Ángeles y Nueva York.",
+   "narration": "Dos son Boeing 747: el vuelo 4805 de KLM, desde Ámsterdam, y el 1736 de Pan Am, desde Nueva York.",
    "prompt": "Two jumbo jets parked nose to tail on a narrow taxiway, one blue and white, one white with a pale blue stripe, ground crew far away"
   },
   {
-   "narration": "Al mando del KLM está Jacob van Zanten, jefe de instrucción de vuelo de la aerolínea. Su foto aparece en los anuncios de la compañía.",
-   "prompt": "1970s airline magazine lying open on a passenger seat showing the silhouette of a pilot in uniform, soft cabin light"
-  },
-  {
-   "narration": "Para ganar tiempo, Van Zanten decide repostar allí: más de 45 toneladas de combustible, unos 35 minutos. El Pan Am, que ya podría irse, queda bloqueado detrás.",
+   "narration": "Para ganar tiempo, el capitán del KLM, Jacob van Zanten, reposta allí: más de 45 toneladas de combustible. El Pan Am queda bloqueado detrás.",
    "prompt": "Fuel truck connected to the wing of a jumbo jet on a crowded apron, hoses on the ground, grey afternoon, another jet waiting behind",
    "captions": [
     {
@@ -115,14 +111,14 @@
    ]
   },
   {
-   "narration": "Pasadas las cinco de la tarde, la torre manda a los dos 747 rodar por la propia pista. El KLM delante: debe recorrerla entera y dar media vuelta al final.",
+   "narration": "Pasadas las cinco, la torre manda a los dos 747 rodar por la propia pista. El KLM, delante, hasta el final, donde da media vuelta.",
    "prompt": "Jumbo jet taxiing slowly along a runway into fog, its tail lights fading, a second jet following far behind",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "Al Pan Am le ordenan dejar la pista por la tercera salida, la C3. Pero la C3 exige un giro de 148 grados, y luego otro. Con un 747, casi imposible.",
+   "narration": "Al Pan Am le ordenan salir por la tercera salida, la C3. Pero exige un giro de 148 grados, y luego otro. Con un 747, casi imposible.",
    "prompt": "Diagram of the Los Rodeos runway with exits C1 to C4, the Pan Am past exit C3 and the KLM at the far end",
    "draw": "pista_los_rodeos",
    "captions": [
@@ -172,14 +168,14 @@
    ]
   },
   {
-   "narration": "La torre les da la ruta de salida. No el permiso para despegar. Y el KLM contesta: «We are now at takeoff». ¿Estamos despegando? ¿O estamos listos para despegar?",
+   "narration": "La torre les da la ruta de salida, no el permiso para despegar. Y el KLM contesta: «We are now at takeoff». ¿Despegando, o listos para despegar?",
    "prompt": "Old aviation radio microphone and headset hanging in a dim cockpit, a red indicator light glowing",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "La torre responde «OK». Dos segundos después añade: «Espere para despegar, le llamaré». Pero en ese mismo instante el Pan Am avisa: «Seguimos rodando por la pista».",
+   "narration": "La torre dice «OK». Dos segundos después: «Espere para despegar, le llamaré». Pero a la vez, el Pan Am avisa: «Seguimos rodando por la pista».",
    "prompt": "Abstract visualization of two radio sound waves colliding in mid air above a foggy runway, sparks where they meet",
    "sfx": [
     "whoosh",
@@ -257,7 +253,7 @@
    ]
   },
   {
-   "narration": "Mueren las 248 personas del KLM. En el Pan Am, 335. Sobreviven 61, muchos saltando desde el ala, entre el fuego.",
+   "narration": "Mueren las 248 personas del KLM y 335 en el Pan Am. Sobreviven 61, muchos saltando desde el ala.",
    "prompt": "Burning aircraft fuselage in fog with tiny silhouettes running away across wet grass, seen from far away",
    "sfx": [
     "crackle"
@@ -273,14 +269,7 @@
    ]
   },
   {
-   "narration": "Con la niebla, los bomberos encuentran primero un solo avión. El fuego no se apaga en horas.",
-   "prompt": "1970s fire trucks with spinning lights driving into dense fog, a faint orange glow ahead",
-   "sfx": [
-    "siren"
-   ]
-  },
-  {
-   "narration": "¿Se pudo evitar? Sí. Y por eso cambió la aviación. Hoy la palabra «takeoff», despegue, solo se usa para dar el permiso, «OK» ya no vale como respuesta, y los copilotos aprenden a llevarle la contraria al capitán.",
+   "narration": "¿Se pudo evitar? Sí, y por eso cambió la aviación. Hoy «takeoff» solo se dice al dar el permiso, «OK» ya no vale como respuesta y los copilotos aprenden a contradecir al capitán.",
    "prompt": "Modern air traffic control room at night with green radar screens glowing, calm and orderly",
    "chapter": "¿Se pudo evitar?",
    "sfx": [
@@ -288,7 +277,7 @@
    ]
   },
   {
-   "narration": "Cada vez que subes a un avión, vuelas más seguro por lo que pasó en Tenerife. Una bomba, la niebla y una frase mal entendida. En el próximo vídeo, otro aviso que nadie escuchó: Armero.",
+   "narration": "Cada vez que vuelas, vuelas más seguro por lo que pasó en Tenerife. Una bomba, la niebla y una frase mal entendida. En el próximo vídeo, otro aviso que nadie escuchó: Armero.",
    "prompt": "White spiral staircase shaped memorial on a green hill overlooking the ocean at sunset, seen from afar",
    "sfx": [
     "wind"
@@ -340,8 +329,8 @@
  "shorts": [
   {
    "scenes": [
-    13,
-    17
+    12,
+    15
    ],
    "title": "La frase de radio que causó el peor accidente aéreo #Shorts",
    "publish_offset_hours": 19,
@@ -349,8 +338,8 @@
   },
   {
    "scenes": [
-    18,
-    22
+    17,
+    20
    ],
    "title": "9 segundos para apartar un Boeing 747 #Shorts",
    "publish_offset_hours": 43,
@@ -364,14 +353,14 @@
  },
  "thumbnail_fallback_scenes": [
   1,
-  21,
   20,
-  11,
-  9,
-  13,
-  2,
   19,
-  23,
-  18
+  10,
+  8,
+  12,
+  2,
+  18,
+  21,
+  17
  ]
 }

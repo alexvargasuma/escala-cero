@@ -1,0 +1,390 @@
+{
+ "id": "krakatoa-1883",
+ "title": "Krakatoa minuto a minuto: el ruido más fuerte de la historia",
+ "description": "26 y 27 de agosto de 1883. El volcán Krakatoa, entre Java y Sumatra, explota cuatro veces. La de las 10:02 se oyó a 4.800 kilómetros y su onda de presión dio la vuelta al planeta más de tres veces. Las olas, de hasta 46 metros, mataron a 36.417 personas. Así fue, hora a hora.\n\n{chapters}\n\nFuentes: Simkin y Fiske (Smithsonian), Royal Society (1888), Wikipedia.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Krakatoa",
+  "Krakatoa 1883",
+  "el ruido más fuerte de la historia",
+  "erupción volcánica",
+  "tsunami",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Tú oyes Krakatoa a 4.800 kilómetros. Más de 36.000 mueren antes de entender qué pasa. ¿Por qué?",
+   "prompt": "Lonely island in the Indian Ocean at morning, a distant flash on the horizon and a visible ring of sound rippling across the sea",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 4800,
+     "suffix": " KM",
+     "label": "y se oyó",
+     "at": 0.2,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la erupción de Krakatoa, en 1883, contada hora a hora. El ruido más fuerte que la humanidad ha medido jamás.",
+   "prompt": "Victorian-era barometer and brass instruments on a ship's desk, the needle jumping, lamp light",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Krakatoa es una isla volcánica en el estrecho de la Sonda, entre Java y Sumatra, en lo que hoy es Indonesia. Por allí pasan barcos de medio mundo.",
+   "prompt": "Stylized map of a narrow tropical strait between two large islands with a small volcanic island in the middle, sailing ships crossing",
+   "chapter": "Antes",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "El 20 de mayo de 1883 el volcán despierta. Pequeñas explosiones, ceniza, columnas de vapor. Durante semanas, casi un espectáculo.",
+   "prompt": "Small tropical volcanic island puffing grey steam columns, a passenger steamship watching from a safe distance, sunny day",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "20 mayo 1883",
+     "label": "Krakatoa despierta",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Domingo 26 de agosto, 13:00. Empieza la fase final.",
+   "prompt": "Volcanic island at midday, the sky suddenly darkening above it, palm trees bending in a hot wind",
+   "chapter": "26 de agosto, 13:00",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "26 ago · 13:00",
+     "label": "Estrecho de la Sonda",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "A las dos de la tarde, una nube negra de ceniza sube hasta 27 kilómetros de altura.",
+   "prompt": "Gigantic black ash column rising from a small island into the stratosphere, tiny sailing ships below for scale",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 27,
+     "suffix": " KM",
+     "label": "de columna de ceniza",
+     "at": 0.8,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "A las cinco, las explosiones se oyen en toda Java. Y a las cinco y media, las primeras olas golpean las costas.",
+   "prompt": "Coastal village of stilt houses on Java at sunset, the sea suddenly surging between the houses, ash falling",
+   "sfx": [
+    "water",
+    "rumble"
+   ]
+  },
+  {
+   "narration": "Llega la noche. Cae ceniza, cae piedra pómez caliente. Nadie en la costa puede dormir.",
+   "prompt": "Night over a tropical coast lit by red volcanic lightning, hot pumice stones splashing into the dark water",
+   "sfx": [
+    "crackle",
+    "rumble"
+   ],
+   "shake": 3
+  },
+  {
+   "narration": "Lunes 27 de agosto. 5:30 de la mañana: primera gran explosión. Un tsunami sale hacia Telok Betong, en Sumatra.",
+   "prompt": "Dawn explosion on a volcanic island sending a dark ring of wave outward across a calm sea",
+   "chapter": "27 de agosto",
+   "sfx": [
+    "impact",
+    "water"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "05:30",
+     "label": "Primera explosión",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "6:44: segunda explosión.",
+   "prompt": "Second violent burst of grey ash from the flank of a volcanic island, early morning pale sky",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 5,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "06:44",
+     "label": "Segunda explosión",
+     "at": 0.1,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "10:02. La tercera. La más grande.",
+   "prompt": "Colossal white and orange explosion tearing apart a volcanic island, shock wave visibly flattening the sea around it",
+   "chapter": "10:02",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 10,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "10:02",
+     "label": "La gran explosión",
+     "at": 0.1,
+     "shake": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En el Norham Castle, un barco a 64 kilómetros, a los marineros les estallan los tímpanos.",
+   "prompt": "Sailors on the deck of a Victorian steamship covering their ears, seen from behind, a dark cloud on the horizon",
+   "sfx": [
+    "whoosh"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 64,
+     "suffix": " KM",
+     "label": "y les estallan los tímpanos",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El estruendo se oye en Perth, en Australia, a 3.110 kilómetros. Y en la isla Rodrigues, a 4.800, en mitad del océano Índico.",
+   "prompt": "Map of the Indian Ocean with concentric red rings spreading from Indonesia to Australia and to a tiny island far to the west",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Los barómetros de todo el mundo registran la onda de presión siete veces en cinco días. Da la vuelta al planeta más de tres veces.",
+   "prompt": "Planet Earth seen from space with a thin glowing pressure ring wrapping around the globe several times",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 7,
+     "suffix": " VECES",
+     "label": "en los barómetros",
+     "at": 1.0,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Pero lo que mata no es el ruido. Es el mar.",
+   "prompt": "Calm turquoise sea along a tropical beach, the water line pulling back unnaturally, eerie stillness",
+   "chapter": "Las olas",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Olas de hasta 46 metros arrasan Merak, en Java. En Sumatra, de Telok Betong solo queda mar abierto.",
+   "prompt": "Towering dark wave crashing onto a colonial-era port town with warehouses and palm trees",
+   "sfx": [
+    "water",
+    "impact"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 46,
+     "suffix": " M",
+     "label": "de ola en Merak",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Un buque de vapor, el Berouw, aparece después kilómetros tierra adentro, entre la selva.",
+   "prompt": "Small iron steam gunboat stranded deep inside a tropical jungle, far from the sea, vines around its hull",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "10:41: un deslizamiento se lleva la mitad del cono principal. Más del 70 % del archipiélago ha desaparecido.",
+   "prompt": "Before and after style view of a volcanic island: half of the mountain cone missing, collapsed into the sea",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 70,
+     "suffix": " %",
+     "prefix": "+",
+     "label": "de la isla desaparecida",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La cifra oficial: 36.417 muertos. En la isla de Sebesi vivían unas 3.000 personas. No sobrevivió ninguna.",
+   "prompt": "Empty tropical island shore covered in grey mud and broken palm trunks under a pale sky",
+   "chapter": "El precio",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 36417,
+     "label": "muertos",
+     "at": 0.5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Durante meses, los atardeceres de medio mundo se vuelven rojo sangre. La ceniza en la atmósfera enfría el verano del hemisferio norte.",
+   "prompt": "Blood red sunset over a 19th century European city skyline with church spires, people on a bridge seen from afar",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Hay quien cree que ese cielo es el de El grito, de Edvard Munch.",
+   "prompt": "Wavy swirling blood red and orange sky over a dark fjord, expressionist style, a small bridge railing in the foreground",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Y en 1927, en el mismo lugar, algo empezó a salir del mar: Anak Krakatau. El hijo de Krakatoa. Y sigue activo. ¿Y si un día repite lo de su padre?",
+   "prompt": "Young volcanic cone rising out of the sea with a small plume of smoke, the rim of an old drowned caldera around it",
+   "chapter": "El hijo de Krakatoa",
+   "sfx": [
+    "rumble"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Volcanic island exploding with a visible shock ring over the sea",
+   "text": "10:02"
+  },
+  {
+   "prompt": "Sailors covering their ears on a ship deck facing a black cloud",
+   "text": "Lo oyeron a 4.800 km"
+  },
+  {
+   "prompt": "Earth from space wrapped by a glowing ring",
+   "text": "Dio 3 vueltas al mundo"
+  },
+  {
+   "prompt": "Giant wave over a colonial port with palm trees",
+   "text": "46 metros"
+  },
+  {
+   "prompt": "Steam gunboat stranded in a jungle",
+   "text": "¿Qué hace aquí?"
+  },
+  {
+   "prompt": "Island cut in half with the mountain missing",
+   "text": "Desapareció"
+  },
+  {
+   "prompt": "Blood red sky over a fjord",
+   "text": "El cielo de El grito"
+  },
+  {
+   "prompt": "Ash column 27 km high above tiny ships",
+   "text": "Krakatoa 1883"
+  },
+  {
+   "prompt": "Young volcano rising from the sea with smoke",
+   "text": "Su hijo sigue vivo"
+  },
+  {
+   "prompt": "Barometer needle jumping off the scale",
+   "text": "El ruido más fuerte"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    11,
+    14
+   ],
+   "title": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Krakatoa, 27 de agosto de 1883, 10:02: tímpanos rotos a 64 km, se oyó en Australia y la onda dio la vuelta al mundo."
+  },
+  {
+   "scenes": [
+    15,
+    19
+   ],
+   "title": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
+   "publish_offset_hours": 43,
+   "description": "Las olas de la erupción de Krakatoa de 1883 arrasaron Java y Sumatra: 36.417 muertos."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  11,
+  1,
+  16,
+  12,
+  17,
+  18,
+  6,
+  14,
+  20,
+  22
+ ]
+}

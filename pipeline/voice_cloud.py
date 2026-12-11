@@ -136,14 +136,18 @@ def heygen():
     if not OR_KEY:
         log(proveedor="heygen", ok=False, error="falta OPENROUTER_API_KEY")
         return
+    url = "https://openrouter.ai/api/v1/audio/speech"
+    hdr = {"Authorization": f"Bearer {OR_KEY}"}
+    # Voz inválida a propósito: el error suele listar las voces válidas
+    st, hd, raw = post(url, hdr, {"model": "heygen/heygen-voice-1-turbo:free", "input": "Hola.", "voice": "zzz_no_existe", "response_format": "pcm"})
+    log(proveedor="heygen", sondeo="voz inexistente", http=st, error=raw[:1500].decode("utf8", "replace"))
     for v in HEYGEN_VOICES:
         t0 = time.time()
-        st, hd, raw = post("https://openrouter.ai/api/v1/audio/speech", {"Authorization": f"Bearer {OR_KEY}"},
-                           {"model": "heygen/heygen-voice-1-turbo:free", "input": TEXT, "voice": v, "response_format": "mp3"})
+        st, hd, raw = post(url, hdr, {"model": "heygen/heygen-voice-1-turbo:free", "input": TEXT, "voice": v, "response_format": "pcm"})
         if st == 200 and len(raw) > 5000:
-            p = WORK / f"heygen_{v}.mp3"
+            p = WORK / f"heygen_{v}.pcm"
             p.write_bytes(raw)
-            to_mp3(p, f"heygen_{v}")
+            to_mp3(p, f"heygen_{v}", ["-f", "s16le", "-ar", "44100", "-ac", "1"])
             log(proveedor="heygen", voz=v, ok=True, segundos=round(time.time() - t0, 1), bytes=len(raw),
                 limites={k: x for k, x in hd.items() if "ratelimit" in k.lower() or "remaining" in k.lower()})
         else:
@@ -151,9 +155,9 @@ def heygen():
         time.sleep(3)
 
 
-for fn in (edge, gemini, heygen):
+for fn in ((heygen,) if os.environ.get("SOLO_HEYGEN") else (edge, gemini, heygen)):
     try:
         fn()
     except Exception as e:  # noqa: BLE001
         log(paso=fn.__name__, ok=False, error=repr(e))
-(OUT / "informe.json").write_text(json.dumps(REPORT, ensure_ascii=False, indent=1))
+(OUT / ("informe_heygen.json" if os.environ.get("SOLO_HEYGEN") else "informe.json")).write_text(json.dumps(REPORT, ensure_ascii=False, indent=1))

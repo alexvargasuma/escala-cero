@@ -1,0 +1,142 @@
+[
+ {
+  "proveedor": "edge",
+  "voz": "Alvaro",
+  "ok": true
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Charon",
+  "ok": true,
+  "segundos": 12.6,
+  "bytes": 2379440
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "ok": true,
+  "segundos": 11.6,
+  "bytes": 2277680
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Algenib",
+  "ok": true,
+  "segundos": 13.0,
+  "bytes": 2404400
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Alnilam",
+  "ok": true,
+  "segundos": 12.1,
+  "bytes": 2317040
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Rasalgethi",
+  "ok": true,
+  "segundos": 12.5,
+  "bytes": 2308400
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Gacrux",
+  "ok": true,
+  "segundos": 12.0,
+  "bytes": 2264240
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Enceladus",
+  "ok": true,
+  "segundos": 12.6,
+  "bytes": 2346800
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Iapetus",
+  "ok": true,
+  "segundos": 13.1,
+  "bytes": 2455280
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Charon",
+  "ok": true,
+  "segundos": 42.1,
+  "bytes": 2642446
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Orus",
+  "ok": true,
+  "segundos": 27.7,
+  "bytes": 2402446
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Algenib",
+  "ok": true,
+  "segundos": 22.0,
+  "bytes": 2214286
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Alnilam",
+  "ok": true,
+  "segundos": 64.9,
+  "bytes": 2241166
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Rasalgethi",
+  "ok": true,
+  "segundos": 32.0,
+  "bytes": 2465806
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Gacrux",
+  "ok": true,
+  "segundos": 66.9,
+  "bytes": 2550286
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Enceladus",
+  "ok": true,
+  "segundos": 32.1,
+  "bytes": 2490766
+ },
+ {
+  "proveedor": "gemini",
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Iapetus",
+  "ok": true,
+  "segundos": 50.0,
+  "bytes": 2308366
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "nadine",
+  "ok": false,
+  "http": 400,
+  "error": "{\"error\":{\"message\":\"response_format \\\"mp3\\\" is not supported by this provider. Supported: pcm.\",\"code\":400}}"
+ }
+]

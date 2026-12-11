@@ -1,0 +1,383 @@
+{
+ "id": "armero-1985",
+ "title": "Armero minuto a minuto: la noche en que el lodo borró una ciudad",
+ "description": "13 de noviembre de 1985. El Nevado del Ruiz llevaba meses avisando y un mapa de riesgos señalaba a Armero, en Colombia. Por la tarde cayó ceniza y la radio pidió calma. A las 21:09 la erupción fundió parte del hielo de la cumbre y, poco antes de las 23:30, ríos de lodo de hasta 30 metros entraron en la ciudad dormida. Más de 20.000 de sus casi 29.000 habitantes murieron. Así fue, hora a hora.\n\n{chapters}\n\nFuentes: USGS (Volcano Watch), Scientific American, National Academies Press.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Armero",
+  "tragedia de Armero",
+  "Nevado del Ruiz",
+  "Colombia 1985",
+  "Omayra Sánchez",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Armero, 1985: la radio te pide calma. Faltan 8 horas para que el lodo mate a más de 20.000 personas. ¿Por qué nadie huye?",
+   "prompt": "Small 1980s Colombian town street at dusk under falling grey ash, an old radio glowing on a windowsill in the foreground",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "wind"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 8,
+     "suffix": " H",
+     "label": "para el lodo",
+     "at": 0.2,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la noche del 13 de noviembre de 1985, contada hora a hora. Y la historia de por qué una ciudad entera se quedó quieta.",
+   "prompt": "Aerial night view of a sleeping small town in a green valley, a snow-capped volcano glowing faintly on the horizon",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Armero está en el Tolima, en Colombia. Casi 29.000 habitantes, campos de algodón y de arroz. Y a 48 kilómetros, el Nevado del Ruiz.",
+   "prompt": "Fertile tropical valley with white cotton fields and green rice paddies, a distant snow-capped volcano under a blue sky",
+   "chapter": "Antes",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 29000,
+     "label": "habitantes",
+     "at": 0.8,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El volcán lleva meses avisando: temblores, fumarolas y, en septiembre, una explosión.",
+   "prompt": "Snowy volcano summit with a thin plume of steam rising from its crater, cracks in the glacier ice",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 2
+  },
+  {
+   "narration": "En octubre se termina un mapa de riesgos. Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de 1845.",
+   "prompt": "Hand-drawn 1980s hazard map spread on a wooden desk with a red zone over a town in a valley, pencils and a coffee cup",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Octubre 1985",
+     "label": "Mapa de riesgos",
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El mapa se reparte. Pero se ignora, o se entiende mal.",
+   "prompt": "Stack of printed maps gathering dust in a 1980s government office, a ceiling fan and slanted afternoon light"
+  },
+  {
+   "narration": "13 de noviembre, 15:00. Columnas de ceniza negra salen del cráter.",
+   "prompt": "Black ash column rising from a snow-capped volcano into a pale afternoon sky",
+   "chapter": "15:00",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "13 nov · 15:00",
+     "label": "Nevado del Ruiz",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Por la tarde empieza a caer ceniza sobre Armero. El párroco y las autoridades piden lo mismo: calma, y quedarse en casa.",
+   "prompt": "Church square of a small Colombian town covered in a thin layer of grey ash, people with umbrellas seen from afar",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "La radio local insiste: tranquilos, la ceniza no es nada.",
+   "prompt": "Vintage 1980s transistor radio on a kitchen table dusted with grey ash, warm lamp light",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "17:00. Se reúne un comité de emergencias. La Cruz Roja de Ibagué ordena evacuar. Pero una tormenta corta la electricidad y la orden no llega.",
+   "prompt": "Heavy rain storm at night over a valley, power lines sparking, a town going dark",
+   "chapter": "17:00",
+   "sfx": [
+    "wind",
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "17:00",
+     "label": "Orden de evacuar",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Entre las cinco y las siete deja de caer ceniza. La gente respira. Muchos se van a dormir.",
+   "prompt": "Quiet residential street at twilight after the rain, warm lights in windows, puddles reflecting the sky",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "21:09. El Nevado del Ruiz entra en erupción de verdad.",
+   "prompt": "Wall clock showing 21:09 on a dark night background",
+   "draw": "reloj_21_09",
+   "chapter": "21:09",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 6
+  },
+  {
+   "narration": "La erupción funde parte del hielo de la cumbre. El agua arrastra ceniza, rocas y barro. Se forman lahares: ríos de lodo.",
+   "prompt": "Volcano summit erupting at night with glowing flows over melting glacier ice, clouds of steam everywhere",
+   "sfx": [
+    "rumble",
+    "crackle"
+   ],
+   "shake": 5
+  },
+  {
+   "narration": "Bajan por los cañones de los ríos a unos 60 kilómetros por hora.",
+   "prompt": "Torrent of grey mud and boulders roaring down a narrow river canyon at night, trees snapping",
+   "sfx": [
+    "water",
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 60,
+     "suffix": " KM/H",
+     "label": "baja el lodo",
+     "at": 0.5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "21:45. Defensa Civil intenta hablar con los responsables de Armero. No lo consigue. Por radioaficionado se oye al alcalde: no cree que haya mucho peligro.",
+   "prompt": "1980s ham radio station in a dim room, glowing dials and a microphone, rain streaming down the window",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "21:45",
+     "label": "Nadie contesta",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Poco antes de las 23:30, el primer frente de lodo llega a Armero. Casi todos duermen.",
+   "prompt": "Dark sleeping town street at night, a grey wave of mud appearing at the far end of the street under a single street lamp",
+   "chapter": "23:30",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "23:30",
+     "label": "Armero",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La primera ola tiene unos 30 metros de altura. Algunos supervivientes contarán que el primer lodo estaba frío. El siguiente, caliente.",
+   "prompt": "Towering wall of mud and debris crashing over rooftops at night",
+   "sfx": [
+    "impact",
+    "water"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 30,
+     "suffix": " M",
+     "label": "de lodo",
+     "at": 0.6,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Llegan tres o cuatro oleadas en menos de media hora. Se llevan casas, coches y árboles.",
+   "prompt": "Mudflow carrying wooden houses, cars and uprooted trees through a flooded town at night",
+   "sfx": [
+    "water",
+    "rumble"
+   ],
+   "shake": 4
+  },
+  {
+   "narration": "Al amanecer, Armero ya no existe. Más de 20.000 de sus vecinos han muerto: tres de cada cuatro.",
+   "prompt": "Dawn over a vast grey plain of drying mud where a town used to be, a few rooftops emerging",
+   "chapter": "La mañana",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 20000,
+     "prefix": "+",
+     "label": "muertos en Armero",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Los rescatistas avanzan por el barro. Una niña, Omayra Sánchez, queda atrapada entre los escombros. Resiste unas 60 horas. No sobrevive.",
+   "prompt": "Rescue helicopters hovering over a mud field at sunrise, tiny figures of rescuers wading below, seen from very far away",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "En total, la erupción mata a más de 23.000 personas. Es el segundo desastre volcánico más mortífero del siglo veinte.",
+   "prompt": "Field of simple white crosses on dried mud under a cloudy sky, a volcano in the distance",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 23000,
+     "prefix": "+",
+     "label": "muertos en total",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "¿Se pudo evitar? El volcán avisó durante meses, el mapa señalaba Armero y hubo horas para evacuar. Lo que falló fue la cadena de avisos.",
+   "prompt": "Row of old telephone poles with cut wires along a muddy road, stormy sky",
+   "chapter": "¿Se pudo evitar?",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Después de Armero, Colombia creó un programa especial de prevención de desastres. Hoy, donde estaba la ciudad, hay ruinas entre la hierba. Y el Nevado del Ruiz sigue activo. ¿Y si mañana la radio te volviera a pedir calma?",
+   "prompt": "Ruins of old buildings overgrown with tall grass and trees, a quiet memorial, soft afternoon light, a snowy volcano far away",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Wall of mud crashing over rooftops of a sleeping town at night",
+   "text": "23:30"
+  },
+  {
+   "prompt": "Old radio on a windowsill with ash falling outside",
+   "text": "«Calma»"
+  },
+  {
+   "prompt": "Snowy volcano erupting at night above a dark valley",
+   "text": "8 horas de aviso"
+  },
+  {
+   "prompt": "Hazard map with a red zone over a town",
+   "text": "Lo sabían"
+  },
+  {
+   "prompt": "Grey mud plain where a town used to be at dawn",
+   "text": "+20.000"
+  },
+  {
+   "prompt": "Clock at 21:09 over a red night sky",
+   "text": "21:09"
+  },
+  {
+   "prompt": "Mudflow racing down a canyon toward lights of a town",
+   "text": "¿Por qué no huyeron?"
+  },
+  {
+   "prompt": "Church square covered in ash with umbrellas",
+   "text": "Quedaos en casa"
+  },
+  {
+   "prompt": "Ruins overgrown with grass beneath a snowy volcano",
+   "text": "Armero 1985"
+  },
+  {
+   "prompt": "Cut telephone wires in a storm over a valley",
+   "text": "Nadie avisó"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    7,
+    11
+   ],
+   "title": "La radio les pidió calma 8 horas antes del desastre #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Armero, Colombia, 13 de noviembre de 1985: ceniza, avisos ignorados y una orden de evacuar que nunca llegó."
+  },
+  {
+   "scenes": [
+    12,
+    18
+   ],
+   "title": "21:09 a 23:30: así desapareció Armero #Shorts",
+   "publish_offset_hours": 43,
+   "description": "La erupción del Nevado del Ruiz fundió el hielo de la cumbre y el lodo llegó a Armero poco antes de las 23:30. Más de 20.000 muertos."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  17,
+  1,
+  12,
+  5,
+  19,
+  13,
+  16,
+  8,
+  23,
+  10
+ ]
+}

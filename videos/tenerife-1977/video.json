@@ -1,0 +1,377 @@
+{
+ "id": "tenerife-1977",
+ "title": "¿Por qué chocaron dos Boeing 747 en Tenerife? El peor accidente aéreo de la historia",
+ "description": "27 de marzo de 1977. Una bomba en Gran Canaria desvía cinco aviones a Los Rodeos, en Tenerife, un aeródromo pequeño con una sola pista. Con niebla, sin radar de tierra y con una frase de radio mal entendida, el KLM 4805 inicia el despegue sin autorización mientras el Pan Am 1736 sigue en la pista. 583 muertos. Así fueron los últimos minutos, y lo que cambió en la aviación después.\n\n{chapters}\n\nFuentes: PBS NOVA (transcripción de la caja negra), FAA Lessons Learned, SKYbrary.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Tenerife 1977",
+  "accidente de Los Rodeos",
+  "KLM Pan Am",
+  "peor accidente aéreo de la historia",
+  "Boeing 747",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Tú tienes 9 segundos para apartar tu 747 en Tenerife antes de morir. ¿Por qué el KLM despegó sin permiso?",
+   "prompt": "Huge jumbo jet nose bursting out of thick fog on a runway, seen from a low angle at ground level, red warning glow",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "whoosh"
+   ],
+   "shake": 5,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 9,
+     "label": "segundos",
+     "at": 0.2,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Es el peor accidente de la historia de la aviación: 583 muertos. Y ninguno de los dos aviones tenía que estar en Tenerife ese día.",
+   "prompt": "Two stylized jumbo jet silhouettes facing each other on a foggy runway at dusk, red alert lights blinking",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 583,
+     "label": "muertos",
+     "at": 0.9,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "27 de marzo de 1977, 13:15. Estalla una bomba en la terminal del aeropuerto de Gran Canaria. La ha puesto un grupo independentista canario.",
+   "prompt": "1970s airport terminal hall filled with smoke after an explosion, broken glass on the floor, seen from a distance",
+   "chapter": "Una bomba en Gran Canaria",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "27 marzo 1977",
+     "label": "Gran Canaria, 13:15",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Ante la amenaza de una segunda bomba, cierran el aeropuerto. Los vuelos se desvían a Los Rodeos, en el norte de Tenerife: un aeródromo pequeño, con una sola pista.",
+   "prompt": "Small mountain airport on a green island with a single runway, surrounded by hills and low clouds, seen from above",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Llegan cinco grandes aviones de pasajeros. No caben. Ocupan la plataforma y hasta la calle de rodaje.",
+   "prompt": "Crowded small airport apron packed with large 1970s airliners parked wing to wing along a taxiway, overcast sky",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Dos de ellos son Boeing 747: el vuelo 4805 de KLM, desde Ámsterdam, y el 1736 de Pan Am, que viene de Los Ángeles y Nueva York.",
+   "prompt": "Two jumbo jets parked nose to tail on a narrow taxiway, one blue and white, one white with a pale blue stripe, ground crew far away"
+  },
+  {
+   "narration": "Al mando del KLM está Jacob van Zanten, jefe de instrucción de vuelo de la aerolínea. Su foto aparece en los anuncios de la compañía.",
+   "prompt": "1970s airline magazine lying open on a passenger seat showing the silhouette of a pilot in uniform, soft cabin light"
+  },
+  {
+   "narration": "Para ganar tiempo, Van Zanten decide repostar allí: más de 45 toneladas de combustible, unos 35 minutos. El Pan Am, que ya podría irse, queda bloqueado detrás.",
+   "prompt": "Fuel truck connected to the wing of a jumbo jet on a crowded apron, hoses on the ground, grey afternoon, another jet waiting behind",
+   "captions": [
+    {
+     "kind": "count",
+     "value": 45,
+     "prefix": "+",
+     "suffix": " T",
+     "label": "de combustible",
+     "at": 1.5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Mientras, la niebla baja de las montañas. Y en Los Rodeos no hay radar de tierra: la torre no puede ver la pista.",
+   "prompt": "Thick fog rolling down green mountain slopes onto an airport, the control tower half hidden in white mist",
+   "chapter": "La niebla",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Pasadas las cinco de la tarde, la torre manda a los dos 747 rodar por la propia pista. El KLM delante: debe recorrerla entera y dar media vuelta al final.",
+   "prompt": "Jumbo jet taxiing slowly along a runway into fog, its tail lights fading, a second jet following far behind",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Al Pan Am le ordenan dejar la pista por la tercera salida, la C3. Pero la C3 exige un giro de 148 grados, y luego otro. Con un 747, casi imposible.",
+   "prompt": "Diagram of the Los Rodeos runway with exits C1 to C4, the Pan Am past exit C3 and the KLM at the far end",
+   "draw": "pista_los_rodeos",
+   "captions": [
+    {
+     "kind": "count",
+     "value": 148,
+     "suffix": "°",
+     "label": "giro en la salida C3",
+     "at": 2.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La visibilidad baja de los 100 metros. La tripulación del Pan Am cuenta las salidas casi a ciegas y sigue rodando.",
+   "prompt": "View from a cockpit window into dense white fog, faint runway centerline lights disappearing ahead",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 100,
+     "prefix": "<",
+     "suffix": " M",
+     "label": "de visibilidad",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En el otro extremo, el KLM ya está alineado. 17:05. Van Zanten empuja las palancas de gases. Su copiloto le frena: «Espera, no tenemos la autorización».",
+   "prompt": "Four throttle levers in a 1970s jumbo jet cockpit with a gloved hand pushing them forward, instrument panel glowing amber",
+   "chapter": "17:06",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "17:05",
+     "label": "Los Rodeos, Tenerife",
+     "at": 0.8,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La torre les da la ruta de salida. No el permiso para despegar. Y el KLM contesta: «We are now at takeoff». ¿Estamos despegando? ¿O estamos listos para despegar?",
+   "prompt": "Old aviation radio microphone and headset hanging in a dim cockpit, a red indicator light glowing",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "La torre responde «OK». Dos segundos después añade: «Espere para despegar, le llamaré». Pero en ese mismo instante el Pan Am avisa: «Seguimos rodando por la pista».",
+   "prompt": "Abstract visualization of two radio sound waves colliding in mid air above a foggy runway, sparks where they meet",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ]
+  },
+  {
+   "narration": "Las dos frases se pisan en la radio. En la cabina del KLM solo se oye un pitido.",
+   "prompt": "Cockpit loudspeaker grille vibrating with jagged red static lines coming out of it, dark background",
+   "sfx": [
+    "siren"
+   ]
+  },
+  {
+   "narration": "El mecánico de vuelo del KLM duda: «¿No ha despejado ese Pan Am?». Van Zanten responde, tajante: «Oh, sí».",
+   "prompt": "Three pilots in a 1970s cockpit seen from behind as dark silhouettes, runway lights rushing through fog ahead",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "narration": "En el Pan Am, el capitán Victor Grubbs ve unas luces que se acercan entre la niebla. Quedan unos nueve segundos.",
+   "prompt": "Bright landing lights emerging out of fog straight ahead on a runway, seen from inside a cockpit, blurred windshield",
+   "chapter": "Nueve segundos",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 3
+  },
+  {
+   "narration": "«¡Fuera! ¡Fuera! ¡Fuera!», grita el copiloto, Robert Bragg. Grubbs mete toda la potencia y gira a la izquierda, hacia la hierba.",
+   "prompt": "Jumbo jet swerving off a runway toward the grass at full power, engines blasting, fog swirling around it",
+   "sfx": [
+    "whoosh",
+    "rumble"
+   ],
+   "shake": 5
+  },
+  {
+   "narration": "Van Zanten ve al Pan Am demasiado tarde. Tira de los mandos y el KLM llega a despegar, a unos 260 kilómetros por hora. Le faltan metros.",
+   "prompt": "Jumbo jet lifting off with its tail scraping the runway in a shower of sparks, fog all around",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 260,
+     "suffix": " KM/H",
+     "label": "al despegar",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "17:06 y 47 segundos. El tren de aterrizaje y los motores del KLM arrancan el techo del Pan Am. El KLM cae unos 150 metros más allá y estalla en llamas.",
+   "prompt": "Massive fireball on a foggy runway at dusk, wreckage of a large aircraft, thick black smoke rising",
+   "chapter": "El choque",
+   "sfx": [
+    "impact",
+    "crackle"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "17:06:47",
+     "label": "Choque",
+     "at": 0.2,
+     "shake": 4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Mueren las 248 personas del KLM. En el Pan Am, 335. Sobreviven 61, muchos saltando desde el ala, entre el fuego.",
+   "prompt": "Burning aircraft fuselage in fog with tiny silhouettes running away across wet grass, seen from far away",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 61,
+     "label": "supervivientes",
+     "at": 2.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Con la niebla, los bomberos encuentran primero un solo avión. El fuego no se apaga en horas.",
+   "prompt": "1970s fire trucks with spinning lights driving into dense fog, a faint orange glow ahead",
+   "sfx": [
+    "siren"
+   ]
+  },
+  {
+   "narration": "¿Se pudo evitar? Sí. Y por eso cambió la aviación. Hoy la palabra «takeoff», despegue, solo se usa para dar el permiso, «OK» ya no vale como respuesta, y los copilotos aprenden a llevarle la contraria al capitán.",
+   "prompt": "Modern air traffic control room at night with green radar screens glowing, calm and orderly",
+   "chapter": "¿Se pudo evitar?",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Cada vez que subes a un avión, vuelas más seguro por lo que pasó en Tenerife. Una bomba, la niebla y una frase mal entendida. En el próximo vídeo, otro aviso que nadie escuchó: Armero.",
+   "prompt": "White spiral staircase shaped memorial on a green hill overlooking the ocean at sunset, seen from afar",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Two jumbo jets head to head on a foggy runway, red glow between them",
+   "text": "583"
+  },
+  {
+   "prompt": "Jumbo jet nose bursting out of fog straight at the viewer",
+   "text": "9 segundos"
+  },
+  {
+   "prompt": "Cockpit radio microphone with red static lines",
+   "text": "¿Qué entendió?"
+  },
+  {
+   "prompt": "Runway diagram with a red exit marked and two planes",
+   "text": "Salida C3"
+  },
+  {
+   "prompt": "Jumbo jet taking off with tail sparks over another plane",
+   "text": "Sin permiso"
+  },
+  {
+   "prompt": "Control tower hidden in thick fog",
+   "text": "La torre no veía"
+  },
+  {
+   "prompt": "Fireball on a runway in the fog at dusk",
+   "text": "Tenerife 1977"
+  },
+  {
+   "prompt": "Throttle levers pushed forward in an old cockpit",
+   "text": "¿Por qué despegó?"
+  },
+  {
+   "prompt": "Island airport under heavy clouds with crowded planes",
+   "text": "Una sola pista"
+  },
+  {
+   "prompt": "Silhouettes of pilots in a cockpit facing a wall of fog",
+   "text": "«Oh, sí»"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    13,
+    17
+   ],
+   "title": "La frase de radio que causó el peor accidente aéreo #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Tenerife, 27 de marzo de 1977, 17:06. «We are now at takeoff»: dos mensajes se pisaron en la radio y el KLM empezó a despegar con el Pan Am en la pista."
+  },
+  {
+   "scenes": [
+    18,
+    22
+   ],
+   "title": "9 segundos para apartar un Boeing 747 #Shorts",
+   "publish_offset_hours": 43,
+   "description": "Los últimos segundos del accidente de Tenerife de 1977: 583 muertos, 61 supervivientes."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  21,
+  20,
+  11,
+  9,
+  13,
+  2,
+  19,
+  23,
+  18
+ ]
+}

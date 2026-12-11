@@ -1,0 +1,65 @@
+name: Cola de producción
+
+# Produce y programa en YouTube el siguiente vídeo de cola.json (lun/mié/vie/sáb 18:00 Madrid).
+# Corre dos veces al día: justo después de que se renueve la cuota de Cloudflare y a mediodía como reintento.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 0 * * *"
+    - cron: "40 12 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cola-produccion
+  cancel-in-progress: false
+
+jobs:
+  elegir:
+    runs-on: ubuntu-24.04
+    outputs:
+      video: ${{ steps.cola.outputs.video }}
+      publish_at: ${{ steps.cola.outputs.publish_at }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: cola
+        run: python pipeline/cola.py siguiente
+      - name: Guardar la cola si se ha movido alguna fecha
+        if: ${{ steps.cola.outputs.cola_cambiada == 'true' }}
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cola.json
+          git commit -m "Cola: fecha movida al siguiente hueco libre" && git pull --rebase -q && git push
+
+  producir:
+    needs: elegir
+    if: ${{ needs.elegir.outputs.video != '' }}
+    uses: ./.github/workflows/produce.yml
+    with:
+      video: ${{ needs.elegir.outputs.video }}
+      upload: true
+      publish_at: ${{ needs.elegir.outputs.publish_at }}
+    secrets: inherit
+
+  marcar:
+    needs: [elegir, producir]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          git pull -q
+          python pipeline/cola.py hecho "${{ needs.elegir.outputs.video }}"
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cola.json
+          git commit -m "Cola: ${{ needs.elegir.outputs.video }} subido y programado" && git pull --rebase -q && git push

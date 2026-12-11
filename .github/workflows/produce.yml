@@ -26,6 +26,14 @@ on:
         description: "Programar publicación (UTC, ej. 2026-12-14T17:00:00Z). Vacío = queda privado"
         required: false
         default: ""
+  workflow_call:  # lo usa la «Cola de producción»
+    inputs:
+      video: {type: string, required: true}
+      upload: {type: boolean, default: false}
+      seed_run_id: {type: string, default: ""}
+      fake_quota: {type: boolean, default: false}
+      fake_images: {type: boolean, default: false}
+      publish_at: {type: string, default: ""}
 
 permissions:
   contents: write
@@ -35,9 +43,6 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
-      - name: Solo ejecutar la subida programada en 2026
-        if: ${{ github.event_name == 'schedule' }}
-        run: '[ "$(date -u +%Y)" = "2026" ] || { echo "Fuera de fecha, no se hace nada"; exit 1; }'
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -77,8 +82,8 @@ jobs:
           FAKE_IMAGES: ${{ inputs.fake_images }}
           FAKE_QUOTA: ${{ inputs.fake_quota }}
           VIDEO: ${{ inputs.video || 'valdivia-1960' }}
-          UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
-          PUBLISH_AT: ${{ github.event_name == 'schedule' && '2026-12-11T17:00:00Z' || inputs.publish_at }}
+          UPLOAD: ${{ inputs.upload }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
           args=""
           if [ "$UPLOAD" = "true" ]; then args="--upload"; fi
@@ -103,10 +108,10 @@ jobs:
             build/${{ inputs.video || 'valdivia-1960' }}/thumbs/scores.json
           retention-days: 14
       - name: Registrar escenas usadas
-        if: ${{ github.event_name == 'schedule' || inputs.upload }}
+        if: ${{ inputs.upload }}
         continue-on-error: true
         run: |
           git config user.name "escala-cero-bot"
           git config user.email "bot@users.noreply.github.com"
           git add registry.json
-          git commit -m "Registra escenas de ${{ inputs.video || 'valdivia-1960' }}" && git push
+          git commit -m "Registra escenas de ${{ inputs.video || 'valdivia-1960' }}" && git pull --rebase -q && git push

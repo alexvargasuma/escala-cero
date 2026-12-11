@@ -76,4 +76,100 @@ def circulos_energia(out: Path) -> Path:
     return _save(img, out)
 
 
-DIBUJOS = {"reloj_15_11": reloj_15_11, "circulos_energia": circulos_energia}
+NIGHT, NIGHT_LIGHT = (18, 32, 48), (40, 62, 82)
+
+
+def reloj_21_09(out: Path) -> Path:
+    """Reloj marcando las 21:09 sobre fondo nocturno (erupción del Nevado del Ruiz, Armero 1985)."""
+    img, d = _canvas(NIGHT)
+    cx, cy, r = W * S // 2, H * S // 2, 330 * S
+    d.ellipse((cx - r - 40 * S, cy - r - 40 * S, cx + r + 40 * S, cy + r + 40 * S), fill=(214, 58, 47, 60))  # halo rojo
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=RED)
+    d.ellipse((cx - r + 26 * S, cy - r + 26 * S, cx + r - 26 * S, cy + r - 26 * S), fill=CREAM)
+    inner = r - 26 * S
+    for k in range(60):
+        a = math.radians(k * 6 - 90)
+        long = k % 5 == 0
+        r1, r2 = inner - (34 if long else 16) * S, inner - 6 * S
+        d.line((cx + r1 * math.cos(a), cy + r1 * math.sin(a), cx + r2 * math.cos(a), cy + r2 * math.sin(a)),
+               fill=NIGHT, width=(7 if long else 3) * S)
+    f = _font(66)
+    for n in range(1, 13):
+        a = math.radians(n * 30 - 90)
+        rr = inner - 84 * S
+        d.text((cx + rr * math.cos(a), cy + rr * math.sin(a)), str(n), font=f, fill=NIGHT, anchor="mm")
+    hour_a = math.radians((9 + 9 / 60) * 30 - 90)   # 21:09 -> las 9 y 9 minutos
+    min_a = math.radians(9 * 6 - 90)
+    for ang, length, width in ((hour_a, 150, 20), (min_a, 235, 13)):
+        d.line((cx, cy, cx + length * S * math.cos(ang), cy + length * S * math.sin(ang)), fill=NIGHT, width=width * S)
+    d.ellipse((cx - 20 * S, cy - 20 * S, cx + 20 * S, cy + 20 * S), fill=RED)
+    return _save(img.filter(ImageFilter.GaussianBlur(0.3)), out)
+
+
+def altura_lituya(out: Path) -> Path:
+    """Altura a escala: Torre Eiffel (330 m), Empire State (381 m hasta la azotea) y la ola de Lituya Bay (524 m)."""
+    img, d = _canvas(CREAM)
+    ground = int(H * S * 0.88)
+    d.rectangle((0, ground, W * S, H * S), fill=DEEP_OCHRE)
+    px_per_m = (ground - 110 * S) / 524
+    items = [("TORRE EIFFEL", 330, PETROL, 250), ("EMPIRE STATE", 381, PETROL, 560), ("LITUYA BAY", 524, RED, 990)]
+    fl, fv = _font(34), _font(58)
+    for label, m, col, cx in items:
+        h = int(m * px_per_m)
+        cx *= S
+        if label == "TORRE EIFFEL":  # silueta triangular
+            d.polygon([(cx - 95 * S, ground), (cx, ground - h), (cx + 95 * S, ground)], fill=col)
+        elif label == "EMPIRE STATE":  # silueta escalonada
+            d.rectangle((cx - 70 * S, ground - int(h * 0.75), cx + 70 * S, ground), fill=col)
+            d.rectangle((cx - 45 * S, ground - int(h * 0.92), cx + 45 * S, ground), fill=col)
+            d.rectangle((cx - 16 * S, ground - h, cx + 16 * S, ground), fill=col)
+        else:  # ola: ladera con la marca del agua
+            d.polygon([(cx - 230 * S, ground), (cx + 60 * S, ground - h), (cx + 230 * S, ground - h), (cx + 230 * S, ground)], fill=(120, 140, 100))
+            d.polygon([(cx - 230 * S, ground), (cx + 60 * S, ground - h), (cx - 30 * S, ground - h + 40 * S), (cx - 260 * S, ground)], fill=col)
+            d.line((cx - 260 * S, ground - h, cx + 260 * S, ground - h), fill=RED, width=5 * S)
+        d.text((cx, ground - h - 50 * S), f"{m} M", font=fv, fill=col, anchor="mm")
+        d.text((cx, ground + 45 * S), label, font=fl, fill=CREAM, anchor="mm")
+    return _save(img, out)
+
+
+def pista_los_rodeos(out: Path) -> Path:
+    """Esquema de la pista de Los Rodeos: el KLM al final, el Pan Am pasando la salida C3, niebla."""
+    img, d = _canvas(PETROL)
+    y0, y1 = int(H * S * 0.42), int(H * S * 0.58)
+    x0, x1 = 80 * S, (W - 80) * S
+    d.rectangle((x0, y0, x1, y1), fill=(70, 74, 78))
+    for x in range(x0 + 40 * S, x1 - 40 * S, 90 * S):  # eje de pista
+        d.rectangle((x, (y0 + y1) // 2 - 4 * S, x + 50 * S, (y0 + y1) // 2 + 4 * S), fill=CREAM)
+    d.rectangle((x0, y0 - 150 * S, x1, y0 - 110 * S), fill=(70, 74, 78))  # calle de rodaje paralela
+    f = _font(40)
+    exits = [("C1", 0.20), ("C2", 0.38), ("C3", 0.56), ("C4", 0.74)]
+    for name, fx in exits:
+        x = x0 + int((x1 - x0) * fx)
+        # salidas oblicuas hacia atrás (la C3 exigía un giro de 148 grados)
+        d.polygon([(x, y0), (x + 34 * S, y0), (x - 110 * S, y0 - 110 * S), (x - 144 * S, y0 - 110 * S)], fill=(70, 74, 78))
+        d.text((x - 40 * S, y0 - 60 * S), name, font=f, fill=RED if name == "C3" else CREAM, anchor="mm")
+
+    def plane(cx, cy, facing, col):
+        s = 1 if facing == "right" else -1
+        d.polygon([(cx + s * 70 * S, cy), (cx - s * 60 * S, cy - 12 * S), (cx - s * 60 * S, cy + 12 * S)], fill=col)
+        d.polygon([(cx + s * 5 * S, cy), (cx - s * 25 * S, cy - 60 * S), (cx - s * 35 * S, cy - 60 * S), (cx - s * 20 * S, cy)], fill=col)
+        d.polygon([(cx + s * 5 * S, cy), (cx - s * 25 * S, cy + 60 * S), (cx - s * 35 * S, cy + 60 * S), (cx - s * 20 * S, cy)], fill=col)
+
+    yc = (y0 + y1) // 2
+    plane(x0 + int((x1 - x0) * 0.66), yc, "right", ORANGE)   # Pan Am, ya pasada la C3
+    plane(x1 - 40 * S, yc, "left", RED)                       # KLM, alineado en la cabecera
+    fb = _font(46)
+    d.text((x0 + int((x1 - x0) * 0.66), y1 + 90 * S), "PAN AM", font=fb, fill=ORANGE, anchor="mm")
+    d.text((x1 - 90 * S, y1 + 90 * S), "KLM", font=fb, fill=RED, anchor="mm")
+    fog = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fog)
+    for k in range(9):  # bancos de niebla
+        cx = x0 + (k * 173 * S) % (x1 - x0)
+        fd.ellipse((cx - 260 * S, yc - 200 * S, cx + 260 * S, yc + 200 * S), fill=(235, 235, 235, 55))
+    fog = fog.filter(ImageFilter.GaussianBlur(40 * S))
+    img = Image.alpha_composite(img.convert("RGBA"), fog).convert("RGB")
+    return _save(img, out)
+
+
+DIBUJOS = {"reloj_15_11": reloj_15_11, "circulos_energia": circulos_energia, "reloj_21_09": reloj_21_09,
+           "altura_lituya": altura_lituya, "pista_los_rodeos": pista_los_rodeos}

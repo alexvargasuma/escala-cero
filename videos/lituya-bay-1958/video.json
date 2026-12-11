@@ -1,0 +1,356 @@
+{
+ "id": "lituya-bay-1958",
+ "title": "La ola más alta de la historia: 524 metros en Alaska (y había 3 barcos dentro)",
+ "description": "El 9 de julio de 1958, a las 22:15, un terremoto de magnitud 7,8 rompió la falla de Fairweather, en Alaska. Unos 30 millones de metros cúbicos de roca cayeron en Lituya Bay y el agua subió 524 metros por la ladera de enfrente: la ola más alta jamás registrada. Dentro de la bahía había tres barcos de pesca. Esta es la historia de quién sobrevivió y cómo.\n\n{chapters}\n\nFuentes: USGS (Don J. Miller, Professional Paper 354-C), Alaska Earthquake Center, NASA Earth Observatory.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Lituya Bay",
+  "megatsunami",
+  "la ola más alta de la historia",
+  "tsunami Alaska 1958",
+  "desastres naturales",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Tú estás en Lituya Bay, 1958, con tu hijo de 7 años. El agua sube 524 metros. ¿Cómo sobrevives?",
+   "prompt": "Tiny wooden fishing boat in a narrow Alaskan fjord at dusk, a colossal white wall of water rising behind it between snowy mountains",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 524,
+     "suffix": " M",
+     "label": "Lituya Bay, 1958",
+     "at": 0.2,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la historia real de la ola más alta jamás registrada. Y de los tres barcos que estaban dentro cuando llegó.",
+   "prompt": "Three small fishing boats anchored far apart in a calm fjord, seen from high above, long evening shadows",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Lituya Bay es un fiordo del sureste de Alaska, largo, estrecho y con forma de T. Su entrada es tan angosta que las corrientes la hacen peligrosa.",
+   "prompt": "Top-down stylized map of a T-shaped fjord cutting into a mountainous coast, glaciers at both arms of the T, a very narrow entrance to the sea",
+   "chapter": "Una bahía con cicatrices",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "Al fondo, dos glaciares. Y justo por la cabecera de la bahía pasa la falla de Fairweather.",
+   "prompt": "Two blue glaciers flowing down into the head of a fjord beneath jagged snowy peaks, a thin glowing red line crossing the mountains",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Quien miraba con atención veía algo raro en las laderas: hasta cierta altura, todos los árboles eran jóvenes. Como si algo hubiera arrancado el bosque antes.",
+   "prompt": "Forested mountain slope above a fjord with a sharp horizontal boundary: old dark tall trees above, young pale green trees below",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Ya había pasado. En 1854, en 1899 y en 1936, cuando el agua de la bahía subió 150 metros por la montaña.",
+   "prompt": "Old sepia-toned survey photograph style view of a fjord with bare stripes on the slopes, an explorer's notebook and compass in the foreground",
+   "captions": [
+    {
+     "kind": "count",
+     "value": 150,
+     "suffix": " M",
+     "label": "la ola de 1936",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "9 de julio de 1958. Es verano en Alaska y a las diez de la noche todavía hay luz.",
+   "prompt": "Midsummer Alaskan evening, low golden sun over a calm fjord with snowy peaks reflected in perfectly still water",
+   "chapter": "9 de julio, 22:15",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "9 julio 1958",
+     "label": "Lituya Bay, Alaska",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En la bahía hay tres barcos de pesca anclados. En el Edrie, Howard Ulrich y su hijo de siete años.",
+   "prompt": "Small wooden trolling fishing boat anchored in a quiet cove, a man and a small boy seen from far away on the deck, warm lamp light",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "En el Badger, el matrimonio Swanson. Y en el Sunmore, otro matrimonio: los Wagner.",
+   "prompt": "Two other fishing boats anchored near a long gravel spit at the mouth of a bay, pink evening sky",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "A las 22:15, la falla de Fairweather se rompe. Terremoto de magnitud 7,8.",
+   "prompt": "Snowy mountain ridge shaking violently, avalanches of snow pouring down the slopes, red glow along a fault line",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 7.8,
+     "decimals": 1,
+     "label": "Magnitud",
+     "at": 0.6,
+     "shake": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Durante más de un minuto, Ulrich ve cómo se sacuden las montañas. Y entonces oye un estruendo al fondo de la bahía.",
+   "prompt": "View from the deck of a fishing boat toward the far end of a fjord, mountains blurred by shaking, a huge dust cloud rising",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 4
+  },
+  {
+   "narration": "Unos 30 millones de metros cúbicos de roca se desprenden de golpe y caen al agua de Gilbert Inlet.",
+   "prompt": "Massive rock face collapsing from a mountainside into a narrow inlet next to a glacier, enormous dust cloud",
+   "chapter": "El desprendimiento",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 30,
+     "label": "millones de m³ de roca",
+     "at": 0.5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Unos 90 millones de toneladas. El agua no tiene a dónde ir.",
+   "prompt": "Cross-section diagram of a falling rock mass plunging into a deep inlet and pushing up a huge dome of water",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 90,
+     "label": "millones de toneladas",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Sale disparada contra la ladera de enfrente y sube hasta 524 metros de altura. Arranca el bosque entero, hasta dejar la roca desnuda.",
+   "prompt": "Gigantic splash of water climbing up a forested mountainside, trees being ripped away down to bare rock",
+   "chapter": "524 metros",
+   "sfx": [
+    "water",
+    "rumble"
+   ],
+   "shake": 6
+  },
+  {
+   "narration": "Para que te hagas una idea: más alto que la Torre Eiffel y más alto que el Empire State.",
+   "prompt": "Height comparison of the Eiffel Tower, the Empire State Building and the Lituya Bay wave run-up",
+   "draw": "altura_lituya",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Después, la ola recorre la bahía hacia el mar. Hacia los tres barcos.",
+   "prompt": "Wall of water racing down a long fjord between mountains toward the open sea, seen from high above",
+   "sfx": [
+    "water",
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Ulrich no consigue levar el ancla. Suelta toda la cadena, pone proa a la ola y le lanza un salvavidas a su hijo. Le dice que rece.",
+   "prompt": "Fishing boat turning its bow toward an approaching wave, anchor chain running out over the side, dramatic low angle",
+   "chapter": "Tres barcos",
+   "sfx": [
+    "wind",
+    "water"
+   ]
+  },
+  {
+   "narration": "La ola levanta el Edrie. La cadena del ancla se parte.",
+   "prompt": "Small boat lifted high on the crest of a dark green wave, a broken chain dangling from the bow",
+   "sfx": [
+    "impact",
+    "water"
+   ],
+   "shake": 6
+  },
+  {
+   "narration": "Ulrich lo mantiene a flote y, hacia las once, sale por la boca de la bahía. Padre e hijo están vivos.",
+   "prompt": "Small fishing boat escaping through a narrow ocean entrance at night, choppy water, last pale light on the horizon",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "El Badger no tiene tanta suerte. La ola lo lanza por encima de la lengua de tierra de la entrada y se hunde. Los Swanson escapan en un bote y los rescatan pasada la medianoche.",
+   "prompt": "Fishing boat being thrown over a gravel spit into the open sea, a tiny rowing skiff bobbing nearby",
+   "sfx": [
+    "water",
+    "impact"
+   ],
+   "shake": 4
+  },
+  {
+   "narration": "Del Sunmore no queda nada. A los Wagner nunca los encontraron.",
+   "prompt": "Empty dark water at the mouth of a bay with scattered floating wooden debris under a pale sky",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "El terremoto mató a cinco personas, todas en el agua. Tres de ellas en la isla Khantaak, cuando un tramo entero de playa se hundió en el mar.",
+   "prompt": "Stretch of island beach with berry bushes collapsing and sliding into the sea, evening light",
+   "chapter": "El precio",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 5,
+     "label": "muertos",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Después, el geólogo Don Miller estudió la bahía. La línea entre el bosque y la roca pelada marcaba exactamente hasta dónde había llegado el agua.",
+   "prompt": "Small 1950s seaplane flying over a fjord whose slopes show a sharp line between dark forest and bare pale rock",
+   "chapter": "La cicatriz",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "En cien años, Lituya Bay sufrió al menos cuatro olas gigantes. Desde 1958, ninguna más. La falla sigue ahí, y los glaciares también. ¿Y si la próxima vez hay alguien dentro? En el siguiente vídeo, otro desastre que nadie supo leer a tiempo.",
+   "prompt": "Aerial view of a calm fjord today, a faint bright stripe still visible on the green slopes, low clouds over the glaciers",
+   "chapter": "¿Volverá a pasar?",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Tiny fishing boat in front of a gigantic wave towering over mountains",
+   "text": "524 M"
+  },
+  {
+   "prompt": "Mountainside stripped bare by water up to a sharp line, tiny forest below",
+   "text": "Más alta que el Empire State"
+  },
+  {
+   "prompt": "Father and small boy seen from behind on a boat facing a huge wave",
+   "text": "Sobrevivieron"
+  },
+  {
+   "prompt": "Giant rockslide falling into a narrow blue inlet",
+   "text": "90 millones de toneladas"
+  },
+  {
+   "prompt": "Fjord seen from above with a huge white splash on one slope",
+   "text": "La ola más alta"
+  },
+  {
+   "prompt": "Boat on the crest of a wave with a broken anchor chain",
+   "text": "¿Cómo salió vivo?"
+  },
+  {
+   "prompt": "Eiffel tower silhouette dwarfed by a wall of water",
+   "text": "524 metros"
+  },
+  {
+   "prompt": "Three small boats in a bay under a dark wave shadow",
+   "text": "3 barcos dentro"
+  },
+  {
+   "prompt": "Snowy mountains cracking with a red fault line over a calm bay",
+   "text": "Alaska 1958"
+  },
+  {
+   "prompt": "Empty dark water with floating wooden debris at dusk",
+   "text": "Nunca los encontraron"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    10,
+    15
+   ],
+   "title": "La ola más alta de la historia subió 524 metros #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Lituya Bay, Alaska, 9 de julio de 1958: un terremoto tira 30 millones de metros cúbicos de roca al agua y la ola sube 524 metros por la montaña."
+  },
+  {
+   "scenes": [
+    16,
+    21
+   ],
+   "title": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
+   "publish_offset_hours": 43,
+   "description": "Tres barcos estaban dentro de Lituya Bay cuando llegó la ola más alta jamás registrada. Así salió vivo el Edrie."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  14,
+  18,
+  12,
+  10,
+  17,
+  2,
+  20,
+  16,
+  23
+ ]
+}

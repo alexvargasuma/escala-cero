@@ -1,0 +1,9 @@
+{
+ "_nota": "Cola de producción. Horario: lunes, miércoles, viernes y sábado a las 18:00 (Madrid). El workflow «Cola de producción» produce y programa cada vídeo hasta 4 días antes de su fecha. Si una fecha se pasa sin subir, lo mueve al siguiente hueco libre.",
+ "huecos": {"dias": [0, 2, 4, 5], "hora": "18:00", "zona": "Europe/Madrid"},
+ "videos": [
+  {"video": "lituya-bay-1958", "publicar": "2026-12-14 18:00", "estado": "pendiente"},
+  {"video": "tenerife-1977", "publicar": "2026-12-16 18:00", "estado": "pendiente"},
+  {"video": "armero-1985", "publicar": "2026-12-18 18:00", "estado": "pendiente"}
+ ]
+}

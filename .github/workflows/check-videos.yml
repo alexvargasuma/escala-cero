@@ -1,0 +1,18 @@
+name: Comprobar vídeos subidos
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Ids de vídeo separados por espacios"
+        required: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: python pipeline/check_videos.py $IDS

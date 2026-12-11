@@ -71,6 +71,12 @@ jobs:
           path: build/${{ inputs.video || 'valdivia-1960' }}/thumbs/raw_*.jpg
           key: miniaturas-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
           restore-keys: miniaturas-${{ inputs.video || 'valdivia-1960' }}-
+      - name: Recuperar voz de Gemini ya generada (no gasta cuota)
+        uses: actions/cache/restore@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
+          restore-keys: voz-todos-
       - name: Descargar producción anterior (imágenes de respaldo)
         if: ${{ inputs.seed_run_id != '' }}
         uses: actions/download-artifact@v4
@@ -89,6 +95,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           FAKE_IMAGES: ${{ inputs.fake_images }}
@@ -101,6 +108,12 @@ jobs:
           if [ "$UPLOAD" = "true" ]; then args="--upload"; fi
           if [ -n "$PUBLISH_AT" ]; then args="$args --publish-at $PUBLISH_AT"; fi
           python pipeline/run.py "videos/$VIDEO/video.json" $args
+      - name: Guardar voz de Gemini en caché (también si algo falla)
+        if: ${{ always() }}
+        uses: actions/cache/save@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
       - name: Guardar imágenes en caché (también si algo falla)
         if: ${{ always() && !inputs.fake_images && !inputs.fake_quota }}
         uses: actions/cache/save@v4

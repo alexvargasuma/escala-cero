@@ -57,3 +57,24 @@ jobs:
         with:
           path: build/*/**/*.jpg
           key: imagenes-todos-${{ github.run_id }}
+      - name: Recuperar la voz de Gemini ya generada
+        uses: actions/cache/restore@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
+          restore-keys: voz-todos-
+      - name: Pregenerar la voz de Gemini (cuota gratuita repartida entre días)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LISTA: ${{ needs.elegir.outputs.lista }}
+        run: |
+          sudo apt-get install -y ffmpeg >/dev/null
+          for v in $(python3 -c "import json,os;print(*json.loads(os.environ['LISTA']))"); do
+            python pipeline/run.py videos/$v/video.json --solo-voz || true
+          done
+      - uses: actions/cache/save@v4
+        if: ${{ always() }}
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}

@@ -53,6 +53,8 @@ def main(force_classic: bool = False) -> None:
     ap.add_argument("--skip-thumbs", action="store_true", help="no generar miniaturas (demos)")
     ap.add_argument("--solo-imagenes", action="store_true",
                     help="solo genera (y cachea) las imágenes de escenas y miniaturas; se detiene sin error al agotarse la cuota")
+    ap.add_argument("--solo-voz", action="store_true",
+                    help="solo pregenera (y cachea) la voz de Gemini; se detiene sin error al agotarse la cuota")
     ap.add_argument("--out", default=str(ROOT / "build"))
     args = ap.parse_args()
 
@@ -77,6 +79,11 @@ def main(force_classic: bool = False) -> None:
 
     if args.solo_imagenes:
         _solo_imagenes(meta, scenes, style, out)
+        return
+
+    if args.solo_voz:
+        hechas, total = tts.pregenerate_gemini([s["narration"] for s in scenes], out)
+        print(f"{meta['id']}: voz Gemini, generadas hoy {hechas}; escenas del vídeo {total}")
         return
 
     # 2. Voz (con respaldo automático entre motores)

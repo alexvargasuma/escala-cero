@@ -5,13 +5,24 @@ si falla cualquier escena con un motor, se rehacen todas con el siguiente, para 
 nunca se mezclen dos voces en el mismo vídeo.
 """
 import asyncio
+import base64
+import hashlib
+import json
 import os
+import re
+import time
+import urllib.error
 import subprocess
 import sys
 import urllib.request
 import wave
 from pathlib import Path
 
+GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
+GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
+GEMINI_STYLE = ("Narrador de documental serio y tenso, voz grave y pausada, español de España, "
+                "tono de suspense contenido, sin exagerar ni sonar publicitario")
+GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "6"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
 PIPER_VOICE = "es_ES-davefx-medium"
@@ -51,6 +62,91 @@ def _edge(texts: list[str], outdir: Path) -> list[Path]:
     return outs
 
 
+class GeminiQuota(RuntimeError):
+    """Cuota diaria agotada: reintentar hoy no sirve; quedará en caché lo ya generado."""
+
+
+def _gemini_cache_dir(outdir: Path) -> Path:
+    d = outdir.parent.parent / ".voices" / "gemini"
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def _gemini_call(text: str) -> bytes:
+    key = os.environ.get("GEMINI_API_KEY", "")
+    if not key:
+        raise RuntimeError("falta GEMINI_API_KEY")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    body = {"contents": [{"parts": [{"text": f"{GEMINI_STYLE}. Lee exactamente este texto:\n\n{text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
+    last = ""
+    for attempt in range(8):
+        req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                j = json.loads(r.read())
+            parts = j["candidates"][0]["content"]["parts"]
+            data = next(p["inlineData"]["data"] for p in parts if "inlineData" in p)
+            audio = base64.b64decode(data)
+            if len(audio) > 4000:
+                return audio
+            last = "audio vacío"
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf8", "replace")
+            last = f"HTTP {e.code} {msg[:300]}"
+            if e.code == 429:
+                if re.search(r"PerDay|per day|daily", msg, re.I):
+                    raise GeminiQuota(last) from None
+                m = re.search(r'"retryDelay":\s*"(\d+(?:\.\d+)?)s"', msg)
+                time.sleep(min(90.0, float(m.group(1)) + 2) if m else 30 * (attempt + 1) ** 0.5)
+                continue
+            if e.code in (400, 401, 403, 404):
+                raise RuntimeError(last) from None
+        except Exception as e:  # noqa: BLE001  (red, JSON, bloqueo de seguridad sin audio...)
+            last = repr(e)
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f"Gemini TTS falló tras reintentos: {last}")
+
+
+def _gemini_scene(text: str, cache: Path) -> Path:
+    h = hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{text}".encode()).hexdigest()[:20]
+    wav = cache / f"{h}.wav"
+    if wav.exists() and wav.stat().st_size > 4000:
+        return wav
+    raw = cache / f"{h}.raw"
+    raw.write_bytes(_gemini_call(text))
+    fmt = [] if raw.read_bytes()[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *fmt, "-i", str(raw), "-ar", "44100", "-ac", "1", str(wav)], check=True)
+    raw.unlink()
+    time.sleep(GEMINI_GAP)
+    return wav
+
+
+def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
+    """Genera (y deja en caché) las escenas que falten. Devuelve (hechas hoy, total). Para sin error si se agota la cuota."""
+    cache, done = _gemini_cache_dir(outdir), 0
+    for t in texts:
+        try:
+            had = (cache / (hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{t}".encode()).hexdigest()[:20] + ".wav")).exists()
+            _gemini_scene(t, cache)
+            done += 0 if had else 1
+        except GeminiQuota as e:
+            print(f"Gemini: cuota diaria agotada ({e}); el resto, otro día")
+            break
+    return done, len(texts)
+
+
+def _gemini(texts: list[str], outdir: Path) -> list[Path]:
+    cache = _gemini_cache_dir(outdir)
+    outs = []
+    for i, t in enumerate(texts, 1):
+        wav = outdir / f"voice_{i:02d}.wav"
+        wav.write_bytes(_gemini_scene(t, cache).read_bytes())
+        outs.append(wav)
+    return outs
+
+
 def _kokoro(texts: list[str], outdir: Path) -> list[Path]:
     import soundfile as sf
     from kokoro_onnx import Kokoro
@@ -84,7 +180,7 @@ def _piper(texts: list[str], outdir: Path) -> list[Path]:
     return outs
 
 
-ENGINES = (("edge-tts Álvaro", _edge), ("Kokoro Alex", _kokoro), ("Piper davefx", _piper))
+ENGINES = ((f"Gemini {GEMINI_VOICE}", _gemini), ("edge-tts Álvaro", _edge), ("Kokoro Alex", _kokoro), ("Piper davefx", _piper))
 
 
 def synth_all(texts: list[str], outdir: Path) -> tuple[list[Path], str]:

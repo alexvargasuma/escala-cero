@@ -58,7 +58,11 @@ def main(force_classic: bool = False) -> None:
     clips, t, chapters, srt, starts, events = [], 0.0, [], [], [], []
     for i, s in enumerate(scenes, 1):
         try:
-            img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
+            if s.get("draw"):  # ilustración dibujada por código: dato exacto y sin cuota
+                import infografias
+                img = infografias.DIBUJOS[s["draw"]](out / f"scene_{i:02d}.jpg")
+            else:
+                img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
         except images.QuotaError:
             fb = out / f"fallback_{i:02d}.jpg"
             if not fb.exists():

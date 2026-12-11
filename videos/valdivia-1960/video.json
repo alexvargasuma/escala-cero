@@ -100,7 +100,8 @@
      "at": 0.2,
      "dur": 2.8
     }
-   ]
+   ],
+   "draw": "reloj_15_11"
   },
   {
    "narration": "Bajo el océano Pacífico, la placa de Nazca lleva siglos empujándose por debajo de Sudamérica, atascada. Ese domingo se suelta.",
@@ -161,7 +162,8 @@
      "at": 0.6,
      "dur": 2.8
     }
-   ]
+   ],
+   "draw": "circulos_energia"
   },
   {
    "narration": "Entonces el mar hace algo extraño: se retira. Deja al descubierto el fondo, barcas varadas, peces saltando en la arena.",
@@ -375,9 +377,7 @@
  "regenerate": [
   3,
   6,
-  7,
   9,
-  12,
   16,
   22
  ],

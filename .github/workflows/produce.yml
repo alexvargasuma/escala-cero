@@ -67,7 +67,7 @@ jobs:
         run: |
           mkdir -p build/valdivia-1960
           src=$(find original -name video.mp4 | head -1)
-          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg "3,6,7,9,12,16,22"
+          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg "3,6,9,16,22"
       - name: Producir
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

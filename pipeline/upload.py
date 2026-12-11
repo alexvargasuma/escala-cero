@@ -1,6 +1,7 @@
 """Subida a YouTube con la YouTube Data API v3 (OAuth con refresh token)."""
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -70,4 +71,7 @@ def set_thumbnail(video_id: str, thumb: Path) -> None:
         data=thumb.read_bytes(), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
     )
-    urllib.request.urlopen(req).read()
+    try:
+        urllib.request.urlopen(req).read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read()[:600]!r}") from None

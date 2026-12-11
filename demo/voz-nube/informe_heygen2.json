@@ -1,0 +1,138 @@
+[
+ {
+  "proveedor": "heygen",
+  "sondeo": "voz inexistente",
+  "http": 400,
+  "error": "{\"error\":{\"message\":\"HTTP 400: Voice not found\",\"code\":400}}"
+ },
+ {
+  "proveedor": "heygen",
+  "sondeo": "lista de voces",
+  "url": "https://openrouter.ai/api/v1/audio/speech/models/heygen/heygen-voice-1-turbo",
+  "cuerpo": "{\"id\":\"heygen/heygen-voice-1-turbo\",\"name\":\"HeyGen: HeyGen Voice Turbo\",\"description\":\"HeyGen Voice Turbo is a lower-latency version of HeyGen Voice, HeyGen's text-to-speech model. It has the same 10 default voices, or bring your own HeyGen key to use voice clones...\",\"created\":1793030422,\"input_modalities\":[{\"type\":\"text\"},{\"type\":\"audio\",\"supported_inputs\":{\"references\":{\"type\":\"integer\",\"min\":1,\"max\":1}}},{\"type\":\"image\",\"supported_inputs\":{\"references\":{\"type\":\"integer\",\"min\":1,\"max\":1},\"audio\":\"required\"}}],\"output_modalities\":[{\"type\":\"speech\",\"supported_parameters\":{\"voice\":{\"type\":\"enum\",\"values\":[\"nadine\",\"tabitha\",\"bram\",\"gareth\",\"noelle\",\"meredith\",\"sabrina\",\"lucian\",\"weston\",\"vincent\",\"soren\",\"elowen\",\"jocelyn\",\"marielle\",\"corinne\",\"kieran\",\"hugh\",\"ewan\",\"jonah\",\"iona\",\"cecily\",\"simon\",\"felicity\",\"rory\"],\"references\":\"excluded\"},\"response_format\":{\"type\":\"enum\",\"values\":[\"pcm\"]},\"timestamp_granularities\":{\"type\":\"enum\",\"values\":[\"word\",\"character\"]},\"stream_format\":{\"type\":\"enum\",\"values\":[\"audio\"]}}}],\"endpoints\":[{\"provider_name\":\"HeyGen\",\"provider_slug\":\"heygen\",\"input_modalities\":[{\"type\":\"text\"},{\"type\":\"audio\",\"supported_inputs\":{\"references\":{\"type\":\"integer\",\"min\":1,\"max\":1}}},{\"type\":\"image\",\"supported_inputs\":{\"references\":{\"type\":\"integer\",\"min\":1,\"max\":1},\"audio\":\"required\"}}],\"output_modalities\":[{\"type\":\"speech\",\"supported_parameters\":{\"voice\":{\"type\":\"enum\",\"values\":[\"nadine\",\"tabitha\",\"bram\",\"gareth\",\"noelle\",\"meredith\",\"sabrina\",\"lucian\",\"weston\",\"vincent\",\"soren\",\"elowen\",\"jocelyn\",\"marielle\",\"corinne\",\"kieran\",\"hugh\",\"ewan\",\"jonah\",\"iona\",\"cecily\",\"simon\",\"felicity\",\"rory\"],\"references\":\"excluded\"},\"response_format\":{\"type\":\"enum\",\"values\":[\"pcm\"]},\"timestamp_granularities\":{\"type\":\"enum\",\"values\":[\"word\",\"character\"]},\"stream_format\":{\"type\":\"enum\",\"values\":[\"audio\"]}}}]}]}"
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "sabrina",
+  "ok": true,
+  "segundos": 5.8,
+  "bytes": 2896512,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "elowen",
+  "ok": true,
+  "segundos": 5.1,
+  "bytes": 2813568,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "jocelyn",
+  "ok": true,
+  "segundos": 6.4,
+  "bytes": 2742912,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "marielle",
+  "ok": true,
+  "segundos": 6.4,
+  "bytes": 2914944,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "corinne",
+  "ok": true,
+  "segundos": 4.4,
+  "bytes": 2803956,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "kieran",
+  "ok": true,
+  "segundos": 3.2,
+  "bytes": 2796788,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "hugh",
+  "ok": true,
+  "segundos": 5.1,
+  "bytes": 2788596,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "ewan",
+  "ok": true,
+  "segundos": 5.6,
+  "bytes": 2697856,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "jonah",
+  "ok": true,
+  "segundos": 4.7,
+  "bytes": 2813568,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "iona",
+  "ok": true,
+  "segundos": 3.8,
+  "bytes": 2882176,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "cecily",
+  "ok": true,
+  "segundos": 4.5,
+  "bytes": 2975360,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "simon",
+  "ok": true,
+  "segundos": 5.2,
+  "bytes": 2745984,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "felicity",
+  "ok": true,
+  "segundos": 5.3,
+  "bytes": 2817664,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "rory",
+  "ok": true,
+  "segundos": 5.2,
+  "bytes": 2802304,
+  "limites": {}
+ },
+ {
+  "proveedor": "heygen",
+  "experimento": "lang_es",
+  "ok": true,
+  "bytes": 2776704
+ },
+ {
+  "proveedor": "heygen",
+  "experimento": "lang_esES",
+  "ok": true,
+  "bytes": 2750080
+ }
+]

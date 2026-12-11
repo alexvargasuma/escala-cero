@@ -1,0 +1,18 @@
+name: Sonda de cuota Gemini TTS
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/gemini_probe.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase -q origin main || true
+          git add demo/voz-nube
+          git commit -m "Sonda de cuota Gemini TTS" && git push origin HEAD:main

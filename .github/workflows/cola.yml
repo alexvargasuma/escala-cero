@@ -1,12 +1,14 @@
 name: Cola de producción
 
 # Produce y programa en YouTube el siguiente vídeo de cola.json (lun/mié/vie/sáb 18:00 Madrid).
-# Corre dos veces al día: justo después de que se renueve la cuota de Cloudflare y a mediodía como reintento.
+# Corre cuatro veces al día (reintentos si fallan la voz de Gemini o la cuota de Cloudflare).
 on:
   workflow_dispatch:
   schedule:
     - cron: "40 0 * * *"
+    - cron: "40 6 * * *"
     - cron: "40 12 * * *"
+    - cron: "40 18 * * *"
 
 permissions:
   contents: write

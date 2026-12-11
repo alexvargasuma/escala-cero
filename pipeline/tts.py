@@ -1,6 +1,6 @@
 """Voz sintética gratuita con respaldo automático.
 
-Orden: edge-tts (Álvaro) -> Kokoro (Alex) -> Piper. La voz se decide para el vídeo entero:
+Producción: solo Gemini Iapetus (ver ENGINES); Álvaro/Kokoro/Piper solo con TTS_ALLOW_FALLBACK=1. La voz se decide para el vídeo entero:
 si falla cualquier escena con un motor, se rehacen todas con el siguiente, para que
 nunca se mezclen dos voces en el mismo vídeo.
 """
@@ -180,7 +180,11 @@ def _piper(texts: list[str], outdir: Path) -> list[Path]:
     return outs
 
 
-ENGINES = ((f"Gemini {GEMINI_VOICE}", _gemini), ("edge-tts Álvaro", _edge), ("Kokoro Alex", _kokoro), ("Piper davefx", _piper))
+# Decisión de Alejandro (2026-12-11): ningún vídeo sale con otra voz que Gemini Iapetus. Si Gemini falla, la producción
+# FALLA y la cola (cola.yml, dos pasadas al día) reintenta; si se pasa la fecha, el vídeo se retrasa al siguiente hueco.
+# Los motores antiguos solo se usan si se pide expresamente (demos): TTS_ALLOW_FALLBACK=1.
+_ALL = ((f"Gemini {GEMINI_VOICE}", _gemini), ("edge-tts Álvaro", _edge), ("Kokoro Alex", _kokoro), ("Piper davefx", _piper))
+ENGINES = _ALL if os.environ.get("TTS_ALLOW_FALLBACK") == "1" else _ALL[:1]
 
 
 def synth_all(texts: list[str], outdir: Path) -> tuple[list[Path], str]:

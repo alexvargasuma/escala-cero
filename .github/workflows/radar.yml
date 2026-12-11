@@ -1,0 +1,23 @@
+name: Radar de tendencias
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 6 * * *"   # 06:30 UTC; el análisis de Claude corre a las 9:00 Madrid
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recoger datos con la YouTube Data API
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python pipeline/radar.py
+      - name: Guardar en main
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || (git commit -m "Radar de tendencias $(date -u +%F)" && git pull --rebase -q && git push)

@@ -2,7 +2,7 @@ name: Preparar imágenes con antelación
 
 # Gasta la cuota diaria de Cloudflare (10.000 neuronas, ~145 imágenes) generando las imágenes de los vídeos de los
 # próximos 8 días, en orden de fecha. Lo generado queda en la caché con las mismas claves que usa «Producir vídeo»,
-# así que producir cada vídeo ya no depende de la cuota de ese día.
+# (clave imagenes-todos-*, que «Producir vídeo» también restaura), así que producir cada vídeo ya no depende de la cuota de ese día.
 on:
   workflow_dispatch:
   schedule:
@@ -32,11 +32,6 @@ jobs:
     needs: elegir
     if: ${{ needs.elegir.outputs.lista != '[]' }}
     runs-on: ubuntu-24.04
-    strategy:
-      max-parallel: 1
-      fail-fast: false
-      matrix:
-        video: ${{ fromJSON(needs.elegir.outputs.lista) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,26 +40,20 @@ jobs:
       - run: pip install pillow
       - uses: actions/cache/restore@v4
         with:
-          path: build/${{ matrix.video }}/*.jpg
-          key: imagenes-${{ matrix.video }}-${{ github.run_id }}
-          restore-keys: imagenes-${{ matrix.video }}-
-      - uses: actions/cache/restore@v4
-        with:
-          path: build/${{ matrix.video }}/thumbs/raw_*.jpg
-          key: miniaturas-${{ matrix.video }}-${{ github.run_id }}
-          restore-keys: miniaturas-${{ matrix.video }}-
-      - name: Generar las imágenes que falten
+          path: build/*/**/*.jpg
+          key: imagenes-todos-${{ github.run_id }}
+          restore-keys: imagenes-todos-
+      - name: Generar las imágenes que falten, vídeo a vídeo y por orden de fecha
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: python pipeline/run.py videos/${{ matrix.video }}/video.json --solo-imagenes
+          LISTA: ${{ needs.elegir.outputs.lista }}
+        run: |
+          for v in $(python3 -c "import json,os;print(*json.loads(os.environ['LISTA']))"); do
+            python pipeline/run.py videos/$v/video.json --solo-imagenes
+          done
       - uses: actions/cache/save@v4
         if: ${{ always() }}
         with:
-          path: build/${{ matrix.video }}/*.jpg
-          key: imagenes-${{ matrix.video }}-${{ github.run_id }}
-      - uses: actions/cache/save@v4
-        if: ${{ always() }}
-        with:
-          path: build/${{ matrix.video }}/thumbs/raw_*.jpg
-          key: miniaturas-${{ matrix.video }}-${{ github.run_id }}
+          path: build/*/**/*.jpg
+          key: imagenes-todos-${{ github.run_id }}

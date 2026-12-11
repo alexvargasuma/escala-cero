@@ -59,6 +59,12 @@ jobs:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg
           key: imagenes-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
           restore-keys: imagenes-${{ inputs.video || 'valdivia-1960' }}-
+      - name: Recuperar imágenes pregeneradas por «Preparar imágenes»
+        uses: actions/cache/restore@v4
+        with:
+          path: build/*/**/*.jpg
+          key: imagenes-todos-${{ github.run_id }}
+          restore-keys: imagenes-todos-
       - name: Recuperar miniaturas ya generadas
         uses: actions/cache/restore@v4
         with:

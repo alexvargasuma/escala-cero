@@ -38,10 +38,52 @@ def _call(prompt: str, width: int, height: int, steps: int, use_size: bool) -> b
     return base64.b64decode(data["result"]["image"])
 
 
+GEMINI_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
+
+
+def _gemini(prompt: str, out: Path) -> Path:
+    """Imagen con la API de Gemini (solo si IMAGE_PROVIDER=gemini). Requiere GEMINI_API_KEY."""
+    key = os.environ["GEMINI_API_KEY"].strip()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
+    }
+    last = None
+    for attempt in range(4):
+        req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                     headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.load(r)
+            for part in data["candidates"][0]["content"]["parts"]:
+                inline = part.get("inlineData") or part.get("inline_data")
+                if inline:
+                    from PIL import Image
+                    import io
+                    im = Image.open(io.BytesIO(base64.b64decode(inline["data"]))).convert("RGB")
+                    im = im.resize((1344, 768))
+                    im.save(out, "JPEG", quality=92)
+                    return out
+            last = "respuesta sin imagen: " + json.dumps(data)[:300]
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read()[:400]!r}"
+            if e.code == 429:
+                raise QuotaError("Cuota de Gemini agotada: " + last)
+            if e.code in (400, 401, 403, 404):
+                break
+        except Exception as e:
+            last = repr(e)
+        time.sleep(6 * (attempt + 1))
+    raise RuntimeError(f"Gemini no pudo generar la imagen: {last}")
+
+
 def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps: int = 4) -> Path:
     """Genera una imagen; si ya existe en caché no gasta cuota."""
     if out.exists():
         return out
+    if os.environ.get("IMAGE_PROVIDER") == "gemini":
+        return _gemini(prompt, out)
     if os.environ.get("FAKE_QUOTA") == "true":  # prueba del respaldo sin cuota
         raise QuotaError("Cuota simulada")
     if os.environ.get("FAKE_IMAGES") == "true":  # prueba del montaje sin gastar cuota

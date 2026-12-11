@@ -1,0 +1,76 @@
+name: Demo Gemini (antes y después)
+on:
+  workflow_dispatch:
+    inputs:
+      scenes:
+        description: "Escenas de Lituya Bay (a-b)"
+        default: "1-6"
+      model:
+        description: "Modelo de imagen de Gemini"
+        default: "gemini-2.5-flash-image"
+      cf_run_id:
+        description: "(Opcional) ejecución de producción de Lituya con imágenes de Cloudflare, para el 'antes'"
+        default: ""
+permissions:
+  contents: write
+  actions: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
+      - run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts
+      - name: Comprobar que la clave funciona (1 imagen de prueba)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ inputs.model }}
+          IMAGE_PROVIDER: gemini
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, "pipeline")
+          from pathlib import Path; import images
+          Path("build").mkdir(exist_ok=True)
+          images.generate("A tiny wooden fishing boat in a fjord, flat 2D editorial illustration", Path("build/test.jpg"))
+          print("OK", Path("build/test.jpg").stat().st_size)
+          PY
+      - name: Imágenes nuevas con Gemini y montaje (Lituya)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ inputs.model }}
+          IMAGE_PROVIDER: gemini
+        run: python pipeline/run.py videos/lituya-bay-1958/video.json --skip-thumbs --scenes ${{ inputs.scenes }} --out build/gemini
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.cf_run_id != '' }}
+        with:
+          name: lituya-bay-1958
+          run-id: ${{ inputs.cf_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Montaje del "antes" con las imágenes de Cloudflare
+        if: ${{ inputs.cf_run_id != '' }}
+        run: |
+          d=$(dirname "$(find original -name 'scene_01.jpg' | head -1)")
+          mkdir -p build/cf/lituya-bay-1958 && cp "$d"/scene_*.jpg build/cf/lituya-bay-1958/
+          python pipeline/run.py videos/lituya-bay-1958/video.json --skip-thumbs --scenes ${{ inputs.scenes }} --out build/cf || true
+      - name: Comprimir y guardar
+        run: |
+          rm -rf demo-gemini && mkdir -p demo-gemini/despues demo-gemini/antes
+          v=$(find build/gemini -name video.mp4 | head -1)
+          ffmpeg -loglevel error -i "$v" -vf scale=854:480 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 112k demo-gemini/DESPUES_gemini_480p.mp4
+          cp $(dirname "$v")/scene_*.jpg demo-gemini/despues/
+          v2=$(find build/cf -name video.mp4 2>/dev/null | head -1)
+          if [ -n "$v2" ]; then
+            ffmpeg -loglevel error -i "$v2" -vf scale=854:480 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 112k demo-gemini/ANTES_cloudflare_480p.mp4
+            cp build/cf/lituya-bay-1958/scene_*.jpg demo-gemini/antes/ 2>/dev/null || true
+          fi
+          ls -laR demo-gemini
+          git config user.name "escala-cero-bot"; git config user.email "bot@users.noreply.github.com"
+          git add demo-gemini
+          git commit -m "Demo Gemini vs Cloudflare" && git pull -q --rebase origin main && git push origin HEAD:main

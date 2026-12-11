@@ -371,5 +371,26 @@
   "parallax": true,
   "sound": true,
   "music": "tension"
- }
+ },
+ "regenerate": [
+  3,
+  6,
+  7,
+  9,
+  12,
+  16,
+  22
+ ],
+ "thumbnail_fallback_scenes": [
+  1,
+  19,
+  15,
+  24,
+  10,
+  13,
+  20,
+  21,
+  17,
+  5
+ ]
 }

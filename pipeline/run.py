@@ -57,7 +57,15 @@ def main(force_classic: bool = False) -> None:
     use_new = bool(anim.get("parallax") or anim.get("sound"))
     clips, t, chapters, srt, starts, events = [], 0.0, [], [], [], []
     for i, s in enumerate(scenes, 1):
-        img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
+        try:
+            img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
+        except images.QuotaError:
+            fb = out / f"fallback_{i:02d}.jpg"
+            if not fb.exists():
+                raise
+            print(f"AVISO: sin cuota de Cloudflare; escena {i} usa la imagen de la producción anterior")
+            img = out / f"scene_{i:02d}.jpg"
+            img.write_bytes(fb.read_bytes())
         clip = out / "clips" / f"clip_{i:02d}.mp4"
         if use_new:
             if anim.get("parallax"):
@@ -118,7 +126,7 @@ def main(force_classic: bool = False) -> None:
         print(f"short {n}: {path.name} ({secs:.0f}s)")
 
     # 6. Miniaturas
-    thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs")
+    thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])])
 
     # 7. Subida
     if args.upload:

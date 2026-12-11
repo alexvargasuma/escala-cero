@@ -57,13 +57,20 @@ def score(path: Path) -> float:
     return round(contrast + saturation, 3)
 
 
-def build(concepts: list[dict], style: str, outdir: Path) -> Path:
+def build(concepts: list[dict], style: str, outdir: Path, fallback: list | None = None) -> Path:
     outdir.mkdir(parents=True, exist_ok=True)
     scores = {}
     for i, c in enumerate(concepts, 1):
         raw = outdir / f"raw_{i:02d}.jpg"
         final = outdir / f"thumb_{i:02d}.jpg"
-        images.generate(f"{c['prompt']}. {style}", raw)
+        try:
+            images.generate(f"{c['prompt']}. {style}", raw)
+        except images.QuotaError:
+            fb = [p for p in (fallback or []) if p.exists()]
+            if not fb:
+                raise
+            print(f"AVISO: sin cuota; la miniatura {i} usa una escena del vídeo como fondo")
+            raw.write_bytes(fb[(i - 1) % len(fb)].read_bytes())
         _compose(raw, c["text"], final)
         scores[final.name] = score(final)
     ranking = sorted(scores, key=scores.get, reverse=True)

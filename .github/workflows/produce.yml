@@ -10,6 +10,14 @@ on:
         description: "Subir a YouTube (si no, solo produce y guarda los archivos)"
         type: boolean
         default: false
+      seed_run_id:
+        description: "Opcional: id de una ejecución anterior de la que recuperar imágenes ya generadas"
+        required: false
+        default: ""
+      fake_quota:
+        description: "Prueba: simula la cuota agotada de Cloudflare (usa las imágenes de respaldo)"
+        type: boolean
+        default: false
       fake_images:
         description: "Prueba: imágenes falsas, no gasta cuota de Cloudflare (no subir con esto)"
         type: boolean
@@ -46,6 +54,20 @@ jobs:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg
           key: imagenes-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
           restore-keys: imagenes-${{ inputs.video || 'valdivia-1960' }}-
+      - name: Descargar producción anterior (imágenes de respaldo)
+        if: ${{ inputs.seed_run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: valdivia-1960
+          run-id: ${{ inputs.seed_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Recuperar imágenes de la producción anterior
+        if: ${{ inputs.seed_run_id != '' }}
+        run: |
+          mkdir -p build/valdivia-1960
+          src=$(find original -name video.mp4 | head -1)
+          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg "3,6,7,9,12,16,22"
       - name: Producir
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -53,6 +75,7 @@ jobs:
           GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           FAKE_IMAGES: ${{ inputs.fake_images }}
+          FAKE_QUOTA: ${{ inputs.fake_quota }}
           VIDEO: ${{ inputs.video || 'valdivia-1960' }}
           UPLOAD: ${{ github.event_name == 'schedule' || inputs.upload }}
           PUBLISH_AT: ${{ github.event_name == 'schedule' && '2026-12-11T17:00:00Z' || inputs.publish_at }}
@@ -62,7 +85,7 @@ jobs:
           if [ -n "$PUBLISH_AT" ]; then args="$args --publish-at $PUBLISH_AT"; fi
           python pipeline/run.py "videos/$VIDEO/video.json" $args
       - name: Guardar imágenes en caché (también si algo falla)
-        if: ${{ always() && !inputs.fake_images }}
+        if: ${{ always() && !inputs.fake_images && !inputs.fake_quota }}
         uses: actions/cache/save@v4
         with:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg

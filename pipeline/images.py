@@ -9,6 +9,10 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+class QuotaError(RuntimeError):
+    """Cuota diaria gratuita de Cloudflare agotada."""
+
+
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
 
 
@@ -38,6 +42,8 @@ def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps
     """Genera una imagen; si ya existe en caché no gasta cuota."""
     if out.exists():
         return out
+    if os.environ.get("FAKE_QUOTA") == "true":  # prueba del respaldo sin cuota
+        raise QuotaError("Cuota simulada")
     if os.environ.get("FAKE_IMAGES") == "true":  # prueba del montaje sin gastar cuota
         from PIL import Image, ImageDraw
         h = int(prompt_key(prompt)[:4], 16) % 360
@@ -57,7 +63,7 @@ def generate(prompt: str, out: Path, width: int = 1344, height: int = 768, steps
                 use_size = False  # el modelo no acepta tamaño: usa el de por defecto
                 continue
             if e.code == 429:
-                raise RuntimeError("Cuota diaria de Cloudflare agotada: " + last_err)
+                raise QuotaError("Cuota diaria de Cloudflare agotada: " + last_err)
         except Exception as e:  # red, JSON...
             last_err = repr(e)
         time.sleep(5 * (attempt + 1))

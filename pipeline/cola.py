@@ -2,6 +2,7 @@
 """Cola de producción del calendario.
 
     python pipeline/cola.py siguiente      # escribe video=... y publish_at=... (UTC) para el siguiente vídeo a producir
+    python pipeline/cola.py preparar       # lista (JSON) de vídeos de los próximos 8 días, para pregenerar imágenes
     python pipeline/cola.py hecho <video>  # lo marca como subido
     python pipeline/cola.py ver            # muestra la cola con las fechas en UTC
 
@@ -18,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 COLA = ROOT / "cola.json"
-ANTELACION = timedelta(days=4)
+ANTELACION = timedelta(days=4)  # la producción en sí (voz y montaje) no gasta cuota; las imágenes se pregeneran con «imagenes.yml»
 MARGEN = timedelta(hours=2)
 
 
@@ -81,6 +82,16 @@ def siguiente(now=None):
     _out(video="", publish_at="", cola_cambiada=str(cambiado).lower())
 
 
+def preparar(now=None, dias=8):
+    """Vídeos pendientes que se publican en los próximos `dias` días, por orden (para pregenerar imágenes)."""
+    now = now or datetime.now(timezone.utc)
+    c = _load()
+    lista = [v["video"] for v in sorted((v for v in c["videos"] if v["estado"] == "pendiente"),
+                                         key=lambda v: _local(c, v["publicar"]))
+             if _local(c, v["publicar"]) - now <= timedelta(days=dias)]
+    _out(lista=json.dumps(lista))
+
+
 def hecho(video):
     c = _load()
     for v in c["videos"]:
@@ -100,6 +111,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "ver"
     if cmd == "siguiente":
         siguiente()
+    elif cmd == "preparar":
+        preparar()
     elif cmd == "hecho":
         hecho(sys.argv[2])
     else:

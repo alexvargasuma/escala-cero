@@ -59,6 +59,12 @@ jobs:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg
           key: imagenes-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
           restore-keys: imagenes-${{ inputs.video || 'valdivia-1960' }}-
+      - name: Recuperar miniaturas ya generadas
+        uses: actions/cache/restore@v4
+        with:
+          path: build/${{ inputs.video || 'valdivia-1960' }}/thumbs/raw_*.jpg
+          key: miniaturas-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
+          restore-keys: miniaturas-${{ inputs.video || 'valdivia-1960' }}-
       - name: Descargar producción anterior (imágenes de respaldo)
         if: ${{ inputs.seed_run_id != '' }}
         uses: actions/download-artifact@v4
@@ -95,6 +101,12 @@ jobs:
         with:
           path: build/${{ inputs.video || 'valdivia-1960' }}/*.jpg
           key: imagenes-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
+      - name: Guardar miniaturas en caché
+        if: ${{ always() && !inputs.fake_images && !inputs.fake_quota }}
+        uses: actions/cache/save@v4
+        with:
+          path: build/${{ inputs.video || 'valdivia-1960' }}/thumbs/raw_*.jpg
+          key: miniaturas-${{ inputs.video || 'valdivia-1960' }}-${{ github.run_id }}
       - name: Guardar archivos producidos
         uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,70 @@
+name: Preparar imágenes con antelación
+
+# Gasta la cuota diaria de Cloudflare (10.000 neuronas, ~145 imágenes) generando las imágenes de los vídeos de los
+# próximos 8 días, en orden de fecha. Lo generado queda en la caché con las mismas claves que usa «Producir vídeo»,
+# así que producir cada vídeo ya no depende de la cuota de ese día.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 0 * * *"   # justo después de que se renueve la cuota (00:00 UTC)
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cola-produccion
+  cancel-in-progress: false
+
+jobs:
+  elegir:
+    runs-on: ubuntu-24.04
+    outputs:
+      lista: ${{ steps.p.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: p
+        run: python pipeline/cola.py preparar
+
+  preparar:
+    needs: elegir
+    if: ${{ needs.elegir.outputs.lista != '[]' }}
+    runs-on: ubuntu-24.04
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        video: ${{ fromJSON(needs.elegir.outputs.lista) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - uses: actions/cache/restore@v4
+        with:
+          path: build/${{ matrix.video }}/*.jpg
+          key: imagenes-${{ matrix.video }}-${{ github.run_id }}
+          restore-keys: imagenes-${{ matrix.video }}-
+      - uses: actions/cache/restore@v4
+        with:
+          path: build/${{ matrix.video }}/thumbs/raw_*.jpg
+          key: miniaturas-${{ matrix.video }}-${{ github.run_id }}
+          restore-keys: miniaturas-${{ matrix.video }}-
+      - name: Generar las imágenes que falten
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python pipeline/run.py videos/${{ matrix.video }}/video.json --solo-imagenes
+      - uses: actions/cache/save@v4
+        if: ${{ always() }}
+        with:
+          path: build/${{ matrix.video }}/*.jpg
+          key: imagenes-${{ matrix.video }}-${{ github.run_id }}
+      - uses: actions/cache/save@v4
+        if: ${{ always() }}
+        with:
+          path: build/${{ matrix.video }}/thumbs/raw_*.jpg
+          key: miniaturas-${{ matrix.video }}-${{ github.run_id }}

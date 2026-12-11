@@ -19,6 +19,31 @@ REGISTRY = ROOT / "registry.json"
 PAUSE = 0.55  # segundos de silencio al final de cada escena
 
 
+def _solo_imagenes(meta, scenes, style, out) -> None:
+    """Prepara con antelación las imágenes de un vídeo. Lo ya generado queda en disco (y en la caché del workflow)."""
+    pendientes = []
+    for i, s in enumerate(scenes, 1):
+        if s.get("draw"):
+            continue
+        dst = out / f"scene_{i:02d}.jpg"
+        if not dst.exists():
+            pendientes.append((f"{s['prompt']}. {style}", dst, f"escena {i}"))
+    (out / "thumbs").mkdir(parents=True, exist_ok=True)
+    for i, c in enumerate(meta.get("thumbnails", []), 1):
+        dst = out / "thumbs" / f"raw_{i:02d}.jpg"
+        if not dst.exists():
+            pendientes.append((f"{c['prompt']}. {style}", dst, f"miniatura {i}"))
+    hechas = 0
+    for prompt, dst, nombre in pendientes:
+        try:
+            images.generate(prompt, dst)
+            hechas += 1
+        except images.QuotaError:
+            print(f"{meta['id']}: cuota agotada; generadas {hechas} de {len(pendientes)}, el resto mañana")
+            return
+    print(f"{meta['id']}: imágenes listas (generadas hoy {hechas}, ya en caché antes {len([s for s in scenes if not s.get("draw")]) + len(meta.get("thumbnails", [])) - len(pendientes)})")
+
+
 def main(force_classic: bool = False) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("video_json")
@@ -26,6 +51,8 @@ def main(force_classic: bool = False) -> None:
     ap.add_argument("--publish-at", help="fecha ISO 8601 UTC para programar la publicación")
     ap.add_argument("--scenes", help="solo las escenas a-b, para demos (ej. 1-9)")
     ap.add_argument("--skip-thumbs", action="store_true", help="no generar miniaturas (demos)")
+    ap.add_argument("--solo-imagenes", action="store_true",
+                    help="solo genera (y cachea) las imágenes de escenas y miniaturas; se detiene sin error al agotarse la cuota")
     ap.add_argument("--out", default=str(ROOT / "build"))
     args = ap.parse_args()
 
@@ -47,6 +74,10 @@ def main(force_classic: bool = False) -> None:
     repeated = [i + 1 for i, k in enumerate(keys) if registry.get(k, {}).get("video") not in (None, meta["id"])]
     if repeated:
         sys.exit(f"Escenas repetidas de vídeos anteriores: {repeated}")
+
+    if args.solo_imagenes:
+        _solo_imagenes(meta, scenes, style, out)
+        return
 
     # 2. Voz (con respaldo automático entre motores)
     wavs, engine = tts.synth_all([s["narration"] for s in scenes], out)

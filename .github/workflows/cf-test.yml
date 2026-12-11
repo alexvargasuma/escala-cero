@@ -1,0 +1,16 @@
+name: Probar cuota de Cloudflare
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Una imagen pequeña
+        env:
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          date -u
+          curl -s -o /tmp/o.json -D /tmp/h.txt -w "HTTP %{http_code}\n" -X POST "https://api.cloudflare.com/client/v4/accounts/$A/ai/run/@cf/black-forest-labs/flux-1-schnell" \
+            -H "Authorization: Bearer $T" -H "Content-Type: application/json" -d '{"prompt":"a red circle on a beige background, flat illustration","steps":1}'
+          head -c 300 /tmp/o.json; echo
+          grep -iE "^(date|retry-after|cf-ai|x-)" /tmp/h.txt || true

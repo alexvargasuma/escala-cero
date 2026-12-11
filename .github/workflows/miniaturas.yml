@@ -1,0 +1,47 @@
+name: Rehacer miniaturas y ponerlas
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Ejecución con las imágenes de respaldo"
+        default: "48542060084"
+      video_id:
+        description: "Id del vídeo de YouTube"
+        required: true
+      pick:
+        description: "Número de miniatura (1-10)"
+        default: "3"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  thumbs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: valdivia-1960
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: original
+      - name: Recuperar escenas
+        run: |
+          src=$(find original -name video.mp4 | head -1)
+          python pipeline/demo_frames.py "$src" build/valdivia-1960 build/thumb_base.jpg ""
+      - name: Miniaturas
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python pipeline/thumbs_only.py videos/valdivia-1960/video.json build/valdivia-1960 "${{ inputs.video_id }}" "${{ inputs.pick }}"
+      - name: Guardar muestras
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo5
+          git commit -m "Miniaturas de Valdivia" && git pull -q --rebase origin main && git push

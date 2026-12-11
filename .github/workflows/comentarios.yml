@@ -1,0 +1,31 @@
+name: Comentarios (descargar y responder)
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: fetch o publish
+        default: fetch
+  schedule:
+    - cron: "30 8 * * *"   # descarga los comentarios nuevos; la tarea de Claude responde a las 11:00 Madrid
+  push:
+    paths: ["datos/comentarios/respuestas.json"]   # Claude sube las respuestas -> se publican
+permissions:
+  contents: write
+concurrency: comentarios
+jobs:
+  comentarios:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ejecutar
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          MODO: ${{ github.event_name == 'push' && 'publish' || github.event.inputs.modo || 'fetch' }}
+        run: python pipeline/comentarios.py "$MODO"
+      - name: Guardar en main
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos/comentarios
+          git diff --cached --quiet || (git commit -m "Comentarios $(date -u +%F)" && git pull --rebase -q && git push)

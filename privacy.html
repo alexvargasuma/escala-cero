@@ -3,15 +3,21 @@
 <h1>Política de privacidad</h1>
 <p>Esta política describe cómo la aplicación de Escala Cero ("la aplicación") trata la información. La aplicación la utiliza únicamente el propietario del canal de YouTube <a href="https://www.youtube.com/@EscalaCeroHistoria">Escala Cero</a>.</p>
 <h2>Qué datos utiliza</h2>
-<p>La aplicación solicita acceso, con la autorización del propietario, al permiso de YouTube necesario para <strong>subir vídeos y gestionar sus metadatos (título, descripción, etiquetas y programación) en su propio canal</strong>, mediante la API de YouTube Data.</p>
+<p>La aplicación solicita, con la autorización del propietario del canal, estos permisos de Google (scopes):</p>
+<ul>
+<li><code>youtube.upload</code>: subir vídeos al canal del propietario.</li>
+<li><code>youtube</code>: editar título, descripción, etiquetas, programación y miniatura de los vídeos del propietario.</li>
+<li><code>yt-analytics.readonly</code>: leer las estadísticas de retención de la audiencia de los vídeos del propietario, solo para mejorar sus guiones.</li>
+</ul>
+<p>Además, consulta datos públicos de la API de YouTube Data (títulos, visualizaciones y duración de vídeos públicos) para detectar tendencias del nicho. No se accede a datos privados de ningún otro usuario.</p>
 <h2>Cómo se usan</h2>
-<p>Los datos de acceso (tokens de autorización) se usan solo para publicar los vídeos del propietario en su canal. No se usan para ningún otro fin.</p>
-<h2>Almacenamiento y compartición</h2>
-<p>Los tokens se guardan de forma segura en el entorno privado del propietario. No se venden, no se comparten con terceros ni se utilizan para publicidad. No se recopilan datos de otros usuarios ni de espectadores.</p>
+<p>Los datos y tokens se usan solo para publicar y analizar los vídeos del propietario en su canal. No se usan para ningún otro fin, no se usan para publicidad ni para entrenar modelos de IA generalizados.</p>
+<h2>Almacenamiento, retención y compartición</h2>
+<p>Los tokens se guardan cifrados como secretos privados en el entorno del propietario (GitHub Actions). Los datos públicos de tendencias se conservan como máximo 90 días. Las estadísticas de retención se conservan solo mientras el vídeo está publicado. No se venden, no se comparten con terceros y no se recopilan datos de espectadores ni de otros usuarios.</p>
 <h2>Uso de la API de YouTube</h2>
 <p>La aplicación utiliza servicios de la API de YouTube y, por tanto, se aplican los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>. El uso y la transferencia de la información recibida de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los Servicios de API de Google</a>, incluidos los requisitos de Uso Limitado.</p>
 <h2>Revocar el acceso</h2>
-<p>El propietario puede revocar el acceso en cualquier momento desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Tras revocarlo, la aplicación deja de tener acceso y los tokens se eliminan.</p>
+<p>El propietario puede revocar el acceso en cualquier momento desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Tras revocarlo, la aplicación deja de tener acceso y los tokens se eliminan. También puede revocar el acceso en <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a> y pedir la eliminación de cualquier dato escribiendo a la dirección de contacto.</p>
 <h2>Contacto</h2>
 <p>Para cualquier consulta, abre una incidencia en <a href="https://github.com/alexvargasuma/escala-cero/issues">github.com/alexvargasuma/escala-cero/issues</a>.</p>
-<footer>Escala Cero · Última actualización: 10 de diciembre de 2026</footer></body></html>
+<footer>Escala Cero · Última actualización: 11 de diciembre de 2026</footer></body></html>

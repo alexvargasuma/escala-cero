@@ -1,9 +1,6 @@
 name: Producir vídeo
 
 on:
-  schedule:
-    # Subida única de Valdivia cuando se renueva la cuota diaria de Cloudflare (00:00 UTC).
-    - cron: "20 0 11 12 *"
   workflow_dispatch:
     inputs:
       video:

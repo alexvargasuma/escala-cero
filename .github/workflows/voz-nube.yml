@@ -1,0 +1,37 @@
+name: Muestras de voz (Gemini y HeyGen)
+on:
+  workflow_dispatch:
+    inputs:
+      heygen_voices:
+        description: "Voces HeyGen separadas por comas"
+        default: "nadine"
+      gemini_voices:
+        description: "Voces Gemini separadas por comas"
+        default: "Charon,Orus,Algenib,Alnilam,Rasalgethi,Gacrux,Enceladus,Iapetus"
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install edge-tts
+      - name: Generar muestras
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          HEYGEN_VOICES: ${{ inputs.heygen_voices }}
+          GEMINI_VOICES: ${{ inputs.gemini_voices }}
+        run: python pipeline/voice_cloud.py
+      - name: Guardar muestras
+        run: |
+          ls -la demo/voz-nube
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add demo/voz-nube
+          git commit -m "Muestras de voz Gemini y HeyGen" && git push origin HEAD:main

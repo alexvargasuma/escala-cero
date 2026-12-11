@@ -1,0 +1,16 @@
+[
+ {
+  "proveedor": "heygen",
+  "sondeo": "voz inexistente",
+  "http": 400,
+  "error": "{\"error\":{\"message\":\"HTTP 400: Voice not found\",\"code\":400}}"
+ },
+ {
+  "proveedor": "heygen",
+  "voz": "nadine",
+  "ok": true,
+  "segundos": 3.9,
+  "bytes": 2931956,
+  "limites": {}
+ }
+]

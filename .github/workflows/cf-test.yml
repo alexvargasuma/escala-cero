@@ -1,13 +1,33 @@
 name: Probar generadores de imágenes
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-24.04
     steps:
-      - name: Pollinations (gratis, sin clave)
+      - uses: actions/checkout@v4
+      - name: Pollinations con los 7 prompts corregidos
         run: |
-          date -u
-          curl -s -m 90 -o /tmp/p.img -D /tmp/ph.txt -w "HTTP %{http_code} %{content_type} %{size_download} bytes\n" \
-            "https://image.pollinations.ai/prompt/flat%202D%20editorial%20illustration%20of%20a%201960s%20seismograph%20with%20a%20pen%20drawing%20a%20jagged%20line%20on%20a%20paper%20drum?model=flux&width=1344&height=768&nologo=true&seed=7" || true
-          head -c 200 /tmp/p.img | file - || true
-          head -n 3 /tmp/ph.txt
+          mkdir -p demo4
+          python3 - <<'PY'
+          import json, urllib.parse, urllib.request, time
+          m = json.load(open("videos/valdivia-1960/video.json", encoding="utf-8"))
+          for i in (3, 6, 7, 9, 12, 16, 22):
+              p = m["scenes"][i - 1]["prompt"] + ". " + m["style"]
+              url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(p) + "?model=flux&width=1344&height=768&nologo=true&seed=11"
+              for attempt in range(3):
+                  try:
+                      data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
+                      open(f"demo4/pol_{i:02d}.jpg", "wb").write(data)
+                      print(i, len(data))
+                      break
+                  except Exception as e:
+                      print(i, "error", e); time.sleep(10)
+          PY
+      - name: Guardar
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo4
+          git commit -m "Pruebas de imágenes alternativas" && git pull -q --rebase origin main && git push

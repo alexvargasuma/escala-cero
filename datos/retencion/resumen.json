@@ -1,5 +1,22 @@
 {
- "actualizado": "2026-12-11T15:00:08.777748Z",
+ "actualizado": "2026-12-12T22:50:13.721713Z",
  "umbral_s3": 15.0,
- "videos": []
+ "videos": [
+  {
+   "id": "Pk9zn_D8cyM",
+   "titulo": "El terremoto más fuerte de la historia duró 8 minutos #Shorts",
+   "publicado": "2026-12-12",
+   "duracion_s": 44,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "KVi_ElfQS5A",
+   "titulo": "El día que la Tierra tembló 8 minutos: el terremoto más fuerte de la historia",
+   "publicado": "2026-12-11",
+   "duracion_s": 218,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  }
+ ]
 }

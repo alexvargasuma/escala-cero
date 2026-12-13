@@ -20,8 +20,9 @@ from pathlib import Path
 
 GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
-GEMINI_STYLE = ("Narrador de documental serio y tenso, voz grave y pausada, español de España, "
-                "tono de suspense contenido, sin exagerar ni sonar publicitario")
+# Sin instrucción de estilo: con «Narrador... pausada... Lee exactamente este texto:» delante, Gemini leía/rellenaba ~17 s
+# extra por escena (11 palabras = 21,6 s; solo el texto = 4,2 s) y el vídeo de Lituya salía de 9,7 min en vez de ~3,5.
+GEMINI_STYLE = ""
 GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "21"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
@@ -77,7 +78,7 @@ def _gemini_call(text: str) -> bytes:
     if not key:
         raise RuntimeError("falta GEMINI_API_KEY")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    body = {"contents": [{"parts": [{"text": f"{GEMINI_STYLE}. Lee exactamente este texto:\n\n{text}"}]}],
+    body = {"contents": [{"parts": [{"text": (f"{GEMINI_STYLE}\n\n{text}" if GEMINI_STYLE else text)}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = ""

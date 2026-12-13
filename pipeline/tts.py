@@ -123,6 +123,31 @@ def _gemini_scene(text: str, cache: Path) -> Path:
     return wav
 
 
+GEMINI_TARGET_WPM = float(os.environ.get("GEMINI_TARGET_WPM", "140"))
+
+
+def _gemini_fit(wav: Path, text: str) -> Path:
+    """Quita silencios largos al inicio/final/medio y acelera hasta ~140 ppm (Gemini con estilo «pausada» lee a ~50 ppm
+    y un vídeo de 3,5 min salía de 9,7 min, lo que hunde la retención y rompe el límite de 60 s de los Shorts)."""
+    fit = wav.with_suffix(".fit.wav")
+    words = len(text.split())
+    if not fit.exists():
+        trimmed = wav.with_suffix(".trim.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB",
+                        str(trimmed)], check=True)
+        d = wav_duration(trimmed)
+        wpm = words / (d / 60) if d > 0 else TARGET_FALLBACK
+        tempo = min(1.6, max(1.0, GEMINI_TARGET_WPM / wpm))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(trimmed), "-af", f"atempo={tempo:.3f}", str(fit)], check=True)
+        print(f"  voz: {words} palabras, {wav_duration(wav):.1f}s bruto -> {d:.1f}s sin silencios ({wpm:.0f} ppm) -> {wav_duration(fit):.1f}s (x{tempo:.2f})")
+        trimmed.unlink()
+    return fit
+
+
+TARGET_FALLBACK = GEMINI_TARGET_WPM
+
+
 def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
     """Genera (y deja en caché) las escenas que falten. Devuelve (hechas hoy, total). Para sin error si se agota la cuota."""
     cache, done = _gemini_cache_dir(outdir), 0
@@ -142,7 +167,7 @@ def _gemini(texts: list[str], outdir: Path) -> list[Path]:
     outs = []
     for i, t in enumerate(texts, 1):
         wav = outdir / f"voice_{i:02d}.wav"
-        wav.write_bytes(_gemini_scene(t, cache).read_bytes())
+        wav.write_bytes(_gemini_fit(_gemini_scene(t, cache), t).read_bytes())
         outs.append(wav)
     return outs
 

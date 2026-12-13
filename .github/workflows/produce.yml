@@ -48,7 +48,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar FFmpeg y fuentes
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/*microsoft* 2>/dev/null; (sudo apt-get update || sudo apt-get update) && sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
       - name: Instalar Piper y Pillow
         run: |
           pip install --index-url https://download.pytorch.org/whl/cpu torch

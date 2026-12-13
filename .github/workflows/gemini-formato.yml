@@ -1,0 +1,21 @@
+name: Probar formato de prompt de Gemini TTS
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  formato:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python pipeline/gemini_formato.py
+      - name: Guardar muestras
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          rm -f demo/formato/*.raw
+          git add demo/formato
+          git diff --cached --quiet || (git commit -m "Muestras de formato Gemini TTS" && git pull --rebase -q && git push)

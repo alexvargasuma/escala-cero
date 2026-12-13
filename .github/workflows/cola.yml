@@ -7,6 +7,8 @@ on:
   schedule:
     - cron: "40 0 * * *"
     - cron: "40 6 * * *"
+    - cron: "40 8 * * *"    # justo después del reinicio de la cuota diaria de Gemini (00:00 Pacífico)
+    - cron: "40 10 * * *"
     - cron: "40 12 * * *"
     - cron: "40 18 * * *"
 

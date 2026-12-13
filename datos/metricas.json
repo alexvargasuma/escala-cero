@@ -1,0 +1,56 @@
+[
+ {
+  "id": "Pk9zn_D8cyM",
+  "titulo": "El terremoto más fuerte de la historia duró 8 minutos #Shorts",
+  "privacidad": "public",
+  "publicado": "2026-12-12T17:00:11Z",
+  "dur": "PT44S",
+  "stats": {
+   "viewCount": "181",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
+  "id": "KVi_ElfQS5A",
+  "titulo": "El día que la Tierra tembló 8 minutos: el terremoto más fuerte de la historia",
+  "privacidad": "public",
+  "publicado": "2026-12-11T17:00:12Z",
+  "dur": "PT3M38S",
+  "stats": {
+   "viewCount": "15",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
+  "id": "sRLh1ADjyco",
+  "titulo": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
+  "privacidad": "private",
+  "publicado": "2026-12-11T08:04:39Z",
+  "dur": "PT46S",
+  "stats": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ }
+]

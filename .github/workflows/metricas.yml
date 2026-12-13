@@ -1,0 +1,21 @@
+name: Métricas del canal
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  metricas:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar métricas
+        env:
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python pipeline/metricas.py
+      - name: Guardar en main
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || (git commit -m "Métricas $(date -u +%F)" && git pull --rebase -q && git push)

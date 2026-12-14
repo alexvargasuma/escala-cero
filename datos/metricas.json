@@ -1,13 +1,85 @@
 [
  {
+  "id": "gd9uPa-JYDY",
+  "titulo": "La ola más alta de la historia: 524 metros en Alaska (y había 3 barcos dentro)",
+  "privacidad": "public",
+  "publicado": "2026-12-14T17:00:18Z",
+  "dur": "PT3M19S",
+  "stats": {
+   "viewCount": "1",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
+  "id": "hLfKNn0UmOY",
+  "titulo": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
+  "privacidad": "private",
+  "publicado": "2026-12-14T08:22:52Z",
+  "dur": "PT38S",
+  "stats": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
+  "id": "L1IVXmVmnpQ",
+  "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
+  "privacidad": "private",
+  "publicado": "2026-12-14T08:22:50Z",
+  "dur": "PT36S",
+  "stats": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
+  "id": "sRLh1ADjyco",
+  "titulo": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
+  "privacidad": "public",
+  "publicado": "2026-12-13T17:00:19Z",
+  "dur": "PT46S",
+  "stats": {
+   "viewCount": "191",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
   "id": "Pk9zn_D8cyM",
   "titulo": "El terremoto más fuerte de la historia duró 8 minutos #Shorts",
   "privacidad": "public",
   "publicado": "2026-12-12T17:00:11Z",
   "dur": "PT44S",
   "stats": {
-   "viewCount": "181",
-   "likeCount": "2",
+   "viewCount": "413",
+   "likeCount": "4",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
@@ -24,33 +96,42 @@
   "publicado": "2026-12-11T17:00:12Z",
   "dur": "PT3M38S",
   "stats": {
-   "viewCount": "15",
+   "viewCount": "16",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
   },
-  "resumen": [],
+  "resumen": [
+   [
+    6,
+    9,
+    68,
+    31.59,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
   "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
-  "fuentes": [],
-  "curva": []
- },
- {
-  "id": "sRLh1ADjyco",
-  "titulo": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
-  "privacidad": "private",
-  "publicado": "2026-12-11T08:04:39Z",
-  "dur": "PT46S",
-  "stats": {
-   "viewCount": "0",
-   "likeCount": "0",
-   "dislikeCount": "0",
-   "favoriteCount": "0",
-   "commentCount": "0"
-  },
-  "resumen": [],
-  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
-  "fuentes": [],
+  "fuentes": [
+   [
+    "SUBSCRIBER",
+    3,
+    1
+   ],
+   [
+    "NO_LINK_OTHER",
+    2,
+    7
+   ],
+   [
+    "YT_SEARCH",
+    1,
+    0
+   ]
+  ],
   "curva": []
  }
 ]

@@ -163,8 +163,9 @@ def main(force_classic: bool = False) -> None:
             secs = assemble.short_from_video(final, starts[a - 1], starts[b - 1] + durations[b - 1], path)
         else:
             secs = assemble.short_clip(clips[a - 1:b], path)
-        if secs > 59:
-            sys.exit(f"El Short {n} dura {secs:.0f}s: debe durar menos de 60s.")
+        if secs > 59:  # no bloquea el vídeo largo: se omite ese Short
+            print(f"AVISO: el Short {n} dura {secs:.0f}s (>59 s); se omite.")
+            continue
         shorts.append((sh, path))
         print(f"short {n}: {path.name} ({secs:.0f}s)")
 

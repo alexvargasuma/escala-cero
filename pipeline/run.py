@@ -4,6 +4,7 @@
 Uso: python pipeline/run.py videos/valdivia-1960/video.json [--upload] [--publish-at 2026-12-14T17:00:00Z]
 """
 import argparse
+import os
 import json
 import sys
 from datetime import datetime, timedelta, timezone
@@ -179,6 +180,11 @@ def main(force_classic: bool = False) -> None:
             upload.set_thumbnail(vid, thumb)
         except Exception as e:  # p. ej. canal sin verificar por teléfono
             print(f"AVISO: no se pudo poner la miniatura: {e}")
+        reemplaza = os.environ.get("REEMPLAZA", "").strip()
+        if reemplaza:  # rehacer solo el vídeo largo: los Shorts ya subidos no cambian, no se duplican
+            shorts = []
+            upload.delete_video(reemplaza)
+            print(f"vídeo anterior {reemplaza} borrado; lo sustituye {vid}")
         for n, (sh, path) in enumerate(shorts, 1):
             when = None
             if args.publish_at:

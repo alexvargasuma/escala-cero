@@ -22,6 +22,10 @@ on:
         description: "Prueba: imágenes falsas, no gasta cuota de Cloudflare (no subir con esto)"
         type: boolean
         default: false
+      reemplaza:
+        description: "Opcional: id de un vídeo ya subido que este sustituye (se borra tras subir el nuevo; no se re-suben Shorts)"
+        required: false
+        default: ""
       publish_at:
         description: "Programar publicación (UTC, ej. 2026-12-14T17:00:00Z). Vacío = queda privado"
         required: false
@@ -103,6 +107,7 @@ jobs:
           VIDEO: ${{ inputs.video || 'valdivia-1960' }}
           UPLOAD: ${{ inputs.upload }}
           PUBLISH_AT: ${{ inputs.publish_at }}
+          REEMPLAZA: ${{ inputs.reemplaza }}
         run: |
           args=""
           if [ "$UPLOAD" = "true" ]; then args="--upload"; fi

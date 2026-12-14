@@ -75,3 +75,9 @@ def set_thumbnail(video_id: str, thumb: Path) -> None:
         urllib.request.urlopen(req).read()
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"HTTP {e.code}: {e.read()[:600]!r}") from None
+
+
+def delete_video(video_id: str) -> None:
+    req = urllib.request.Request(f"https://www.googleapis.com/youtube/v3/videos?id={video_id}", method="DELETE",
+                                 headers={"Authorization": f"Bearer {_access_token()}"})
+    urllib.request.urlopen(req).read()

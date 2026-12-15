@@ -13,3 +13,6 @@ Radar 15-dic: «Los 16 TERREMOTOS más DESTRUCTIVOS de la HISTORIA» 2,0 M; «La
 **Experimento 1 (A/B título largo Valdivia KVi_ElfQS5A):** A «El día que la Tierra tembló 8 minutos: el terremoto más fuerte de la historia» → B con cifra y curiosidad («9,5…»). Hipótesis: cifra concreta + gancho de curiosidad sube vistas/hora sobre 0,22. Medir 16-dic y 17-dic.
 **Experimento 2 (título Short sRLh1ADjyco):** fórmula «Por qué…» + hashtags #history #animation #didyouknow (patrón MapLore). Hipótesis: supera las ~7,5 vistas/h previas.
 **Pendiente:** Shorts de Lituya salen 15-dic 12:00Z y 16-dic 12:00Z (prueba de horario mediodía vs 17:00Z; comparar vistas/hora en 24 h).
+
+## Sprint de 30 días (15-dic → 14-ene): ver docs/sprint-30-dias.md
+Regla fija desde el 15-dic: cada día, tras «Métricas del canal», leer `datos/sprint_estado.json` (lo genera `pipeline/sprint.py`) y comparar con `datos/sprint.json`. Los Shorts ya no se suben en línea con el largo: van a `datos/shorts_cola.json` y `shorts.yml` sube hasta 4 al día. Para más Shorts: añadir `videos/<id>/shorts_extra.json` (escenas + gancho + título) y lanzar «Reciclar Shorts de un vídeo largo». No gastar nunca cuota de voz en esto.

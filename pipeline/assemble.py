@@ -131,3 +131,28 @@ def mux_video_audio(clips: list[Path], audio: Path, out: Path) -> None:
          "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)],
         check=True,
     )
+
+
+def short_hook(final: Path, start: float, end: float, out: Path, hook: str, cta: str = "SUSCRÍBETE · UN DESASTRE REAL CADA DÍA") -> float:
+    """Como short_from_video, con rótulo de gancho en los 3 primeros segundos y llamada a suscribirse al final."""
+    import shorts_plan
+    secs = end - start
+    h, c = out.with_suffix(".hook.txt"), out.with_suffix(".cta.txt")
+    h.write_text(shorts_plan.envolver(hook.upper()), encoding="utf-8")
+    c.write_text(cta, encoding="utf-8")
+    f = str(shorts_plan.FONT)
+    dt = (f"drawtext=fontfile={f}:fontcolor=white:borderw=7:bordercolor=black:x=(w-text_w)/2:text_align=center")
+    fc = (
+        "[0:v]split[a][b];"
+        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:6[bg];"
+        "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[o];"
+        f"[o]{dt}:textfile={h}:fontsize=84:line_spacing=12:y=230:enable='between(t,0,3.2)',"
+        f"{dt}:textfile={c}:fontsize=58:y=1560:enable='gte(t,{max(secs - 3.0, 1):.2f})',format=yuv420p[v]"
+    )
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{secs:.2f}", "-i", str(final),
+         "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+         "-c:a", "aac", "-b:a", "160k", str(out)],
+        check=True,
+    )
+    return secs

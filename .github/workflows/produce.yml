@@ -113,6 +113,17 @@ jobs:
           if [ "$UPLOAD" = "true" ]; then args="--upload"; fi
           if [ -n "$PUBLISH_AT" ]; then args="$args --publish-at $PUBLISH_AT"; fi
           python pipeline/run.py "videos/$VIDEO/video.json" $args
+      - name: Encolar los Shorts del vídeo (se suben y programan a diario)
+        if: ${{ inputs.upload }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          python pipeline/shorts_cola.py encolar "build/${{ inputs.video || 'valdivia-1960' }}/cola_shorts"
+          git add datos/shorts_cola.json datos/largos.json
+          git commit -m "Shorts de ${{ inputs.video }} encolados" && git pull --rebase -q && git push
       - name: Guardar voz de Gemini en caché (también si algo falla)
         if: ${{ always() }}
         uses: actions/cache/save@v4
@@ -137,7 +148,7 @@ jobs:
           name: ${{ inputs.video || 'valdivia-1960' }}
           path: |
             build/${{ inputs.video || 'valdivia-1960' }}/video.mp4
-            build/${{ inputs.video || 'valdivia-1960' }}/short_*.mp4
+            build/${{ inputs.video || 'valdivia-1960' }}/cola_shorts/*.mp4
             build/${{ inputs.video || 'valdivia-1960' }}/subtitulos.srt
             build/${{ inputs.video || 'valdivia-1960' }}/descripcion.txt
             build/${{ inputs.video || 'valdivia-1960' }}/thumbs/thumb_*.jpg

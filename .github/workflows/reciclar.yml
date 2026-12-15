@@ -1,0 +1,63 @@
+name: Reciclar Shorts de un vídeo largo
+
+# Rehace un vídeo ya publicado desde las cachés de voz e imágenes (cuota 0: no llama a Gemini ni a Cloudflare) y
+# encola Shorts nuevos (shorts_extra.json + ventanas automáticas). Nunca toca la cuota de voz de los vídeos largos.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Carpeta del vídeo dentro de videos/ (varios separados por espacio)"
+        default: "tenerife-1977 lituya-bay-1958"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cola-produccion
+  cancel-in-progress: false
+
+jobs:
+  reciclar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar FFmpeg y fuentes
+        run: sudo rm -f /etc/apt/sources.list.d/*microsoft* 2>/dev/null; (sudo apt-get update || sudo apt-get update) && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts
+      - uses: actions/cache/restore@v4
+        with:
+          path: build/*/**/*.jpg
+          key: imagenes-todos-${{ github.run_id }}
+          restore-keys: imagenes-todos-
+      - uses: actions/cache/restore@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
+          restore-keys: voz-todos-
+      - name: Reciclar y encolar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SOLO_CACHE: "1"
+          FAKE_QUOTA: "true"      # imágenes: solo caché; sin Cloudflare
+          GH_TOKEN: ${{ github.token }}
+          VIDEOS: ${{ inputs.video }}
+        run: |
+          for v in $VIDEOS; do
+            if python pipeline/run.py "videos/$v/video.json" --solo-shorts; then
+              python pipeline/shorts_cola.py encolar "build/$v/cola_shorts"
+            else
+              echo "::warning::$v: falta voz o imágenes en caché; se omite (no se gasta cuota)"
+            fi
+          done
+      - name: Guardar estado
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || (git commit -m "Shorts de reciclaje encolados" && git pull --rebase -q && git push)

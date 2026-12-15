@@ -115,6 +115,8 @@ def _gemini_scene(text: str, cache: Path) -> Path:
     wav = cache / f"{h}.wav"
     if wav.exists() and wav.stat().st_size > 4000:
         return wav
+    if os.environ.get("GEMINI_SOLO_CACHE") == "1":  # reciclaje de Shorts: no gasta nada de la cuota de voz de los largos
+        raise GeminiQuota("modo solo caché: falta esta escena en la caché de voz")
     raw = cache / f"{h}.raw"
     raw.write_bytes(_gemini_call(text))
     fmt = [] if raw.read_bytes()[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1"]

@@ -1,0 +1,42 @@
+name: Subir Shorts de la cola
+
+# Sube a YouTube (programados en huecos fijos de 5 al día) hasta 4 Shorts diarios de datos/shorts_cola.json.
+# Corre tarde dentro del día de cuota de la API (que se reinicia a las 08:00 UTC) para no quitarle cuota al vídeo largo.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Máximo de subidas en esta ejecución (por día de cuota)"
+        default: "4"
+  schedule:
+    - cron: "30 19 * * *"
+    - cron: "30 21 * * *"   # reintento por si falló la red; el tope diario lo evita pasarse
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-cola
+  cancel-in-progress: false
+
+jobs:
+  subir:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Subir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python pipeline/shorts_cola.py subir --max "${{ inputs.max || '4' }}"
+      - name: Guardar estado
+        if: ${{ always() }}
+        run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos/shorts_cola.json
+          git diff --cached --quiet || (git commit -m "Shorts: cola actualizada $(date -u +%F)" && git pull --rebase -q && git push)

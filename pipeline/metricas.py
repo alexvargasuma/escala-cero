@@ -13,6 +13,8 @@ def get(url, **p):
 yt = "https://www.googleapis.com/youtube/v3/"
 up = get(yt + "channels", part="contentDetails,statistics", mine="true")["items"][0]
 print("canal:", up["statistics"])
+os.makedirs("datos", exist_ok=True)
+json.dump({**up["statistics"], "actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat()}, open("datos/canal.json", "w"), indent=1)
 ids = [i["contentDetails"]["videoId"] for i in get(yt + "playlistItems", part="contentDetails", maxResults=50,
        playlistId=up["contentDetails"]["relatedPlaylists"]["uploads"])["items"]]
 vids = get(yt + "videos", part="snippet,status,statistics,contentDetails", id=",".join(ids))["items"]

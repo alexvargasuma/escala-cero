@@ -1,0 +1,11 @@
+{
+ "inicio": "2026-12-15",
+ "fin": "2027-01-14",
+ "objetivo": "YPP: 1.000 suscriptores + 10 M de vistas de Shorts en 90 días (o 4.000 h). Camino intermedio: 500 suscriptores + 3 M de vistas de Shorts en 90 días.",
+ "semanas": [
+  {"n": 1, "hasta": "2026-12-21", "shorts_publicados": 14, "vistas_shorts_semana": 15000, "media_vistas_short": 500, "suscriptores": 25},
+  {"n": 2, "hasta": "2026-12-28", "shorts_publicados": 28, "vistas_shorts_semana": 60000, "media_vistas_short": 1500, "suscriptores": 100},
+  {"n": 3, "hasta": "2027-01-04", "shorts_publicados": 28, "vistas_shorts_semana": 250000, "media_vistas_short": 5000, "suscriptores": 350},
+  {"n": 4, "hasta": "2027-01-14", "shorts_publicados": 40, "vistas_shorts_semana": 1000000, "media_vistas_short": 15000, "suscriptores": 1000}
+ ]
+}

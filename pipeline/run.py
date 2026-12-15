@@ -56,6 +56,8 @@ def main(force_classic: bool = False) -> None:
                     help="solo genera (y cachea) las imágenes de escenas y miniaturas; se detiene sin error al agotarse la cuota")
     ap.add_argument("--solo-voz", action="store_true",
                     help="solo pregenera (y cachea) la voz de Gemini; se detiene sin error al agotarse la cuota")
+    ap.add_argument("--solo-shorts", action="store_true",
+                    help="reciclaje: rehace el vídeo desde la caché (sin cuota) y solo encola Shorts nuevos; no sube el largo ni miniaturas")
     ap.add_argument("--out", default=str(ROOT / "build"))
     args = ap.parse_args()
 
@@ -152,22 +154,42 @@ def main(force_classic: bool = False) -> None:
     (out / "descripcion.txt").write_text(description, encoding="utf-8")
     print(f"vídeo: {final} ({t / 60:.1f} min)")
 
-    # 5. Shorts verticales con los mismos clips (voz e imágenes ya generadas)
+    # 5. Shorts verticales con los mismos clips (voz e imágenes ya generadas). Todos van a la cola diaria de Shorts
+    #    (pipeline/shorts_cola.py): la cuota de la API de YouTube (~6 subidas/día) no admite subirlos todos de golpe.
+    import shorts_plan
+    cola_dir = out / "cola_shorts"
+    cola_dir.mkdir(parents=True, exist_ok=True)
+    manuales = meta.get("shorts", [])
+    extra_f = Path(args.video_json).with_name("shorts_extra.json")
+    extras = json.loads(extra_f.read_text(encoding="utf-8")) if extra_f.exists() else []
+    plan_shorts = ([] if args.solo_shorts else [(sh, True) for sh in manuales]) + [(sh, True) for sh in extras]
+    if use_new:
+        narr = [s["narration"] for s in scenes]
+        auto = shorts_plan.plan(narr, durations, manuales + extras)
+        plan_shorts += [(sh, False) for sh in auto]
     shorts = []
-    for n, sh in enumerate(meta.get("shorts", []), 1):
+    for n, (sh, manual) in enumerate(plan_shorts, 1):
         a, b = sh["scenes"]
         if args.scenes and b > len(scenes):
             continue
-        path = out / f"short_{n}.mp4"
+        path = cola_dir / f"{meta['id']}_{a:02d}-{b:02d}.mp4"  # id estable: no se duplica al repetir el reciclaje
         if use_new:
-            secs = assemble.short_from_video(final, starts[a - 1], starts[b - 1] + durations[b - 1], path)
+            secs = assemble.short_hook(final, starts[a - 1], starts[b - 1] + durations[b - 1], path,
+                                       sh.get("gancho") or sh["title"].replace(" #Shorts", ""))
         else:
             secs = assemble.short_clip(clips[a - 1:b], path)
         if secs > 59:  # no bloquea el vídeo largo: se omite ese Short
             print(f"AVISO: el Short {n} dura {secs:.0f}s (>59 s); se omite.")
+            path.unlink(missing_ok=True)
             continue
-        shorts.append((sh, path))
-        print(f"short {n}: {path.name} ({secs:.0f}s)")
+        shorts.append({"archivo": path.name, "titulo": sh["title"], "descripcion": sh["description"],
+                       "scenes": sh["scenes"], "manual": manual, "segundos": round(secs)})
+        print(f"short {n}: {path.name} ({secs:.0f}s) {'curado' if manual else 'auto'}: {sh['title']}")
+    (cola_dir / "manifest.json").write_text(json.dumps({"video": meta["id"], "tags": meta.get("tags", []), "publish_at": args.publish_at, "shorts": shorts},
+                                                       ensure_ascii=False, indent=1), encoding="utf-8")
+    if args.solo_shorts:
+        print(f"reciclaje: {len(shorts)} Shorts nuevos listos para la cola")
+        return
 
     # 6. Miniaturas
     thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])])
@@ -183,17 +205,11 @@ def main(force_classic: bool = False) -> None:
             print(f"AVISO: no se pudo poner la miniatura: {e}")
         reemplaza = os.environ.get("REEMPLAZA", "").strip()
         if reemplaza:  # rehacer solo el vídeo largo: los Shorts ya subidos no cambian, no se duplican
-            shorts = []
             upload.delete_video(reemplaza)
             print(f"vídeo anterior {reemplaza} borrado; lo sustituye {vid}")
-        for n, (sh, path) in enumerate(shorts, 1):
-            when = None
-            if args.publish_at:
-                base = datetime.strptime(args.publish_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-                when = (base + timedelta(hours=sh.get("publish_offset_hours", 24))).strftime("%Y-%m-%dT%H:%M:%SZ")
-            desc = f"{sh['description']}\n\nVídeo completo: https://youtu.be/{vid}\nNarración e ilustraciones generadas con inteligencia artificial."
-            sid = upload.upload_video(path, {**meta, "title": sh["title"], "description": desc}, when)
-            print(f"short {n} subido: https://youtu.be/{sid} (publicación: {when or 'privado'})")
+        (out / "largo_id.txt").write_text(vid)
+        if reemplaza:
+            (cola_dir / "manifest.json").unlink(missing_ok=True)  # rehacer solo el largo: no se vuelven a encolar Shorts
         for k in keys:
             registry[k] = {"video": meta["id"]}
         REGISTRY.write_text(json.dumps(registry, indent=1))
@@ -208,7 +224,7 @@ if __name__ == "__main__":
         # Red de seguridad: si la versión animada falla, se repite con la clásica para no perder la subida.
         import traceback
         animated = bool(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")).get("animation"))
-        if not animated:
+        if not animated or "--solo-shorts" in sys.argv:
             raise
         traceback.print_exc()
         print(f"AVISO: la versión animada ha fallado ({e!r}). Se repite con la versión clásica.")

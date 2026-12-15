@@ -1,0 +1,21 @@
+{
+ "dia": 1,
+ "semana": 1,
+ "shorts_publicados_desde_inicio": 0,
+ "meta_acumulada_shorts": 14,
+ "shorts_en_cola": 0,
+ "shorts_programados": 0,
+ "vistas_shorts_total": 0,
+ "media_vistas_short": null,
+ "mediana_vistas_short": null,
+ "suscriptores": 0,
+ "meta_semana": {
+  "n": 1,
+  "hasta": "2026-12-21",
+  "shorts_publicados": 14,
+  "vistas_shorts_semana": 15000,
+  "media_vistas_short": 500,
+  "suscriptores": 25
+ },
+ "top_shorts": []
+}

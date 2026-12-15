@@ -16,7 +16,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:13:02Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "3hRGztx58Rw",
+   "slot": "2026-12-15T21:00:00Z",
+   "subido_el": "2026-12-15T18:19:01Z"
   },
   {
    "id": "tenerife-1977_07-09",
@@ -34,7 +37,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:13:02Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "oiX-4zhGyCU",
+   "slot": "2026-12-16T07:30:00Z",
+   "subido_el": "2026-12-15T18:19:01Z"
   },
   {
    "id": "tenerife-1977_10-11",
@@ -52,7 +58,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:13:02Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "H_-dDk__wjA",
+   "slot": "2026-12-16T11:30:00Z",
+   "subido_el": "2026-12-15T18:19:01Z"
   },
   {
    "id": "tenerife-1977_22-23",
@@ -70,7 +79,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:13:02Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "Z6KSwUgrgZw",
+   "slot": "2026-12-16T15:00:00Z",
+   "subido_el": "2026-12-15T18:19:01Z"
   },
   {
    "id": "lituya-bay-1958_01-03",

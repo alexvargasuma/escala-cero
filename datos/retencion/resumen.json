@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-13T22:25:17.715149Z",
+ "actualizado": "2026-12-15T02:58:41.173348Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "gd9uPa-JYDY",
+   "titulo": "La ola más alta de la historia: 524 metros en Alaska (y había 3 barcos dentro)",
+   "publicado": "2026-12-14",
+   "duracion_s": 199,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "sRLh1ADjyco",
    "titulo": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
@@ -15,8 +23,11 @@
    "titulo": "El terremoto más fuerte de la historia duró 8 minutos #Shorts",
    "publicado": "2026-12-12",
    "duracion_s": 44,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -22.8,
+   "alerta_s3": false,
+   "final_pct": 22.8
   },
   {
    "id": "KVi_ElfQS5A",

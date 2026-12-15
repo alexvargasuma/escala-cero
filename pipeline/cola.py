@@ -5,6 +5,11 @@
     python pipeline/cola.py preparar       # lista (JSON) de vídeos de los próximos 8 días, para pregenerar imágenes
     python pipeline/cola.py hecho <video>  # lo marca como subido
     python pipeline/cola.py ver            # muestra la cola con las fechas en UTC
+    python pipeline/cola.py sueltos        # Shorts sueltos (temas en tendencia) que pueden usar la voz hoy (lista JSON)
+
+Prioridad de la cuota diaria gratuita de Gemini TTS (voz Iapetus): primero los vídeos largos programados y sus
+Shorts derivados; los Shorts sueltos de `shorts_sueltos` en cola.json solo se producen con la cuota sobrante, es
+decir, cuando no queda ningún vídeo largo pendiente en los próximos 8 días, y nunca retrasan un estreno.
 
 Un vídeo se produce cuando faltan 4 días o menos para su fecha (así hay margen si Cloudflare se queda
 sin cuota y hay que reintentar). Si faltan menos de 2 horas, o la fecha ya pasó, se mueve al siguiente
@@ -92,6 +97,15 @@ def preparar(now=None, dias=8):
     _out(lista=json.dumps(lista))
 
 
+def sueltos(now=None, dias=8):
+    """Shorts sueltos autorizados hoy: solo si ningún vídeo largo pendiente espera voz en los próximos `dias` días."""
+    now = now or datetime.now(timezone.utc)
+    c = _load()
+    hay_largo = any(v["estado"] == "pendiente" and _local(c, v["publicar"]) - now <= timedelta(days=dias) for v in c["videos"])
+    lista = [] if hay_largo else [s["video"] for s in c.get("shorts_sueltos", []) if s.get("estado") == "pendiente"]
+    _out(sueltos=json.dumps(lista))
+
+
 def hecho(video):
     c = _load()
     for v in c["videos"]:
@@ -113,6 +127,8 @@ if __name__ == "__main__":
         siguiente()
     elif cmd == "preparar":
         preparar()
+    elif cmd == "sueltos":
+        sueltos()
     elif cmd == "hecho":
         hecho(sys.argv[2])
     else:

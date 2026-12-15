@@ -2,6 +2,9 @@
 
 Cada día: un experimento nuevo, evaluación de los anteriores. Datos en `datos/metricas.json`, `datos/mejora.json`, `datos/ab.json`.
 
+## Regla fija: prioridad de la cuota de voz (aprobada por Alejandro, 15-dic)
+La cuota diaria gratuita de Gemini TTS (voz Iapetus) se reserva primero para los **vídeos largos programados** y sus Shorts derivados. Los **Shorts sueltos** sobre temas en tendencia se mantienen, pero solo se producen con la cuota sobrante (`python pipeline/cola.py sueltos` devuelve la lista autorizada: vacía mientras haya un largo pendiente en los próximos 8 días) y nunca deben retrasar un estreno. Se registran en `shorts_sueltos` de `cola.json`. La tarea «Mejora continua del canal» debe respetarlo al proponer o producir Shorts nuevos.
+
 ## 2026-12-15
 Datos (a 14-dic 18:25Z): Shorts 413 y 191 vistas (~8/h); largos 16 vistas Valdivia (0,22/h, 31 % visto) y 1 Lituya (1 h). Sin suscriptores. Cola de producción falla desde el 15-dic 02:36Z por cuota diaria de Gemini TTS (429); Tenerife (16-dic) sigue sin producir.
 

@@ -33,5 +33,7 @@
    "publicar": "2026-12-19 18:00",
    "estado": "pendiente"
   }
- ]
+ ],
+ "shorts_sueltos": [],
+ "_prioridad_voz": "La cuota diaria gratuita de Gemini TTS se reserva primero para los vídeos largos programados y sus Shorts derivados. Los Shorts de «shorts_sueltos» solo se producen con la cuota sobrante (cola.py sueltos) y nunca retrasan un estreno."
 }

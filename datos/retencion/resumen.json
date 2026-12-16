@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-16T02:42:42.143925Z",
+ "actualizado": "2026-12-16T17:40:10.997452Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "f7zdLYEoK34",
+   "titulo": "¿Por qué chocaron dos Boeing 747 en Tenerife? El peor accidente aéreo de la historia",
+   "publicado": "2026-12-16",
+   "duracion_s": 219,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "Z6KSwUgrgZw",
+   "titulo": "Por qué hoy los copilotos aprenden a contradecir al capitán #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 26,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "hLfKNn0UmOY",
+   "titulo": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 38,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "H_-dDk__wjA",
+   "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 21,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "oiX-4zhGyCU",
+   "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 29,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "3hRGztx58Rw",
    "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
@@ -20,7 +60,7 @@
   },
   {
    "id": "gd9uPa-JYDY",
-   "titulo": "La ola más alta de la historia: 524 metros en Alaska (y había 3 barcos dentro)",
+   "titulo": "El agua subió 524 metros y había tres barcos dentro (Lituya Bay 1958)",
    "publicado": "2026-12-14",
    "duracion_s": 199,
    "puntos": 0,
@@ -50,7 +90,7 @@
   },
   {
    "id": "KVi_ElfQS5A",
-   "titulo": "El terremoto de 9,5 que duró 8 minutos: Valdivia 1960, el más fuerte de la historia",
+   "titulo": "El terremoto más fuerte de la historia duró 8 minutos (Valdivia 1960)",
    "publicado": "2026-12-11",
    "duracion_s": 218,
    "puntos": 0,

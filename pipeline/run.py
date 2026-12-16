@@ -91,6 +91,8 @@ def main(force_classic: bool = False) -> None:
 
     # 2. Voz (con respaldo automático entre motores)
     wavs, engine = tts.synth_all([s["narration"] for s in scenes], out)
+    if not engine.startswith("Gemini") and os.environ.get("TTS_ALLOW_FALLBACK") != "1":
+        sys.exit(f"Voz «{engine}» no permitida: solo Gemini Iapetus (regla de Alejandro).")
     durations = [tts.wav_duration(w) + PAUSE for w in wavs]
     print(f"voz lista con {engine}: {sum(durations) / 60:.1f} min")
 
@@ -185,7 +187,7 @@ def main(force_classic: bool = False) -> None:
         shorts.append({"archivo": path.name, "titulo": sh["title"], "descripcion": sh["description"],
                        "scenes": sh["scenes"], "manual": manual, "segundos": round(secs)})
         print(f"short {n}: {path.name} ({secs:.0f}s) {'curado' if manual else 'auto'}: {sh['title']}")
-    (cola_dir / "manifest.json").write_text(json.dumps({"video": meta["id"], "tags": meta.get("tags", []), "publish_at": args.publish_at, "shorts": shorts},
+    (cola_dir / "manifest.json").write_text(json.dumps({"video": meta["id"], "tags": meta.get("tags", []), "publish_at": args.publish_at, "voz": f"{tts.GEMINI_VOICE}", "shorts": shorts},
                                                        ensure_ascii=False, indent=1), encoding="utf-8")
     if args.solo_shorts:
         print(f"reciclaje: {len(shorts)} Shorts nuevos listos para la cola")

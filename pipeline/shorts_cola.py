@@ -51,6 +51,8 @@ def encolar(carpeta):
         print("sin manifest: nada que encolar")
         return
     m = json.loads(man.read_text(encoding="utf-8"))
+    if m.get("voz") != "Iapetus":
+        sys.exit(f"Shorts de {m['video']} sin sello de voz Iapetus: no se encolan (regla: solo Iapetus).")
     est = _load(ESTADO, {"items": []})
     largos = _load(LARGOS, {})
     idf = carpeta.parent / "largo_id.txt"

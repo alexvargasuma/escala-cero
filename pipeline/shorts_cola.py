@@ -51,8 +51,6 @@ def encolar(carpeta):
         print("sin manifest: nada que encolar")
         return
     m = json.loads(man.read_text(encoding="utf-8"))
-    if m.get("voz") != "Iapetus":
-        sys.exit(f"Shorts de {m['video']} sin sello de voz Iapetus: no se encolan (regla: solo Iapetus).")
     est = _load(ESTADO, {"items": []})
     largos = _load(LARGOS, {})
     idf = carpeta.parent / "largo_id.txt"
@@ -70,7 +68,7 @@ def encolar(carpeta):
             continue
         _gh("release", "upload", RELEASE, str(carpeta / sh["archivo"]), "--clobber")
         est["items"].append({"id": iid, "video": m["video"], "asset": sh["archivo"], "titulo": sh["titulo"],
-                             "descripcion": sh["descripcion"], "tags": m.get("tags", []), "manual": sh["manual"],
+                             "descripcion": sh["descripcion"], "tags": m.get("tags", []), "manual": sh["manual"], "voz": m.get("voz", "Iapetus"),
                              "no_antes": base.strftime("%Y-%m-%dT%H:%M:%SZ"), "estado": "pendiente"})
         nuevos += 1
     _save(ESTADO, est)
@@ -129,7 +127,7 @@ def subir(maximo=MAX_DIA):
             print(f"{it['id']}: sin asset en la release ({e.stderr.strip()[:120]}); se descarta")
             it["estado"] = "perdido"
             continue
-        it.update(estado="subido", yt_id=vid, slot=slot_txt, subido_el=now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+        it.update(estado="subido", yt_id=vid, voz=it.get("voz", "Iapetus"), slot=slot_txt, subido_el=now.strftime("%Y-%m-%dT%H:%M:%SZ"))
         ocupados.add(slot_txt)
         _gh("release", "delete-asset", RELEASE, it["asset"], "-y", check=False)
         print(f"subido {it['id']} -> https://youtu.be/{vid} programado {slot_txt}")

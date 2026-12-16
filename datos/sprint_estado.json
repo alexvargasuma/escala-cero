@@ -3,8 +3,8 @@
  "semana": 1,
  "shorts_publicados_desde_inicio": 2,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 5,
- "shorts_programados": 3,
+ "shorts_en_cola": 7,
+ "shorts_programados": 6,
  "vistas_shorts_total": 2095,
  "media_vistas_short": 1047.5,
  "mediana_vistas_short": 1057,
@@ -28,5 +28,11 @@
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
    "vistas": 1038
   }
- ]
+ ],
+ "vistas_por_voz": {
+  "Iapetus": {
+   "shorts": 2,
+   "media": 1047.5
+  }
+ }
 }

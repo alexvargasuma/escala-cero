@@ -28,3 +28,6 @@
 - A las 48 h de cada Short: ≥2× la mediana → hacer 2 variantes (otro gancho, otra ventana de escenas) y subir ese tema; <0,5× la mediana tras 72 h → no repetir ese formato de título/tema.
 - Añadir `shorts_extra.json` a cada vídeo nuevo con ganchos curados (se prefieren a los automáticos) y relanzar «Reciclar Shorts».
 - Probar un horario por semana y quedarse con el de más vistas/hora.
+
+## Voz (decisión de Alejandro, 16-dic)
+Largos: siempre Iapetus. Shorts: se permiten voces distintas hasta tener veredicto; se queda la que más guste. Cada Short registra su voz (`datos/voces_shorts.json` y campo `voz` de `shorts_cola.json`) y `pipeline/sprint.py` saca `vistas_por_voz`. No se retira ni se rehace nada. Guardia en `run.py`: los largos solo salen con Gemini (Iapetus).

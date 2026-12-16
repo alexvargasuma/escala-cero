@@ -31,5 +31,13 @@ est = {
     "suscriptores": int(canal.get("subscriberCount", 0)), "meta_semana": sem,
     "top_shorts": sorted(({"id": v["id"], "titulo": v["titulo"], "vistas": int(v["stats"].get("viewCount", 0))} for v in shorts), key=lambda x: -x["vistas"])[:5],
 }
+voces = json.loads((R / "datos/voces_shorts.json").read_text()) if (R / "datos/voces_shorts.json").exists() else {}
+for i in cola["items"]:
+    if i.get("yt_id"):
+        voces[i["yt_id"]] = i.get("voz", "Iapetus")
+por_voz = {}
+for v in shorts:
+    por_voz.setdefault(voces.get(v["id"], "?"), []).append(int(v["stats"].get("viewCount", 0)))
+est["vistas_por_voz"] = {k: {"shorts": len(x), "media": round(sum(x) / len(x), 1)} for k, x in por_voz.items()}
 (R / "datos/sprint_estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=1))
 print(json.dumps(est, ensure_ascii=False, indent=1))

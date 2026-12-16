@@ -1,14 +1,14 @@
 {
  "dia": 2,
  "semana": 1,
- "shorts_publicados_desde_inicio": 2,
+ "shorts_publicados_desde_inicio": 6,
  "meta_acumulada_shorts": 14,
  "shorts_en_cola": 7,
- "shorts_programados": 6,
- "vistas_shorts_total": 2095,
- "media_vistas_short": 1047.5,
- "mediana_vistas_short": 1057,
- "suscriptores": 3,
+ "shorts_programados": 4,
+ "vistas_shorts_total": 2909,
+ "media_vistas_short": 484.8,
+ "mediana_vistas_short": 531,
+ "suscriptores": 4,
  "meta_semana": {
   "n": 1,
   "hasta": "2026-12-21",
@@ -21,22 +21,37 @@
   {
    "id": "3hRGztx58Rw",
    "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
-   "vistas": 1057
+   "vistas": 1165
   },
   {
    "id": "L1IVXmVmnpQ",
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
-   "vistas": 1038
+   "vistas": 1065
+  },
+  {
+   "id": "oiX-4zhGyCU",
+   "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
+   "vistas": 531
+  },
+  {
+   "id": "H_-dDk__wjA",
+   "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
+   "vistas": 131
+  },
+  {
+   "id": "hLfKNn0UmOY",
+   "titulo": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
+   "vistas": 16
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 2,
-   "media": 1047.5
+   "shorts": 6,
+   "media": 484.8
   },
   "Álvaro (Edge)": {
    "shorts": 2,
-   "media": 399.0
+   "media": 398.5
   }
  }
 }

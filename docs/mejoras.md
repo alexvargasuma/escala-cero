@@ -16,3 +16,11 @@ Radar 15-dic: «Los 16 TERREMOTOS más DESTRUCTIVOS de la HISTORIA» 2,0 M; «La
 
 ## Sprint de 30 días (15-dic → 14-ene): ver docs/sprint-30-dias.md
 Regla fija desde el 15-dic: cada día, tras «Métricas del canal», leer `datos/sprint_estado.json` (lo genera `pipeline/sprint.py`) y comparar con `datos/sprint.json`. Los Shorts ya no se suben en línea con el largo: van a `datos/shorts_cola.json` y `shorts.yml` sube hasta 4 al día. Para más Shorts: añadir `videos/<id>/shorts_extra.json` (escenas + gancho + título) y lanzar «Reciclar Shorts de un vídeo largo». No gastar nunca cuota de voz en esto.
+
+## 2026-12-16
+Datos (03:02Z): Shorts 3hRGztx58Rw (bomba/Tenerife) 1057 vistas en 6 h (175/h, programado 22:00 Madrid); Lituya L1IVXmVmnpQ 1038 en 15 h (69/h, mediodía); Valdivia Short 416 (5/h) y Short «Por qué…» 382 (6,6/h, 25 % visto). Largos: Valdivia 16 vistas, Lituya 1 vista en 34 h. 3 suscriptores. Media por voz: Iapetus 1.048 vs Álvaro 399 (muestra de 2 y 2; también cambia el tema).
+**Evaluación exp. 1 (cifra 9,5 en título largo Valdivia):** 0,15 vistas/h frente a 0,22: no mejora, se revierte.
+**Evaluación exp. 2 (fórmula «Por qué…» + hashtags en Short Valdivia):** 6,6 vistas/h frente a ~7,5: no mejora; se descarta la fórmula MapLore con hashtags largos.
+**Lectura:** los Shorts con gancho de cifra/drama (bomba, 524 m) y publicados a mediodía o por la noche rinden 10-30 veces más que los de las 17:00Z; los largos no reciben impresiones.
+**Experimento 3 y 4 (lanzados, workflow A/B):** título de los dos largos = gancho exacto del Short que funcionó (Valdivia «duró 8 minutos»; Lituya «El agua subió 524 metros y había tres barcos dentro»). Medir 17-dic: vistas/h frente a 0,15 y 0,03.
+**Cola:** 7 Shorts pendientes (Armero, Lituya) y el límite es la cuota API (4/día), no la voz. Prioridad pedida: slots 12:30 y 22:00 Madrid primero (mejores vistas/h) y temas de aviación/cifra dramática; pendiente de ampliar cuota API.

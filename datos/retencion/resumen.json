@@ -1,7 +1,23 @@
 {
- "actualizado": "2026-12-15T02:58:41.173348Z",
+ "actualizado": "2026-12-16T02:42:42.143925Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "3hRGztx58Rw",
+   "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
+   "publicado": "2026-12-15",
+   "duracion_s": 26,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "L1IVXmVmnpQ",
+   "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
+   "publicado": "2026-12-15",
+   "duracion_s": 36,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "gd9uPa-JYDY",
    "titulo": "La ola más alta de la historia: 524 metros en Alaska (y había 3 barcos dentro)",
@@ -12,11 +28,14 @@
   },
   {
    "id": "sRLh1ADjyco",
-   "titulo": "El tsunami que cruzó el Pacífico y mató en Japón #Shorts",
+   "titulo": "Por qué este tsunami cruzó el Pacífico y mató en Japón #history #animation #didyouknow",
    "publicado": "2026-12-13",
    "duracion_s": 46,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 0.0,
+   "alerta_s3": false,
+   "final_pct": 5.7
   },
   {
    "id": "Pk9zn_D8cyM",
@@ -25,13 +44,13 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -22.8,
+   "perdida_s3": -20.2,
    "alerta_s3": false,
-   "final_pct": 22.8
+   "final_pct": 21.1
   },
   {
    "id": "KVi_ElfQS5A",
-   "titulo": "El día que la Tierra tembló 8 minutos: el terremoto más fuerte de la historia",
+   "titulo": "El terremoto de 9,5 que duró 8 minutos: Valdivia 1960, el más fuerte de la historia",
    "publicado": "2026-12-11",
    "duracion_s": 218,
    "puntos": 0,

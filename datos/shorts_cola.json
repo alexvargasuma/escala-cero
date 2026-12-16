@@ -185,6 +185,114 @@
    "manual": false,
    "no_antes": "2026-12-15T18:18:11Z",
    "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_07-11",
+   "video": "armero-1985",
+   "asset": "armero-1985_07-11.mp4",
+   "titulo": "La radio les pidió calma 8 horas antes del desastre #Shorts",
+   "descripcion": "Armero, Colombia, 13 de noviembre de 1985: ceniza, avisos ignorados y una orden de evacuar que nunca llegó.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_12-17",
+   "video": "armero-1985",
+   "asset": "armero-1985_12-17.mp4",
+   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
+   "descripcion": "La erupción del Nevado del Ruiz fundió el hielo de la cumbre y el lodo llegó a Armero poco antes de las 23:30. Más de 20.000 muertos.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_01-03",
+   "video": "armero-1985",
+   "asset": "armero-1985_01-03.mp4",
+   "titulo": "Faltan 8 horas para que el lodo borre una ciudad #Shorts",
+   "descripcion": "Armero, 1985: la radio pidió calma y el volcán ya estaba despierto.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_19-21",
+   "video": "armero-1985",
+   "asset": "armero-1985_19-21.mp4",
+   "titulo": "Al amanecer, Armero ya no existía #Shorts",
+   "descripcion": "La erupción del Nevado del Ruiz mató a más de 23.000 personas en una noche.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_04-06",
+   "video": "armero-1985",
+   "asset": "armero-1985_04-06.mp4",
+   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
+   "descripcion": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de 1845.\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": false,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_22-23",
+   "video": "armero-1985",
+   "asset": "armero-1985_22-23.mp4",
+   "titulo": "¿Y si mañana la radio te volviera a pedir calma? #Shorts",
+   "descripcion": "¿Y si mañana la radio te volviera a pedir calma?\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": false,
+   "no_antes": "2026-12-18T19:00:00Z",
+   "estado": "pendiente"
   }
  ]
 }

@@ -25,7 +25,7 @@ est = {
     "dia": (hoy - ini).days + 1, "semana": sem["n"],
     "shorts_publicados_desde_inicio": len(shorts), "meta_acumulada_shorts": acum,
     "shorts_en_cola": sum(1 for i in cola["items"] if i["estado"] == "pendiente"),
-    "shorts_programados": sum(1 for i in cola["items"] if i["estado"] == "subido" and i.get("slot", "") > datetime.datetime.utcnow().isoformat()),
+    "shorts_programados": sum(1 for i in cola["items"] if i["estado"] == "subido" and i.get("slot", "") > datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')),
     "vistas_shorts_total": sum(vistas), "media_vistas_short": round(sum(vistas) / len(vistas), 1) if vistas else None,
     "mediana_vistas_short": sorted(vistas)[len(vistas) // 2] if vistas else None,
     "suscriptores": int(canal.get("subscriberCount", 0)), "meta_semana": sem,
@@ -36,7 +36,7 @@ for i in cola["items"]:
     if i.get("yt_id"):
         voces[i["yt_id"]] = i.get("voz", "Iapetus")
 por_voz = {}
-for v in shorts:
+for v in (x for x in met if x["privacidad"] == "public" and seg(x["dur"]) <= 60):
     por_voz.setdefault(voces.get(v["id"], "?"), []).append(int(v["stats"].get("viewCount", 0)))
 est["vistas_por_voz"] = {k: {"shorts": len(x), "media": round(sum(x) / len(x), 1)} for k, x in por_voz.items()}
 (R / "datos/sprint_estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=1))

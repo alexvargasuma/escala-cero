@@ -1,0 +1,466 @@
+{
+ "id": "melaza-boston-1919",
+ "title": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
+ "description": "15 de enero de 1919, 12:30. En el North End de Boston revienta un tanque de 15 metros lleno de melaza. Una ola marrón de hasta 8 metros barre la calle a 56 km/h, derriba casas, aplasta un parque de bomberos y atrapa a la gente como arenas movedizas. 21 muertos y unos 150 heridos. El tanque goteaba desde 1915 y lo habían pintado de marrón para esconder las fugas. Así fue, minuto a minuto.\n\n{chapters}\n\nFuentes: Boston.gov, Universidad de Harvard (estudio 2016), Stephen Puleo «Dark Tide», Wikipedia.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "inundación de melaza",
+  "Boston 1919",
+  "Great Molasses Flood",
+  "ola de melaza",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Tú estás en Boston y una ola de melaza de 8 metros te alcanza. 21 personas mueren. ¿Por qué nadie huye?",
+   "prompt": "Towering brown wave of thick syrup rolling down a 1919 cobblestone street between brick tenements, tiny figures running ahead of it",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 6,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 8,
+     "suffix": " M",
+     "label": "de ola de melaza",
+     "shake": 3,
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la historia real de la gran inundación de melaza de Boston. 15 de enero de 1919, minuto a minuto.",
+   "prompt": "Vintage 1919 newspaper front page lying on a wet wooden dock, sticky dark syrup creeping over its edge, harbor behind",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "En el North End, el barrio italiano de Boston, junto al puerto, se levanta un tanque de acero de 15 metros de alto y 27 de ancho.",
+   "prompt": "Giant cylindrical riveted steel storage tank standing beside a harbor wharf, surrounded by small brick row houses and an elevated railway",
+   "chapter": "El tanque",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 15,
+     "suffix": " M",
+     "label": "de alto",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Dentro caben 8,7 millones de litros de melaza. Unas 12.000 toneladas. Con ella se fabrica alcohol industrial, el que se usaba para hacer explosivos.",
+   "prompt": "Cross-section illustration of a huge steel tank filled almost to the top with dark glossy molasses, a tiny worker on a ladder for scale",
+   "captions": [
+    {
+     "kind": "count",
+     "value": 12000,
+     "label": "toneladas de melaza",
+     "at": 1.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El tanque se construyó deprisa, en 1915. Lo supervisó Arthur Jell, el tesorero de la empresa. No era ingeniero. Y nunca lo probó llenándolo de agua.",
+   "prompt": "Accountant in a dark suit and bowler hat seen from behind, holding a ledger in front of a half-built riveted tank with scaffolding",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Sin prueba",
+     "label": "nunca se llenó de agua",
+     "at": 2.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Desde el primer llenado, el tanque gotea. La solución de la empresa: pintarlo de marrón para que no se vean las fugas.",
+   "prompt": "Workers on ropes painting a huge steel tank brown with long brushes, dark streaks of leaking syrup running down the seams",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Pintado de marrón",
+     "label": "para esconder las fugas",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Los vecinos llenan cubos con la melaza que se escapa. Y quienes viven cerca oyen al tanque crujir y gemir.",
+   "prompt": "Children in 1910s winter coats holding tin pails under a dripping seam at the base of an enormous tank, seen from behind",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "Enero de 1919. Unos días antes, Boston está a 17 grados bajo cero. Pero la temperatura sube de golpe por encima de los 4 grados. Y acaba de llegar melaza más caliente, que se mezcla con la fría del tanque.",
+   "prompt": "Frozen Boston harbor in deep winter, ice on wooden piers, steam rising from chimneys of brick warehouses",
+   "chapter": "Calor en enero",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 17,
+     "prefix": "-",
+     "suffix": " °C",
+     "label": "días antes",
+     "at": 0.5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Además, hay prisa. Al día siguiente, Estados Unidos aprobará la Ley Seca. La empresa quiere producir todo el alcohol que pueda antes de que llegue.",
+   "prompt": "Rows of wooden barrels and glass bottles in a dim distillery warehouse, a wall calendar showing January, dramatic side light",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "16 ene 1919",
+     "label": "Ley Seca",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Miércoles 15 de enero, 12:30. Hora de comer. Los trabajadores almuerzan. Y Pasquale Iantosca, de 10 años, recoge leña cerca del tanque.",
+   "prompt": "Busy North End street at noon in 1919, horse carts, a delivery truck, workers eating lunch on crates, an enormous tank looming at the end",
+   "chapter": "15 de enero, 12:30",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "15 ene · 12:30",
+     "label": "North End, Boston",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Entonces, un estruendo. Los testigos dicen que suena como una ametralladora. Son los remaches del tanque, saltando uno tras otro.",
+   "prompt": "Steel rivets bursting one after another from the seam of a riveted tank wall, small sparks and flying metal",
+   "sfx": [
+    "crackle",
+    "impact"
+   ],
+   "shake": 5
+  },
+  {
+   "narration": "El tanque se abre de arriba abajo. 12.000 toneladas de melaza salen de golpe.",
+   "prompt": "Giant steel tank splitting open from top to bottom, a colossal brown mass of molasses bursting out, steel plates flying",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 10
+  },
+  {
+   "narration": "Una ola marrón de hasta 8 metros barre la calle a 56 kilómetros por hora.",
+   "prompt": "Wide view of a brown molasses wave sweeping along a waterfront street, overturning carts and lamp posts",
+   "chapter": "La ola",
+   "sfx": [
+    "water",
+    "rumble"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 56,
+     "suffix": " KM/H",
+     "label": "velocidad de la ola",
+     "shake": 3,
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Las planchas de acero golpean los pilares del tren elevado de Atlantic Avenue. Un tren se salva por segundos.",
+   "prompt": "Elevated railway steel girders bent by flying sheets of metal, a wooden train car stopped on the tracks above a flooded street",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 6
+  },
+  {
+   "narration": "La ola arranca casas de sus cimientos. Bridget Clougherty, de 65 años, muere cuando la suya se derrumba.",
+   "prompt": "Wooden house lifted off its foundation and tilting into a river of dark syrup, broken fence and a hanging laundry line",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 4
+  },
+  {
+   "narration": "El parque de bomberos número 31 queda aplastado. El bombero George Layhe muere atrapado bajo los escombros.",
+   "prompt": "Collapsed brick fire station with its doors torn open, a vintage fire wagon half buried in thick brown molasses",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 5
+  },
+  {
+   "narration": "En pocos minutos, la melaza cubre varias manzanas con casi un metro de profundidad.",
+   "prompt": "Aerial view of several city blocks flooded knee deep with glossy brown molasses, debris and overturned wagons, harbor nearby",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "Y aquí está la trampa. La melaza es un 40 % más densa que el agua. Y con el frío de enero, se espesa en cuestión de minutos.",
+   "prompt": "Close view of thick molasses slowly hardening on cobblestones, a dropped hat stuck in it, frosty air",
+   "chapter": "¿Por qué nadie escapa?",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 40,
+     "suffix": " %",
+     "prefix": "+",
+     "label": "más densa que el agua",
+     "at": 0.8,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Quien cae dentro queda pegado, como en arenas movedizas. No puede nadar ni levantarse. Un estudio de Harvard lo confirmó en 2016.",
+   "prompt": "Laboratory tank with a small scale model of a city street and cold corn syrup flowing through it, scientists seen from behind",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Harvard · 2016",
+     "label": "experimento",
+     "at": 2.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Los primeros en llegar son 116 cadetes del buque escuela Nantucket. Se meten en la melaza hasta la cintura para sacar a la gente.",
+   "prompt": "Young navy cadets in white caps wading waist deep through brown molasses, pulling a rope toward a trapped horse cart",
+   "chapter": "El rescate",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 116,
+     "label": "cadetes al rescate",
+     "at": 0.8,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La búsqueda dura cuatro días. Algunos cuerpos aparecen meses después en el puerto. El último, el de Cesare Nicolo, bajo un muelle, cuatro meses más tarde.",
+   "prompt": "Empty wooden wharf over dark harbor water at dusk, a lantern hanging from a post, brown stains on the pilings",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "El balance: 21 muertos y unos 150 heridos. Dos de los muertos tenían 10 años: Pasquale y María.",
+   "prompt": "Two small pairs of children's boots left on a snowy step in front of a brick tenement, soft grey light",
+   "chapter": "El precio",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 21,
+     "label": "muertos",
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Limpiarlo todo lleva semanas. Usan agua salada del puerto y arena. El agua de la bahía se queda marrón hasta el verano.",
+   "prompt": "Fireboat spraying seawater onto a sticky brown street while workers shovel sand, the bay behind tinted brown",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "La empresa se defiende: dice que fue una bomba de anarquistas. 119 vecinos la llevan a juicio.",
+   "prompt": "Crowded 1919 courtroom seen from the back benches, wooden railings and tall windows, a lawyer pointing at a diagram of a tank",
+   "chapter": "El juicio",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 119,
+     "label": "vecinos demandan",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Tras tres años de audiencias, el auditor Hugh Ogden lo deja claro: no hubo bomba. El tanque era inseguro y la empresa, la responsable. Paga 628.000 dólares.",
+   "prompt": "Judge's wooden desk with a thick stack of hearing transcripts, a gavel and an inkwell, warm lamp light",
+   "sfx": [
+    "impact"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 628000,
+     "prefix": "$",
+     "label": "de indemnización",
+     "at": 3.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Análisis posteriores lo confirman: el acero tenía la mitad del grosor necesario. Desde entonces, Massachusetts obliga a que un ingeniero titulado firme los cálculos de obras como esta.",
+   "prompt": "Broken edge of a thick riveted steel plate on a workbench next to a caliper and a magnifying glass, cold blue light",
+   "chapter": "Lo que cambió",
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Mitad de grosor",
+     "label": "el acero del tanque",
+     "at": 1.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Hoy, donde estaba el tanque, hay un campo de béisbol junto al puerto y una pequeña placa. Dicen que en los días de calor, el North End todavía huele a melaza. ¿Sabes qué guarda el tanque más cercano a tu casa? En el siguiente vídeo, otro desastre que nadie quiso ver venir.",
+   "prompt": "Small neighborhood baseball field beside a harbor on a sunny summer afternoon, a modest memorial plaque by the fence, city skyline",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Giant brown molasses wave crashing down a 1919 city street",
+   "text": "8 METROS"
+  },
+  {
+   "prompt": "Bursting steel tank with brown syrup exploding outward",
+   "text": "Y no era agua"
+  },
+  {
+   "prompt": "Tiny figures running from a towering brown wave",
+   "text": "56 km/h"
+  },
+  {
+   "prompt": "Riveted tank with brown paint over leaking seams",
+   "text": "Lo pintaron para esconderlo"
+  },
+  {
+   "prompt": "Cobblestone street flooded with thick dark molasses",
+   "text": "Arenas movedizas"
+  },
+  {
+   "prompt": "Elevated railway girders bent above a brown flood",
+   "text": "21 muertos"
+  },
+  {
+   "prompt": "Huge steel tank looming over brick tenements in winter",
+   "text": "12.000 toneladas"
+  },
+  {
+   "prompt": "Collapsed fire station half buried in syrup",
+   "text": "Boston 1919"
+  },
+  {
+   "prompt": "Clock reading 12:30 over a brown flooded street",
+   "text": "12:30"
+  },
+  {
+   "prompt": "Harbor water stained brown under a pale sky",
+   "text": "¿Por qué nadie huyó?"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    11,
+    13
+   ],
+   "title": "Una ola de melaza de 8 metros arrasó Boston #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Boston, 15 de enero de 1919, 12:30: revienta un tanque de 12.000 toneladas de melaza y una ola de hasta 8 metros barre la calle a 56 km/h."
+  },
+  {
+   "scenes": [
+    18,
+    20
+   ],
+   "title": "La melaza atrapaba a la gente como arenas movedizas #Shorts",
+   "publish_offset_hours": 43,
+   "description": "Por qué nadie pudo escapar de la inundación de melaza de Boston de 1919: 40 % más densa que el agua y espesa con el frío."
+  },
+  {
+   "scenes": [
+    5,
+    7
+   ],
+   "title": "Pintaron el tanque de marrón para esconder las fugas #Shorts",
+   "publish_offset_hours": 26,
+   "description": "El tanque de melaza de Boston goteaba desde 1915. Nunca se probó con agua. En 1919 reventó y mató a 21 personas."
+  },
+  {
+   "scenes": [
+    24,
+    26
+   ],
+   "title": "La empresa dijo que fue una bomba. No lo fue. #Shorts",
+   "publish_offset_hours": 50,
+   "description": "Tras la inundación de melaza de Boston, la empresa culpó a los anarquistas. Tres años de juicio demostraron que el tanque era defectuoso."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  12,
+  1,
+  13,
+  6,
+  17,
+  14,
+  3,
+  16,
+  10,
+  23
+ ]
+}

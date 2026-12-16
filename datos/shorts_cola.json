@@ -100,7 +100,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:18:11Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "fmYpUEAfxfc",
+   "slot": "2026-12-16T19:00:00Z",
+   "subido_el": "2026-12-16T08:58:21Z"
   },
   {
    "id": "lituya-bay-1958_04-06",
@@ -118,7 +121,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:18:11Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "pj96Lvs-eHI",
+   "slot": "2026-12-16T21:00:00Z",
+   "subido_el": "2026-12-16T08:58:21Z"
   },
   {
    "id": "lituya-bay-1958_07-10",
@@ -136,7 +142,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:18:11Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "abHqTO3L2Ao",
+   "slot": "2026-12-17T07:30:00Z",
+   "subido_el": "2026-12-16T08:58:21Z"
   },
   {
    "id": "lituya-bay-1958_21-23",
@@ -154,7 +163,10 @@
    ],
    "manual": true,
    "no_antes": "2026-12-15T18:18:11Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "erzm2znJEjc",
+   "slot": "2026-12-17T11:30:00Z",
+   "subido_el": "2026-12-16T08:58:21Z"
   },
   {
    "id": "lituya-bay-1958_24-24",

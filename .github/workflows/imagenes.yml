@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "15 0 * * *"   # justo después de que se renueve la cuota (00:00 UTC)
+    - cron: "30 9 * * *"   # voz: tras la cola de las 08:40 UTC (que usa primero la cuota de Gemini recién renovada), aprovecha la sobrante
 
 permissions:
   contents: read

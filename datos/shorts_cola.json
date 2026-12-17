@@ -202,7 +202,11 @@
    ],
    "manual": true,
    "no_antes": "2026-12-18T19:00:05Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "kHTHqn5-T4E",
+   "voz": "Iapetus",
+   "slot": "2026-12-19T07:30:00Z",
+   "subido_el": "2026-12-17T22:58:31Z"
   },
   {
    "id": "armero-1985_12-17",
@@ -220,7 +224,11 @@
    ],
    "manual": true,
    "no_antes": "2026-12-18T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "NZZUHf_2-FM",
+   "voz": "Iapetus",
+   "slot": "2026-12-18T21:00:00Z",
+   "subido_el": "2026-12-17T22:58:31Z"
   },
   {
    "id": "armero-1985_01-03",
@@ -238,7 +246,11 @@
    ],
    "manual": true,
    "no_antes": "2026-12-18T19:00:10Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "hzQ7AvWuwAg",
+   "voz": "Iapetus",
+   "slot": "2026-12-19T11:30:00Z",
+   "subido_el": "2026-12-17T22:58:31Z"
   },
   {
    "id": "armero-1985_19-21",
@@ -256,7 +268,11 @@
    ],
    "manual": true,
    "no_antes": "2026-12-18T19:00:15Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "anG8iYi_62g",
+   "voz": "Iapetus",
+   "slot": "2026-12-19T15:00:00Z",
+   "subido_el": "2026-12-17T22:58:31Z"
   },
   {
    "id": "armero-1985_04-06",

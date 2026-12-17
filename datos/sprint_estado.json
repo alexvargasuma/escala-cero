@@ -1,14 +1,14 @@
 {
- "dia": 2,
+ "dia": 3,
  "semana": 1,
- "shorts_publicados_desde_inicio": 6,
+ "shorts_publicados_desde_inicio": 11,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 7,
- "shorts_programados": 4,
- "vistas_shorts_total": 2909,
- "media_vistas_short": 484.8,
- "mediana_vistas_short": 531,
- "suscriptores": 4,
+ "shorts_en_cola": 11,
+ "shorts_programados": 0,
+ "vistas_shorts_total": 6920,
+ "media_vistas_short": 629.1,
+ "mediana_vistas_short": 854,
+ "suscriptores": 7,
  "meta_semana": {
   "n": 1,
   "hasta": "2026-12-21",
@@ -19,39 +19,39 @@
  },
  "top_shorts": [
   {
+   "id": "fmYpUEAfxfc",
+   "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
+   "vistas": 1210
+  },
+  {
    "id": "3hRGztx58Rw",
    "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
-   "vistas": 1165
+   "vistas": 1198
   },
   {
    "id": "L1IVXmVmnpQ",
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
-   "vistas": 1065
+   "vistas": 1128
   },
   {
    "id": "oiX-4zhGyCU",
    "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
-   "vistas": 531
+   "vistas": 995
   },
   {
-   "id": "H_-dDk__wjA",
-   "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
-   "vistas": 131
-  },
-  {
-   "id": "hLfKNn0UmOY",
-   "titulo": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
-   "vistas": 16
+   "id": "Z6KSwUgrgZw",
+   "titulo": "Por qué hoy los copilotos aprenden a contradecir al capitán #Shorts",
+   "vistas": 918
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 6,
-   "media": 484.8
+   "shorts": 11,
+   "media": 629.1
   },
   "Álvaro (Edge)": {
    "shorts": 2,
-   "media": 398.5
+   "media": 402.0
   }
  }
 }

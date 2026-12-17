@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-16T17:40:10.997452Z",
+ "actualizado": "2026-12-17T13:52:48.409916Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "ZCj5rsBLG9Q",
+   "titulo": "La frase de radio que causó el peor accidente aéreo #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 38,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "erzm2znJEjc",
+   "titulo": "Del Sunmore no quedó nada: la bahía que borró un barco entero #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "abHqTO3L2Ao",
+   "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "pj96Lvs-eHI",
+   "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "fmYpUEAfxfc",
+   "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 29,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "f7zdLYEoK34",
    "titulo": "¿Por qué chocaron dos Boeing 747 en Tenerife? El peor accidente aéreo de la historia",
@@ -73,9 +113,9 @@
    "duracion_s": 46,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 0.0,
+   "perdida_s3": -1.6,
    "alerta_s3": false,
-   "final_pct": 5.7
+   "final_pct": 7.4
   },
   {
    "id": "Pk9zn_D8cyM",
@@ -84,17 +124,20 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -20.2,
+   "perdida_s3": -20.7,
    "alerta_s3": false,
-   "final_pct": 21.1
+   "final_pct": 21.5
   },
   {
    "id": "KVi_ElfQS5A",
    "titulo": "El terremoto más fuerte de la historia duró 8 minutos (Valdivia 1960)",
    "publicado": "2026-12-11",
    "duracion_s": 218,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 10.0,
+   "alerta_s3": false,
+   "final_pct": 10.0
   }
  ]
 }

@@ -293,6 +293,82 @@
    "manual": false,
    "no_antes": "2026-12-18T19:00:25Z",
    "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_11-14",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_11-14.mp4",
+   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
+   "descripcion": "Krakatoa, 27 de agosto de 1883, 10:02: tímpanos rotos a 64 km, se oyó en Australia y la onda dio la vuelta al mundo.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_15-19",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_15-19.mp4",
+   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
+   "descripcion": "Las olas de la erupción de Krakatoa de 1883 arrasaron Java y Sumatra: 36.417 muertos.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_01-03",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_01-03.mp4",
+   "titulo": "El sonido más fuerte de la historia #Shorts",
+   "descripcion": "Krakatoa, 1883: se oyó a 4.800 km y mató a más de 36.000 personas.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_16-19",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_16-19.mp4",
+   "titulo": "La ola de 46 metros que borró pueblos enteros #Shorts",
+   "descripcion": "Krakatoa 1883: el tsunami, no el ruido, fue lo que mató.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
   }
  ]
 }

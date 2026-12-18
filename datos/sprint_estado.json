@@ -1,14 +1,14 @@
 {
- "dia": 3,
+ "dia": 4,
  "semana": 1,
- "shorts_publicados_desde_inicio": 11,
+ "shorts_publicados_desde_inicio": 13,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 11,
- "shorts_programados": 0,
- "vistas_shorts_total": 6920,
- "media_vistas_short": 629.1,
- "mediana_vistas_short": 854,
- "suscriptores": 7,
+ "shorts_en_cola": 7,
+ "shorts_programados": 4,
+ "vistas_shorts_total": 8853,
+ "media_vistas_short": 681.0,
+ "mediana_vistas_short": 891,
+ "suscriptores": 11,
  "meta_semana": {
   "n": 1,
   "hasta": "2026-12-21",
@@ -21,7 +21,7 @@
   {
    "id": "fmYpUEAfxfc",
    "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "vistas": 1210
+   "vistas": 1262
   },
   {
    "id": "3hRGztx58Rw",
@@ -29,29 +29,29 @@
    "vistas": 1198
   },
   {
+   "id": "abHqTO3L2Ao",
+   "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
+   "vistas": 1166
+  },
+  {
    "id": "L1IVXmVmnpQ",
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
-   "vistas": 1128
+   "vistas": 1135
   },
   {
    "id": "oiX-4zhGyCU",
    "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
-   "vistas": 995
-  },
-  {
-   "id": "Z6KSwUgrgZw",
-   "titulo": "Por qué hoy los copilotos aprenden a contradecir al capitán #Shorts",
-   "vistas": 918
+   "vistas": 992
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 11,
-   "media": 629.1
+   "shorts": 13,
+   "media": 681.0
   },
   "Álvaro (Edge)": {
    "shorts": 2,
-   "media": 402.0
+   "media": 402.5
   }
  }
 }

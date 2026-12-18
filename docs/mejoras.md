@@ -31,3 +31,8 @@ Datos (16-dic 18:10Z): Shorts 620 vistas de media (3hRGztx58Rw bomba 1165 en 21 
 **Patrón confirmado:** gancho de cifra/cosa concreta y dramática («bomba, cinco aviones», «524 metros») rinde 50/h; ganchos abstractos o moralejas («Por qué hoy los copilotos…», «¿Y si…?») rinden <1/h.
 **Experimento 5 (lanzado, cambio de cola):** reordenado `shorts_cola.json` para que los 4 cupos diarios salgan primero con los ganchos de hora/cifra concreta de Armero (12-17 «21:09 a 23:30», 07-11 «La radio… 8 horas», 01-03 «Faltan 8 horas», 19-21) y las piezas abstractas («¿Y si…?» de Armero y de Lituya) al final. Hipótesis: media de vistas/h de los 4 primeros Armero > 25/h (mediana actual de Shorts ~20/h). Medir 18-19 dic. Si las abstractas se confirman <1/h, retirarlas de `shorts_extra.json` en vídeos nuevos (regla: todo Short abre con cifra o hecho concreto).
 **Próximo (18-dic):** A/B de título en «copilotos» (Z6KSwUgrgZw) y «padre e hijo» (hLfKNn0UmOY) tras 48 h, con cifra concreta.
+
+## 2026-12-18
+Datos (17-dic 14:30Z): media Shorts 682 vistas, largos 8,5. Top: Lituya «524 metros» 62/h, bosque de Alaska 49/h, «copilotos» 39/h, Tenerife combustible 32/h, bomba 29/h. Peor: «padre e hijo» 1,7/h, Sunmore 0,7/h, largos 0-0,4/h (Tenerife largo 9 vistas en 22 h, Lituya largo 0 en 70 h). Cifra/hecho concreto sigue ganando.
+**Evaluación exp. 5 (cola reordenada):** aún sin datos suficientes de los Shorts de Armero; evaluar con las métricas del 19-dic.
+**Experimento 6 (lanzado, A/B de título en Shorts):** «copilotos» Z6KSwUgrgZw → «583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán»; «padre e hijo» hLfKNn0UmOY → «Un niño de 7 años sobrevivió a la ola más alta de la historia». Hipótesis: cifra/sujeto concreto sube las vistas/h. Medir 19-dic.

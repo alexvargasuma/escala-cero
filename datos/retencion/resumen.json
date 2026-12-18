@@ -1,7 +1,23 @@
 {
- "actualizado": "2026-12-17T13:52:48.409916Z",
+ "actualizado": "2026-12-18T13:29:21.595739Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "A4TwFf3TVz0",
+   "titulo": "9 segundos para apartar un Boeing 747 #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 39,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "aPKU_luj36w",
+   "titulo": "Tú tienes 9 segundos para apartar tu 747 #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 26,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "ZCj5rsBLG9Q",
    "titulo": "La frase de radio que causó el peor accidente aéreo #Shorts",
@@ -52,7 +68,7 @@
   },
   {
    "id": "Z6KSwUgrgZw",
-   "titulo": "Por qué hoy los copilotos aprenden a contradecir al capitán #Shorts",
+   "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 26,
    "puntos": 0,
@@ -60,7 +76,7 @@
   },
   {
    "id": "hLfKNn0UmOY",
-   "titulo": "Un padre y su hijo de 7 años contra una ola gigante #Shorts",
+   "titulo": "Un niño de 7 años sobrevivió a la ola más alta de la historia #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 38,
    "puntos": 0,
@@ -87,16 +103,22 @@
    "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
    "publicado": "2026-12-15",
    "duracion_s": 26,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -17.6,
+   "alerta_s3": false,
+   "final_pct": 25.8
   },
   {
    "id": "L1IVXmVmnpQ",
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
    "publicado": "2026-12-15",
    "duracion_s": 36,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -27.1,
+   "alerta_s3": false,
+   "final_pct": 34.7
   },
   {
    "id": "gd9uPa-JYDY",
@@ -113,9 +135,9 @@
    "duracion_s": 46,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -1.6,
+   "perdida_s3": -2.5,
    "alerta_s3": false,
-   "final_pct": 7.4
+   "final_pct": 8.2
   },
   {
    "id": "Pk9zn_D8cyM",
@@ -124,9 +146,9 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -20.7,
+   "perdida_s3": -20.8,
    "alerta_s3": false,
-   "final_pct": 21.5
+   "final_pct": 21.7
   },
   {
    "id": "KVi_ElfQS5A",

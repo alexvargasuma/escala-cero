@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-18T13:29:21.595739Z",
+ "actualizado": "2026-12-19T12:52:01.717948Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "hzQ7AvWuwAg",
+   "titulo": "Faltan 8 horas para que el lodo borre una ciudad #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 32,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "kHTHqn5-T4E",
+   "titulo": "La radio les pidió calma 8 horas antes del desastre #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 36,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "NZZUHf_2-FM",
+   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 44,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "aC-XyNB__tI",
+   "titulo": "Le faltaron metros para despegar: 583 muertos #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 31,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "uauP5vxSgwQ",
+   "titulo": "Armero minuto a minuto: la noche en que el lodo borró una ciudad",
+   "publicado": "2026-12-18",
+   "duracion_s": 187,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "A4TwFf3TVz0",
    "titulo": "9 segundos para apartar un Boeing 747 #Shorts",
@@ -47,16 +87,22 @@
    "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 28,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -17.6,
+   "alerta_s3": false,
+   "final_pct": 21.8
   },
   {
    "id": "fmYpUEAfxfc",
    "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 29,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -24.9,
+   "alerta_s3": false,
+   "final_pct": 32.1
   },
   {
    "id": "f7zdLYEoK34",
@@ -71,32 +117,44 @@
    "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 26,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -68.7,
+   "alerta_s3": false,
+   "final_pct": 71.7
   },
   {
    "id": "hLfKNn0UmOY",
    "titulo": "Un niño de 7 años sobrevivió a la ola más alta de la historia #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 38,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -6.7,
+   "alerta_s3": false,
+   "final_pct": 20.0
   },
   {
    "id": "H_-dDk__wjA",
    "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 21,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -13.7,
+   "alerta_s3": false,
+   "final_pct": 19.2
   },
   {
    "id": "oiX-4zhGyCU",
    "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
    "publicado": "2026-12-16",
    "duracion_s": 29,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -63.8,
+   "alerta_s3": false,
+   "final_pct": 73.3
   },
   {
    "id": "3hRGztx58Rw",
@@ -105,9 +163,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -17.6,
+   "perdida_s3": -17.7,
    "alerta_s3": false,
-   "final_pct": 25.8
+   "final_pct": 26.0
   },
   {
    "id": "L1IVXmVmnpQ",
@@ -118,7 +176,7 @@
    "estado": "ok",
    "perdida_s3": -27.1,
    "alerta_s3": false,
-   "final_pct": 34.7
+   "final_pct": 34.9
   },
   {
    "id": "gd9uPa-JYDY",
@@ -135,9 +193,9 @@
    "duracion_s": 46,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -2.5,
+   "perdida_s3": -4.4,
    "alerta_s3": false,
-   "final_pct": 8.2
+   "final_pct": 9.9
   },
   {
    "id": "Pk9zn_D8cyM",
@@ -146,9 +204,9 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -20.8,
+   "perdida_s3": -20.3,
    "alerta_s3": false,
-   "final_pct": 21.7
+   "final_pct": 21.1
   },
   {
    "id": "KVi_ElfQS5A",
@@ -157,9 +215,9 @@
    "duracion_s": 218,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 10.0,
+   "perdida_s3": 9.1,
    "alerta_s3": false,
-   "final_pct": 10.0
+   "final_pct": 9.1
   }
  ]
 }

@@ -361,7 +361,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "JG80Up0KWpE",
+   "slot": "2026-12-21T21:00:00Z",
+   "subido_el": "2026-12-19T22:27:34Z"
   },
   {
    "id": "melaza-boston-1919_11-13",
@@ -399,7 +402,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-19T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "0S8IOXi6Y7k",
+   "slot": "2026-12-20T15:00:00Z",
+   "subido_el": "2026-12-19T22:27:34Z"
   },
   {
    "id": "melaza-boston-1919_14-16",
@@ -437,7 +443,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-19T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "D1igwaHtoAk",
+   "slot": "2026-12-20T21:00:00Z",
+   "subido_el": "2026-12-19T22:27:34Z"
   },
   {
    "id": "melaza-boston-1919_01-02",
@@ -475,7 +484,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-19T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "XWMmTppX9eE",
+   "slot": "2026-12-20T19:00:00Z",
+   "subido_el": "2026-12-19T22:27:34Z"
   },
   {
    "id": "melaza-boston-1919_08-09",

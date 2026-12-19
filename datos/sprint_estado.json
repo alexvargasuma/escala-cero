@@ -1,14 +1,14 @@
 {
- "dia": 4,
+ "dia": 5,
  "semana": 1,
- "shorts_publicados_desde_inicio": 13,
+ "shorts_publicados_desde_inicio": 17,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 7,
- "shorts_programados": 4,
- "vistas_shorts_total": 8853,
- "media_vistas_short": 681.0,
- "mediana_vistas_short": 891,
- "suscriptores": 11,
+ "shorts_en_cola": 13,
+ "shorts_programados": 5,
+ "vistas_shorts_total": 9905,
+ "media_vistas_short": 582.6,
+ "mediana_vistas_short": 480,
+ "suscriptores": 13,
  "meta_semana": {
   "n": 1,
   "hasta": "2026-12-21",
@@ -21,22 +21,22 @@
   {
    "id": "fmYpUEAfxfc",
    "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "vistas": 1262
+   "vistas": 1293
   },
   {
    "id": "3hRGztx58Rw",
    "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
-   "vistas": 1198
+   "vistas": 1196
   },
   {
    "id": "abHqTO3L2Ao",
    "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
-   "vistas": 1166
+   "vistas": 1180
   },
   {
    "id": "L1IVXmVmnpQ",
    "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
-   "vistas": 1135
+   "vistas": 1147
   },
   {
    "id": "oiX-4zhGyCU",
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 13,
-   "media": 681.0
+   "shorts": 17,
+   "media": 582.6
   },
   "Álvaro (Edge)": {
    "shorts": 2,

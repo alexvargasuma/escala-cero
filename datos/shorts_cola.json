@@ -323,44 +323,6 @@
    "subido_el": "2026-12-18T22:59:10Z"
   },
   {
-   "id": "krakatoa-1883_11-14",
-   "video": "krakatoa-1883",
-   "asset": "krakatoa-1883_11-14.mp4",
-   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
-   "descripcion": "Krakatoa, 27 de agosto de 1883, 10:02: tímpanos rotos a 64 km, se oyó en Australia y la onda dio la vuelta al mundo.",
-   "tags": [
-    "Krakatoa",
-    "Krakatoa 1883",
-    "el ruido más fuerte de la historia",
-    "erupción volcánica",
-    "tsunami",
-    "documental animado"
-   ],
-   "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-19T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
-   "id": "krakatoa-1883_15-19",
-   "video": "krakatoa-1883",
-   "asset": "krakatoa-1883_15-19.mp4",
-   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
-   "descripcion": "Las olas de la erupción de Krakatoa de 1883 arrasaron Java y Sumatra: 36.417 muertos.",
-   "tags": [
-    "Krakatoa",
-    "Krakatoa 1883",
-    "el ruido más fuerte de la historia",
-    "erupción volcánica",
-    "tsunami",
-    "documental animado"
-   ],
-   "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-19T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
    "id": "krakatoa-1883_01-03",
    "video": "krakatoa-1883",
    "asset": "krakatoa-1883_01-03.mp4",
@@ -383,6 +345,82 @@
    "subido_el": "2026-12-18T22:59:10Z"
   },
   {
+   "id": "melaza-boston-1919_03-04",
+   "video": "melaza-boston-1919",
+   "asset": "melaza-boston-1919_03-04.mp4",
+   "titulo": "12.000 toneladas de melaza en un tanque que nadie probó #Shorts",
+   "descripcion": "12.000 toneladas de melaza en un tanque que nadie probó",
+   "tags": [
+    "inundación de melaza",
+    "Boston 1919",
+    "Great Molasses Flood",
+    "ola de melaza",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "melaza-boston-1919_11-13",
+   "video": "melaza-boston-1919",
+   "asset": "melaza-boston-1919_11-13.mp4",
+   "titulo": "Una ola de melaza de 8 metros arrasó Boston #Shorts",
+   "descripcion": "Boston, 15 de enero de 1919, 12:30: revienta un tanque de 12.000 toneladas de melaza y una ola de hasta 8 metros barre la calle a 56 km/h.",
+   "tags": [
+    "inundación de melaza",
+    "Boston 1919",
+    "Great Molasses Flood",
+    "ola de melaza",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_11-14",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_11-14.mp4",
+   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
+   "descripcion": "Krakatoa, 27 de agosto de 1883, 10:02: tímpanos rotos a 64 km, se oyó en Australia y la onda dio la vuelta al mundo.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "melaza-boston-1919_14-16",
+   "video": "melaza-boston-1919",
+   "asset": "melaza-boston-1919_14-16.mp4",
+   "titulo": "Una ola de melaza aplastó un parque de bomberos en Boston #Shorts",
+   "descripcion": "Una ola de melaza aplastó un parque de bomberos",
+   "tags": [
+    "inundación de melaza",
+    "Boston 1919",
+    "Great Molasses Flood",
+    "ola de melaza",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
    "id": "krakatoa-1883_16-19",
    "video": "krakatoa-1883",
    "asset": "krakatoa-1883_16-19.mp4",
@@ -402,11 +440,49 @@
    "estado": "pendiente"
   },
   {
-   "id": "melaza-boston-1919_11-13",
+   "id": "melaza-boston-1919_01-02",
    "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_11-13.mp4",
-   "titulo": "Una ola de melaza de 8 metros arrasó Boston #Shorts",
-   "descripcion": "Boston, 15 de enero de 1919, 12:30: revienta un tanque de 12.000 toneladas de melaza y una ola de hasta 8 metros barre la calle a 56 km/h.",
+   "asset": "melaza-boston-1919_01-02.mp4",
+   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston #Shorts",
+   "descripcion": "Tú estás en Boston y una ola de melaza de 8 metros te alcanza.\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "inundación de melaza",
+    "Boston 1919",
+    "Great Molasses Flood",
+    "ola de melaza",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": false,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_15-19",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_15-19.mp4",
+   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
+   "descripcion": "Las olas de la erupción de Krakatoa de 1883 arrasaron Java y Sumatra: 36.417 muertos.",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-19T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "melaza-boston-1919_08-09",
+   "video": "melaza-boston-1919",
+   "asset": "melaza-boston-1919_08-09.mp4",
+   "titulo": "El calor de enero que hizo reventar un tanque de melaza #Shorts",
+   "descripcion": "De 17 bajo cero a 4 grados, y un tanque lleno hasta arriba",
    "tags": [
     "inundación de melaza",
     "Boston 1919",
@@ -459,63 +535,6 @@
    "estado": "pendiente"
   },
   {
-   "id": "melaza-boston-1919_24-26",
-   "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_24-26.mp4",
-   "titulo": "La empresa dijo que fue una bomba. No lo fue. #Shorts",
-   "descripcion": "Tras la inundación de melaza de Boston, la empresa culpó a los anarquistas. Tres años de juicio demostraron que el tanque era defectuoso.",
-   "tags": [
-    "inundación de melaza",
-    "Boston 1919",
-    "Great Molasses Flood",
-    "ola de melaza",
-    "desastres históricos",
-    "documental animado"
-   ],
-   "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
-   "id": "melaza-boston-1919_08-09",
-   "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_08-09.mp4",
-   "titulo": "El calor de enero que hizo reventar un tanque de melaza #Shorts",
-   "descripcion": "De 17 bajo cero a 4 grados, y un tanque lleno hasta arriba",
-   "tags": [
-    "inundación de melaza",
-    "Boston 1919",
-    "Great Molasses Flood",
-    "ola de melaza",
-    "desastres históricos",
-    "documental animado"
-   ],
-   "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
-   "id": "melaza-boston-1919_14-16",
-   "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_14-16.mp4",
-   "titulo": "Una ola de melaza aplastó un parque de bomberos en Boston #Shorts",
-   "descripcion": "Una ola de melaza aplastó un parque de bomberos",
-   "tags": [
-    "inundación de melaza",
-    "Boston 1919",
-    "Great Molasses Flood",
-    "ola de melaza",
-    "desastres históricos",
-    "documental animado"
-   ],
-   "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
    "id": "melaza-boston-1919_21-23",
    "video": "melaza-boston-1919",
    "asset": "melaza-boston-1919_21-23.mp4",
@@ -535,11 +554,11 @@
    "estado": "pendiente"
   },
   {
-   "id": "melaza-boston-1919_03-04",
+   "id": "melaza-boston-1919_24-26",
    "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_03-04.mp4",
-   "titulo": "12.000 toneladas de melaza en un tanque que nadie probó #Shorts",
-   "descripcion": "12.000 toneladas de melaza en un tanque que nadie probó",
+   "asset": "melaza-boston-1919_24-26.mp4",
+   "titulo": "La empresa dijo que fue una bomba. No lo fue. #Shorts",
+   "descripcion": "Tras la inundación de melaza de Boston, la empresa culpó a los anarquistas. Tres años de juicio demostraron que el tanque era defectuoso.",
    "tags": [
     "inundación de melaza",
     "Boston 1919",
@@ -549,25 +568,6 @@
     "documental animado"
    ],
    "manual": true,
-   "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
-  },
-  {
-   "id": "melaza-boston-1919_01-02",
-   "video": "melaza-boston-1919",
-   "asset": "melaza-boston-1919_01-02.mp4",
-   "titulo": "Tú estás en Boston y una ola de melaza de 8 metros te alcanza #Shorts",
-   "descripcion": "Tú estás en Boston y una ola de melaza de 8 metros te alcanza.\n\nUn desastre real, contado en menos de un minuto.",
-   "tags": [
-    "inundación de melaza",
-    "Boston 1919",
-    "Great Molasses Flood",
-    "ola de melaza",
-    "desastres históricos",
-    "documental animado"
-   ],
-   "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-21T19:00:00Z",
    "estado": "pendiente"

@@ -35,14 +35,14 @@
    "shake": 6
   },
   {
-   "narration": "Esta es la historia real del tsunami del océano Índico. 26 de diciembre de 2004, minuto a minuto.",
+   "narration": "Esta es la historia real del tsunami del océano Índico. 26 de diciembre de 2004. Minuto a minuto.",
    "prompt": "Vintage calendar page showing late December lying on a wooden table beside a tropical seashell and an old map of the Indian Ocean",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "07:58 de la mañana, hora local, frente a la costa de la isla de Sumatra. Dos placas de la Tierra, que llevan siglos atascadas, se sueltan de golpe.",
+   "narration": "07:58 de la mañana, hora local. Frente a la isla de Sumatra, dos placas de la Tierra llevan siglos atascadas. Y de pronto, se sueltan.",
    "prompt": "Cross-section illustration of two tectonic plates under the ocean, one slipping beneath the other, red glowing stress line at the contact, deep blue water above",
    "chapter": "El terremoto",
    "sfx": [
@@ -59,7 +59,7 @@
    ]
   },
   {
-   "narration": "La fractura recorre 1.300 kilómetros de fondo marino. Es un terremoto de magnitud 9,1, el tercero más fuerte registrado en la historia.",
+   "narration": "El fondo marino se rompe a lo largo de 1.300 kilómetros. Magnitud 9,1. Uno de los terremotos más fuertes jamás registrados.",
    "prompt": "Long fracture line crossing a seafloor map, glowing red along 1300 kilometers, small island of Sumatra at the edge",
    "sfx": [
     "impact",
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "narration": "Dura entre ocho y diez minutos. En la ciudad de Banda Aceh, la gente salta de la cama y se agarra a las paredes, sin saber lo peor que viene detrás.",
+   "narration": "La tierra tiembla durante ocho, nueve, diez minutos. En Banda Aceh, la gente se agarra a las paredes. Creen que lo peor ya ha pasado.",
    "prompt": "Streets of an Indonesian coastal city at dawn, cracked walls, people clutching doorframes, dust rising, palm trees swaying",
    "sfx": [
     "rumble"
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "narration": "Bajo el mar, el suelo se ha levantado varios metros de golpe. Todo el agua que hay encima es empujada hacia arriba, y sale en todas direcciones.",
+   "narration": "Pero bajo el mar, el suelo se ha levantado varios metros de golpe. Y ha empujado hacia arriba toda el agua que tenía encima.",
    "prompt": "Illustration of the seafloor thrusting upward and a huge dome of water rising above it, concentric rings spreading across the ocean surface",
    "chapter": "La ola",
    "sfx": [
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "narration": "En mar abierto la ola apenas se nota. Pero viaja a la velocidad de un avión, unos 800 kilómetros por hora.",
+   "narration": "En mar abierto, la ola apenas se nota. Pero avanza a la velocidad de un avión: unos 800 kilómetros por hora.",
    "prompt": "Open ocean at sunrise with a barely visible long low swell, a lone fishing boat riding it unaware, faint speed lines across the water",
    "sfx": [
     "wind"
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "narration": "En Sumatra, el agua llega a la costa en menos de media hora. En algunos tramos del norte, la ola alcanza los 30 metros.",
+   "narration": "En menos de media hora, el agua alcanza Sumatra. En algunos tramos del norte, la ola llega a los 30 metros.",
    "prompt": "Towering dark green wave rising above coconut palms and low houses on a tropical coastline, tiny figures running inland",
    "chapter": "Sumatra",
    "sfx": [
@@ -139,7 +139,7 @@
    ]
   },
   {
-   "narration": "Pueblos enteros desaparecen. En la región de Aceh mueren unas 170.000 personas, más de los que vivían en muchas ciudades europeas.",
+   "narration": "Pueblos enteros desaparecen. Solo en la región de Aceh mueren unas 170.000 personas.",
    "prompt": "Empty flat ground where a coastal town stood, only concrete foundations and a single mosque standing amid debris, gray sky",
    "sfx": [
     "wind"
@@ -155,14 +155,14 @@
    ]
   },
   {
-   "narration": "Y la ola no se detiene. Sigue viajando en todas direcciones, hacia países que no han sentido nada.",
+   "narration": "Y la ola sigue. Cruza el océano hacia países donde nadie ha sentido el terremoto.",
    "prompt": "Map view of the Indian Ocean with expanding circular wave fronts moving from Sumatra toward Thailand, Sri Lanka, India and Africa",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "Dos horas después del terremoto, en las playas de Tailandia es una mañana de vacaciones. Es el día después de Navidad y están llenas de turistas.",
+   "narration": "Dos horas después, en Tailandia, las playas están llenas de turistas. Es el día después de Navidad. Una mañana de vacaciones.",
    "prompt": "Crowded sunny Thai beach with umbrellas, longtail boats and tourists, calm turquoise sea, postcard colors",
    "chapter": "Tailandia",
    "sfx": [
@@ -179,14 +179,14 @@
    ]
   },
   {
-   "narration": "Entonces el mar empieza a retirarse. Deja al descubierto el fondo, peces coleando sobre la arena y barcos varados. Mucha gente se acerca a mirar.",
+   "narration": "Entonces, el mar se retira. Barcos varados. Peces saltando sobre la arena. Mucha gente se acerca a mirar.",
    "prompt": "Wide shot of exposed wet seabed with flopping fish and stranded boats, a crowd of tiny people walking out onto the sand, odd flat light",
    "sfx": [
     "rumble"
    ]
   },
   {
-   "narration": "Pero una niña de diez años, Tilly Smith, reconoce lo que ve. Dos semanas antes, en clase de geografía, su profesor les había enseñado un vídeo de un tsunami.",
+   "narration": "Pero una niña de diez años, Tilly Smith, reconoce lo que está viendo. Dos semanas antes, en clase de geografía, le habían enseñado qué es un tsunami.",
    "prompt": "Young girl on a beach pointing at the retreating sea, her worried parents beside her, bubbling foam on the water, soft morning light",
    "sfx": [
     "whoosh"
@@ -203,7 +203,7 @@
    ]
   },
   {
-   "narration": "Se lo explica a sus padres, y ellos avisan al personal del hotel. La playa de Maikhao se vacía a tiempo. No muere nadie en ella.",
+   "narration": "Avisa a sus padres. Ellos avisan al hotel. La playa de Maikhao se vacía a tiempo, y allí no muere nadie.",
    "prompt": "Hotel staff waving guests away from a beach toward a concrete building, people running up a staircase, distant white line on the sea",
    "sfx": [
     "impact"
@@ -219,7 +219,7 @@
    ]
   },
   {
-   "narration": "A las diez de la mañana la ola llega a Sri Lanka, a más de 1.500 kilómetros del epicentro. El agua entra por la costa sin avisar.",
+   "narration": "Unas dos horas después del terremoto, la ola llega a Sri Lanka, a más de 1.500 kilómetros del epicentro. Nadie la espera.",
    "prompt": "Coastal road and railway in Sri Lanka at mid-morning, brown water surging between palm trees and shops, vehicles floating",
    "chapter": "Sri Lanka",
    "sfx": [
@@ -238,7 +238,7 @@
    ]
   },
   {
-   "narration": "El tren «Reina del Mar», con unos mil quinientos pasajeros, está parado en una vía junto a la costa. La ola lo levanta y lo arrastra, vagón sobre vagón.",
+   "narration": "El tren «Reina del Mar», abarrotado de pasajeros, está detenido junto a la costa. La ola lo levanta y lo arrastra. Mueren cerca de 1.700 personas.",
    "prompt": "Blue passenger train derailed and tilted among palm trees and flood water, carriages stacked against trees, debris everywhere",
    "sfx": [
     "impact"
@@ -270,7 +270,7 @@
    ]
   },
   {
-   "narration": "Cuando todo ocurre, no existe ningún sistema de alerta en el océano Índico. Los científicos de Hawái detectan el terremoto y quieren avisar, pero no saben a quién llamar.",
+   "narration": "Y nadie ha avisado. En el océano Índico no existe ningún sistema de alerta. En Hawái detectan el terremoto, pero no saben a quién llamar.",
    "prompt": "Empty control room with seismograph readouts spiking, a phone ringing on a desk, wall map of the Pacific with warning buoys but none in the Indian Ocean",
    "chapter": "Sin aviso",
    "sfx": [
@@ -287,14 +287,14 @@
    ]
   },
   {
-   "narration": "Mientras tanto, los moken, un pueblo de pescadores de las islas, ven retirarse el mar y se acuerdan de las historias de sus abuelos. Suben a las colinas, y casi todos se salvan.",
+   "narration": "Mientras, en las islas, los moken ven retirarse el mar. Recuerdan las historias de sus abuelos y suben a las colinas. Casi todos se salvan.",
    "prompt": "Fishing people leading children and elders up a forested hillside, wooden boats left below on a bare seabed, sea receding in the distance",
    "sfx": [
     "wind"
    ]
   },
   {
-   "narration": "Siete horas después, la ola todavía tiene fuerza. Llega a Somalia, a casi 5.000 kilómetros del epicentro, y mata a cientos de personas que ni sabían que había habido un terremoto.",
+   "narration": "Unas siete horas después, la ola llega a Somalia, a casi 5.000 kilómetros. Mueren cientos de personas que ni siquiera sabían que había habido un terremoto.",
    "prompt": "Remote East African fishing village on a dry coast, small boats thrown onto the shore, villagers looking at the sea, hazy afternoon light",
    "chapter": "África",
    "sfx": [
@@ -313,7 +313,7 @@
    ]
   },
   {
-   "narration": "En total, unas 230.000 personas murieron en catorce países. Fue uno de los desastres naturales más mortíferos de la historia.",
+   "narration": "En total, unas 230.000 personas murieron en catorce países. Uno de los desastres naturales más mortíferos de la historia.",
    "prompt": "Map of the Indian Ocean with fourteen coastlines highlighted in red, faint wave arrows converging, muted palette",
    "chapter": "Lo que cambió",
    "sfx": [
@@ -330,7 +330,7 @@
    ]
   },
   {
-   "narration": "Desde entonces, el océano Índico tiene su propio sistema de alerta, con boyas en el mar y sensores que avisan en minutos. Hoy, más de veinte países reciben la señal.",
+   "narration": "Desde 2006, el Índico tiene su propio sistema de alerta. Boyas y sensores que avisan en minutos.",
    "prompt": "Deep sea buoy floating on blue water with a small antenna and solar panel, satellite dish glowing above, calm horizon",
    "sfx": [
     "wind"

@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-19T12:52:01.717948Z",
+ "actualizado": "2026-12-20T12:56:53.567541Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "FrgQcfpIWus",
+   "titulo": "El sonido más fuerte de la historia #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "xiNG50oAOAU",
+   "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 17,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "jDSPaCrMsjE",
+   "titulo": "¿Y si mañana la radio te volviera a pedir calma? #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 24,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "gYSAgRt-P18",
+   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 21,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "ozZGQwS7z14",
+   "titulo": "Krakatoa minuto a minuto: el ruido más fuerte de la historia",
+   "publicado": "2026-12-19",
+   "duracion_s": 159,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "anG8iYi_62g",
+   "titulo": "Al amanecer, Armero ya no existía #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 26,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "hzQ7AvWuwAg",
    "titulo": "Faltan 8 horas para que el lodo borre una ciudad #Shorts",
@@ -55,32 +103,44 @@
    "titulo": "Tú tienes 9 segundos para apartar tu 747 #Shorts",
    "publicado": "2026-12-17",
    "duracion_s": 26,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -22.0,
+   "alerta_s3": false,
+   "final_pct": 30.5
   },
   {
    "id": "ZCj5rsBLG9Q",
    "titulo": "La frase de radio que causó el peor accidente aéreo #Shorts",
    "publicado": "2026-12-17",
    "duracion_s": 38,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -24.4,
+   "alerta_s3": false,
+   "final_pct": 28.4
   },
   {
    "id": "erzm2znJEjc",
    "titulo": "Del Sunmore no quedó nada: la bahía que borró un barco entero #Shorts",
    "publicado": "2026-12-17",
    "duracion_s": 27,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -22.4,
+   "alerta_s3": false,
+   "final_pct": 32.2
   },
   {
    "id": "abHqTO3L2Ao",
    "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
    "publicado": "2026-12-17",
    "duracion_s": 27,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -35.8,
+   "alerta_s3": false,
+   "final_pct": 49.3
   },
   {
    "id": "pj96Lvs-eHI",
@@ -89,9 +149,9 @@
    "duracion_s": 28,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -17.6,
+   "perdida_s3": -18.2,
    "alerta_s3": false,
-   "final_pct": 21.8
+   "final_pct": 22.6
   },
   {
    "id": "fmYpUEAfxfc",
@@ -100,9 +160,9 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.9,
+   "perdida_s3": -24.2,
    "alerta_s3": false,
-   "final_pct": 32.1
+   "final_pct": 31.2
   },
   {
    "id": "f7zdLYEoK34",
@@ -119,9 +179,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -68.7,
+   "perdida_s3": -67.9,
    "alerta_s3": false,
-   "final_pct": 71.7
+   "final_pct": 70.8
   },
   {
    "id": "hLfKNn0UmOY",
@@ -130,9 +190,9 @@
    "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -6.7,
+   "perdida_s3": -5.3,
    "alerta_s3": false,
-   "final_pct": 20.0
+   "final_pct": 15.8
   },
   {
    "id": "H_-dDk__wjA",
@@ -141,9 +201,9 @@
    "duracion_s": 21,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -13.7,
+   "perdida_s3": -27.8,
    "alerta_s3": false,
-   "final_pct": 19.2
+   "final_pct": 18.8
   },
   {
    "id": "oiX-4zhGyCU",
@@ -152,9 +212,9 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -63.8,
+   "perdida_s3": -63.5,
    "alerta_s3": false,
-   "final_pct": 73.3
+   "final_pct": 73.1
   },
   {
    "id": "3hRGztx58Rw",
@@ -163,9 +223,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -17.7,
+   "perdida_s3": -17.1,
    "alerta_s3": false,
-   "final_pct": 26.0
+   "final_pct": 25.3
   },
   {
    "id": "L1IVXmVmnpQ",
@@ -174,7 +234,7 @@
    "duracion_s": 36,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -27.1,
+   "perdida_s3": -27.0,
    "alerta_s3": false,
    "final_pct": 34.9
   },
@@ -204,9 +264,9 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -20.3,
+   "perdida_s3": -20.2,
    "alerta_s3": false,
-   "final_pct": 21.1
+   "final_pct": 21.0
   },
   {
    "id": "KVi_ElfQS5A",
@@ -215,9 +275,9 @@
    "duracion_s": 218,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 9.1,
+   "perdida_s3": 8.3,
    "alerta_s3": false,
-   "final_pct": 9.1
+   "final_pct": 8.3
   }
  ]
 }

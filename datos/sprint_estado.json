@@ -1,14 +1,14 @@
 {
- "dia": 5,
+ "dia": 6,
  "semana": 1,
- "shorts_publicados_desde_inicio": 17,
+ "shorts_publicados_desde_inicio": 22,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 13,
- "shorts_programados": 5,
- "vistas_shorts_total": 9905,
- "media_vistas_short": 582.6,
- "mediana_vistas_short": 480,
- "suscriptores": 13,
+ "shorts_en_cola": 9,
+ "shorts_programados": 4,
+ "vistas_shorts_total": 11702,
+ "media_vistas_short": 531.9,
+ "mediana_vistas_short": 330,
+ "suscriptores": 16,
  "meta_semana": {
   "n": 1,
   "hasta": "2026-12-21",
@@ -21,7 +21,7 @@
   {
    "id": "fmYpUEAfxfc",
    "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "vistas": 1293
+   "vistas": 1304
   },
   {
    "id": "3hRGztx58Rw",
@@ -41,13 +41,13 @@
   {
    "id": "oiX-4zhGyCU",
    "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
-   "vistas": 992
+   "vistas": 993
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 17,
-   "media": 582.6
+   "shorts": 22,
+   "media": 531.9
   },
   "Álvaro (Edge)": {
    "shorts": 2,

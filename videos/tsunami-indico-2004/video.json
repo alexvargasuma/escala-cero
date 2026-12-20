@@ -1,0 +1,453 @@
+{
+ "id": "tsunami-indico-2004",
+ "title": "El mar se retiró y la gente fue a mirar: el tsunami que mató a 230.000 (2004)",
+ "description": "26 de diciembre de 2004, 07:58. Un terremoto de magnitud 9,1 frente a Sumatra levanta el fondo del océano Índico y lanza una ola de hasta 30 metros contra 14 países. Nadie avisó: no había sistema de alerta. Una niña de 10 años salvó una playa porque había visto un vídeo en clase. Así fue, minuto a minuto.\n\n{chapters}\n\nFuentes: USGS, NOAA, UNESCO-COI, Wikipedia.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "tsunami 2004",
+  "terremoto Sumatra",
+  "tsunami océano Índico",
+  "Tilly Smith",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "edge:es-ES-AlvaroNeural",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "El mar se retiró, y la gente fue a mirar. Minutos después, una pared de agua de hasta 30 metros mató a 230.000 personas en 14 países.",
+   "prompt": "Wide empty sandy tropical beach with the sea pulled far back, wet seabed exposed with stranded boats, tiny people walking toward the water, distant dark line on the horizon",
+   "chapter": "Introducción",
+   "sfx": [
+    "rumble",
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 230000,
+     "label": "muertos en 14 países",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ],
+   "shake": 6
+  },
+  {
+   "narration": "Esta es la historia real del tsunami del océano Índico. 26 de diciembre de 2004, minuto a minuto.",
+   "prompt": "Vintage calendar page showing late December lying on a wooden table beside a tropical seashell and an old map of the Indian Ocean",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "07:58 de la mañana, hora local, frente a la costa de la isla de Sumatra. Dos placas de la Tierra, que llevan siglos atascadas, se sueltan de golpe.",
+   "prompt": "Cross-section illustration of two tectonic plates under the ocean, one slipping beneath the other, red glowing stress line at the contact, deep blue water above",
+   "chapter": "El terremoto",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "07:58",
+     "label": "hora local",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La fractura recorre 1.300 kilómetros de fondo marino. Es un terremoto de magnitud 9,1, el tercero más fuerte registrado en la historia.",
+   "prompt": "Long fracture line crossing a seafloor map, glowing red along 1300 kilometers, small island of Sumatra at the edge",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 9.1,
+     "label": "de magnitud",
+     "decimals": 1,
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Dura entre ocho y diez minutos. En la ciudad de Banda Aceh, la gente salta de la cama y se agarra a las paredes, sin saber lo peor que viene detrás.",
+   "prompt": "Streets of an Indonesian coastal city at dawn, cracked walls, people clutching doorframes, dust rising, palm trees swaying",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 10,
+     "suffix": " min",
+     "label": "de temblor",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Bajo el mar, el suelo se ha levantado varios metros de golpe. Todo el agua que hay encima es empujada hacia arriba, y sale en todas direcciones.",
+   "prompt": "Illustration of the seafloor thrusting upward and a huge dome of water rising above it, concentric rings spreading across the ocean surface",
+   "chapter": "La ola",
+   "sfx": [
+    "whoosh",
+    "rumble"
+   ]
+  },
+  {
+   "narration": "En mar abierto la ola apenas se nota. Pero viaja a la velocidad de un avión, unos 800 kilómetros por hora.",
+   "prompt": "Open ocean at sunrise with a barely visible long low swell, a lone fishing boat riding it unaware, faint speed lines across the water",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 800,
+     "suffix": " km/h",
+     "label": "velocidad de la ola",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En Sumatra, el agua llega a la costa en menos de media hora. En algunos tramos del norte, la ola alcanza los 30 metros.",
+   "prompt": "Towering dark green wave rising above coconut palms and low houses on a tropical coastline, tiny figures running inland",
+   "chapter": "Sumatra",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 30,
+     "suffix": " M",
+     "label": "de altura",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Pueblos enteros desaparecen. En la región de Aceh mueren unas 170.000 personas, más de los que vivían en muchas ciudades europeas.",
+   "prompt": "Empty flat ground where a coastal town stood, only concrete foundations and a single mosque standing amid debris, gray sky",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 170000,
+     "label": "muertos en Aceh",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Y la ola no se detiene. Sigue viajando en todas direcciones, hacia países que no han sentido nada.",
+   "prompt": "Map view of the Indian Ocean with expanding circular wave fronts moving from Sumatra toward Thailand, Sri Lanka, India and Africa",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Dos horas después del terremoto, en las playas de Tailandia es una mañana de vacaciones. Es el día después de Navidad y están llenas de turistas.",
+   "prompt": "Crowded sunny Thai beach with umbrellas, longtail boats and tourists, calm turquoise sea, postcard colors",
+   "chapter": "Tailandia",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "26 de diciembre",
+     "label": "día después de Navidad",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Entonces el mar empieza a retirarse. Deja al descubierto el fondo, peces coleando sobre la arena y barcos varados. Mucha gente se acerca a mirar.",
+   "prompt": "Wide shot of exposed wet seabed with flopping fish and stranded boats, a crowd of tiny people walking out onto the sand, odd flat light",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "narration": "Pero una niña de diez años, Tilly Smith, reconoce lo que ve. Dos semanas antes, en clase de geografía, su profesor les había enseñado un vídeo de un tsunami.",
+   "prompt": "Young girl on a beach pointing at the retreating sea, her worried parents beside her, bubbling foam on the water, soft morning light",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 10,
+     "suffix": " años",
+     "label": "tenía Tilly Smith",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Se lo explica a sus padres, y ellos avisan al personal del hotel. La playa de Maikhao se vacía a tiempo. No muere nadie en ella.",
+   "prompt": "Hotel staff waving guests away from a beach toward a concrete building, people running up a staircase, distant white line on the sea",
+   "sfx": [
+    "impact"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "0 muertos",
+     "label": "en la playa de Maikhao",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "A las diez de la mañana la ola llega a Sri Lanka, a más de 1.500 kilómetros del epicentro. El agua entra por la costa sin avisar.",
+   "prompt": "Coastal road and railway in Sri Lanka at mid-morning, brown water surging between palm trees and shops, vehicles floating",
+   "chapter": "Sri Lanka",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 1500,
+     "suffix": " km",
+     "label": "desde el epicentro",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El tren «Reina del Mar», con unos mil quinientos pasajeros, está parado en una vía junto a la costa. La ola lo levanta y lo arrastra, vagón sobre vagón.",
+   "prompt": "Blue passenger train derailed and tilted among palm trees and flood water, carriages stacked against trees, debris everywhere",
+   "sfx": [
+    "impact"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 1700,
+     "label": "muertos en el tren",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Es el peor accidente ferroviario de la historia. En todo Sri Lanka mueren unas 35.000 personas.",
+   "prompt": "Silent railway embankment with torn tracks leading into the sea, an overturned carriage, gray overcast sky",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 35000,
+     "label": "muertos en Sri Lanka",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Cuando todo ocurre, no existe ningún sistema de alerta en el océano Índico. Los científicos de Hawái detectan el terremoto y quieren avisar, pero no saben a quién llamar.",
+   "prompt": "Empty control room with seismograph readouts spiking, a phone ringing on a desk, wall map of the Pacific with warning buoys but none in the Indian Ocean",
+   "chapter": "Sin aviso",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Sin alerta",
+     "label": "en el océano Índico",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Mientras tanto, los moken, un pueblo de pescadores de las islas, ven retirarse el mar y se acuerdan de las historias de sus abuelos. Suben a las colinas, y casi todos se salvan.",
+   "prompt": "Fishing people leading children and elders up a forested hillside, wooden boats left below on a bare seabed, sea receding in the distance",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Siete horas después, la ola todavía tiene fuerza. Llega a Somalia, a casi 5.000 kilómetros del epicentro, y mata a cientos de personas que ni sabían que había habido un terremoto.",
+   "prompt": "Remote East African fishing village on a dry coast, small boats thrown onto the shore, villagers looking at the sea, hazy afternoon light",
+   "chapter": "África",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 7,
+     "suffix": " horas",
+     "label": "después del terremoto",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En total, unas 230.000 personas murieron en catorce países. Fue uno de los desastres naturales más mortíferos de la historia.",
+   "prompt": "Map of the Indian Ocean with fourteen coastlines highlighted in red, faint wave arrows converging, muted palette",
+   "chapter": "Lo que cambió",
+   "sfx": [
+    "impact"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 14,
+     "label": "países afectados",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Desde entonces, el océano Índico tiene su propio sistema de alerta, con boyas en el mar y sensores que avisan en minutos. Hoy, más de veinte países reciben la señal.",
+   "prompt": "Deep sea buoy floating on blue water with a small antenna and solar panel, satellite dish glowing above, calm horizon",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Sistema de alerta",
+     "label": "desde 2006",
+     "at": 1.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Si algún día estás en una playa y el mar se retira de golpe, no vayas a mirar. Corre hacia arriba, lejos de la costa. En el siguiente vídeo, otro desastre que nadie quiso ver venir.",
+   "prompt": "Tropical beach with a clear tsunami evacuation sign pointing uphill, palm trees, a path leading up toward green hills, golden evening light",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Giant dark wave towering over a tropical coastline and palm trees",
+   "text": "30 METROS"
+  },
+  {
+   "prompt": "Exposed seabed with stranded boats under a pale sky",
+   "text": "El mar se retiró"
+  },
+  {
+   "prompt": "Girl pointing at the sea on a beach, worried parents",
+   "text": "10 años salvó a 100"
+  },
+  {
+   "prompt": "Blue passenger train tilted among palm trees in flood water",
+   "text": "1.700 en un tren"
+  },
+  {
+   "prompt": "Map of the Indian Ocean with wave circles from Sumatra",
+   "text": "14 países"
+  },
+  {
+   "prompt": "Tectonic plates slipping under dark ocean, red glow",
+   "text": "9,1"
+  },
+  {
+   "prompt": "Empty control room with phone ringing and seismograph spike",
+   "text": "Nadie avisó"
+  },
+  {
+   "prompt": "Crowd walking out onto an exposed wet seabed",
+   "text": "¿Por qué fueron a mirar?"
+  },
+  {
+   "prompt": "Clock reading 07:58 over a shaking coastal city",
+   "text": "07:58"
+  },
+  {
+   "prompt": "Flat ground with a lone mosque amid debris and gray sky",
+   "text": "230.000"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    7,
+    8
+   ],
+   "title": "Una ola de 30 metros llegó a Sumatra en menos de 30 minutos #Shorts",
+   "publish_offset_hours": 19,
+   "description": "Sumatra, 26 de diciembre de 2004: tras un terremoto de magnitud 9,1, la ola alcanzó los 30 metros en la costa de Aceh."
+  },
+  {
+   "scenes": [
+    12,
+    13
+   ],
+   "title": "Una niña de 10 años salvó una playa entera del tsunami #Shorts",
+   "publish_offset_hours": 26,
+   "description": "Tilly Smith reconoció el mar retirándose porque lo había visto en clase de geografía dos semanas antes."
+  },
+  {
+   "scenes": [
+    15,
+    16
+   ],
+   "title": "La ola arrastró un tren con 1.500 personas en Sri Lanka #Shorts",
+   "publish_offset_hours": 43,
+   "description": "El tren Reina del Mar: el peor accidente ferroviario de la historia, durante el tsunami de 2004."
+  },
+  {
+   "scenes": [
+    17,
+    18
+   ],
+   "title": "Detectaron el tsunami y no sabían a quién llamar #Shorts",
+   "publish_offset_hours": 50,
+   "description": "En 2004 no había ningún sistema de alerta en el océano Índico."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  7,
+  0,
+  12,
+  15,
+  9,
+  3,
+  17,
+  11,
+  2,
+  8
+ ]
+}

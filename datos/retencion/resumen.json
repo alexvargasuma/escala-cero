@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-20T12:56:53.567541Z",
+ "actualizado": "2026-12-21T16:26:01.570767Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "D1igwaHtoAk",
+   "titulo": "La ola de 46 metros que borró pueblos enteros #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 30,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "XWMmTppX9eE",
+   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 34,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "0S8IOXi6Y7k",
+   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 29,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "FrgQcfpIWus",
    "titulo": "El sonido más fuerte de la historia #Shorts",
@@ -71,16 +95,22 @@
    "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
    "publicado": "2026-12-18",
    "duracion_s": 44,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -11.6,
+   "alerta_s3": false,
+   "final_pct": 17.1
   },
   {
    "id": "aC-XyNB__tI",
    "titulo": "Le faltaron metros para despegar: 583 muertos #Shorts",
    "publicado": "2026-12-18",
    "duracion_s": 31,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -9.4,
+   "alerta_s3": false,
+   "final_pct": 15.6
   },
   {
    "id": "uauP5vxSgwQ",
@@ -95,8 +125,11 @@
    "titulo": "9 segundos para apartar un Boeing 747 #Shorts",
    "publicado": "2026-12-18",
    "duracion_s": 39,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -23.4,
+   "alerta_s3": false,
+   "final_pct": 36.5
   },
   {
    "id": "aPKU_luj36w",
@@ -105,9 +138,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -22.0,
+   "perdida_s3": -19.4,
    "alerta_s3": false,
-   "final_pct": 30.5
+   "final_pct": 29.8
   },
   {
    "id": "ZCj5rsBLG9Q",
@@ -116,9 +149,9 @@
    "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.4,
+   "perdida_s3": -26.4,
    "alerta_s3": false,
-   "final_pct": 28.4
+   "final_pct": 31.5
   },
   {
    "id": "erzm2znJEjc",
@@ -127,9 +160,9 @@
    "duracion_s": 27,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -22.4,
+   "perdida_s3": -21.3,
    "alerta_s3": false,
-   "final_pct": 32.2
+   "final_pct": 31.8
   },
   {
    "id": "abHqTO3L2Ao",
@@ -138,9 +171,9 @@
    "duracion_s": 27,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -35.8,
+   "perdida_s3": -35.4,
    "alerta_s3": false,
-   "final_pct": 49.3
+   "final_pct": 48.7
   },
   {
    "id": "pj96Lvs-eHI",
@@ -149,9 +182,9 @@
    "duracion_s": 28,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -18.2,
+   "perdida_s3": -18.0,
    "alerta_s3": false,
-   "final_pct": 22.6
+   "final_pct": 22.5
   },
   {
    "id": "fmYpUEAfxfc",
@@ -160,9 +193,9 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.2,
+   "perdida_s3": -24.6,
    "alerta_s3": false,
-   "final_pct": 31.2
+   "final_pct": 31.6
   },
   {
    "id": "f7zdLYEoK34",
@@ -179,9 +212,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -67.9,
+   "perdida_s3": -66.7,
    "alerta_s3": false,
-   "final_pct": 70.8
+   "final_pct": 69.6
   },
   {
    "id": "hLfKNn0UmOY",
@@ -201,9 +234,9 @@
    "duracion_s": 21,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -27.8,
+   "perdida_s3": -27.5,
    "alerta_s3": false,
-   "final_pct": 18.8
+   "final_pct": 19.6
   },
   {
    "id": "oiX-4zhGyCU",
@@ -236,7 +269,7 @@
    "estado": "ok",
    "perdida_s3": -27.0,
    "alerta_s3": false,
-   "final_pct": 34.9
+   "final_pct": 34.8
   },
   {
    "id": "gd9uPa-JYDY",

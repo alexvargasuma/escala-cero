@@ -614,6 +614,158 @@
    "voz": "Iapetus",
    "no_antes": "2026-12-21T19:00:00Z",
    "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_08-10",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_08-10.mp4",
+   "titulo": "Tres explosiones en 5 horas borraron una isla entera #Shorts",
+   "descripcion": "Tres explosiones: 5:30, 6:44 y 10:02. La última se oyó a 4.800 km",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T09:59:53Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_17-18",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_17-18.mp4",
+   "titulo": "Sebesi tenía 3.000 habitantes. Tras Krakatoa, ninguno #Shorts",
+   "descripcion": "36.417 muertos. En la isla de Sebesi vivían 3.000 personas: ninguna sobrevivió",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T09:59:53Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_19-21",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_19-21.mp4",
+   "titulo": "El cielo rojo de «El grito» podría ser de Krakatoa #Shorts",
+   "descripcion": "Durante meses, el cielo de medio mundo se volvió rojo sangre",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T09:59:53Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "krakatoa-1883_04-07",
+   "video": "krakatoa-1883",
+   "asset": "krakatoa-1883_04-07.mp4",
+   "titulo": "27 km de ceniza: las horas previas a Krakatoa #Shorts",
+   "descripcion": "Una nube de ceniza de 27 kilómetros y olas que ya golpeaban las costas",
+   "tags": [
+    "Krakatoa",
+    "Krakatoa 1883",
+    "el ruido más fuerte de la historia",
+    "erupción volcánica",
+    "tsunami",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T09:59:53Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_15-16",
+   "video": "armero-1985",
+   "asset": "armero-1985_15-16.mp4",
+   "titulo": "Una ola de lodo de 30 metros golpeó Armero a medianoche #Shorts",
+   "descripcion": "Una ola de lodo de 30 metros llegó mientras casi todos dormían",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T10:05:23Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_09-10",
+   "video": "armero-1985",
+   "asset": "armero-1985_09-10.mp4",
+   "titulo": "Hubo orden de evacuar Armero, pero cortaron la luz #Shorts",
+   "descripcion": "La Cruz Roja ordenó evacuar. Una tormenta cortó la luz y nadie se enteró",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T10:05:23Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_04-05",
+   "video": "armero-1985",
+   "asset": "armero-1985_04-05.mp4",
+   "titulo": "El mapa que señalaba Armero 1 mes antes de borrarla #Shorts",
+   "descripcion": "El mapa que ya marcaba Armero en peligro. Se ignoró",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T10:05:23Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "armero-1985_18-19",
+   "video": "armero-1985",
+   "asset": "armero-1985_18-19.mp4",
+   "titulo": "Omayra resistió 60 horas atrapada en el lodo de Armero #Shorts",
+   "descripcion": "3 de cada 4 vecinos murieron. Y una niña resistió 60 horas atrapada",
+   "tags": [
+    "Armero",
+    "tragedia de Armero",
+    "Nevado del Ruiz",
+    "Colombia 1985",
+    "Omayra Sánchez",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-21T10:05:23Z",
+   "estado": "pendiente"
   }
  ]
 }

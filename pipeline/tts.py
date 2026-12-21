@@ -18,11 +18,14 @@ import urllib.request
 import wave
 from pathlib import Path
 
+import pronunciacion
+
 GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
 # Sin instrucción de estilo: con «Narrador... pausada... Lee exactamente este texto:» delante, Gemini leía/rellenaba ~17 s
 # extra por escena (11 palabras = 21,6 s; solo el texto = 4,2 s) y el vídeo de Lituya salía de 9,7 min en vez de ~3,5.
-GEMINI_STYLE = ""
+# Estilo opcional (variable de entorno GEMINI_TTS_STYLE); vacío = sin prefijo. Solo activarlo tras medir duración (workflow «Voz natural»).
+GEMINI_STYLE = os.environ.get("GEMINI_TTS_STYLE", "")
 GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "21"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
@@ -74,6 +77,7 @@ def _gemini_cache_dir(outdir: Path) -> Path:
 
 
 def _gemini_call(text: str) -> bytes:
+    text = pronunciacion.hablado(text)  # cifras, horas y nombres tal como se pronuncian
     key = os.environ.get("GEMINI_API_KEY", "")
     if not key:
         raise RuntimeError("falta GEMINI_API_KEY")
@@ -110,8 +114,17 @@ def _gemini_call(text: str) -> bytes:
     raise RuntimeError(f"Gemini TTS falló tras reintentos: {last}")
 
 
+def _key(text: str, spoken: bool) -> str:
+    t = pronunciacion.hablado(text) if spoken else text
+    return hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{t}".encode()).hexdigest()[:20]
+
+
 def _gemini_scene(text: str, cache: Path) -> Path:
-    h = hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{text}".encode()).hexdigest()[:20]
+    # Compatibilidad: voces ya generadas con el texto crudo (vídeos publicados, reciclaje de Shorts) se reutilizan.
+    legacy = cache / f"{_key(text, False)}.wav"
+    if legacy.exists() and legacy.stat().st_size > 4000:
+        return legacy
+    h = _key(text, True)
     wav = cache / f"{h}.wav"
     if wav.exists() and wav.stat().st_size > 4000:
         return wav
@@ -126,29 +139,31 @@ def _gemini_scene(text: str, cache: Path) -> Path:
     return wav
 
 
-GEMINI_TARGET_WPM = float(os.environ.get("GEMINI_TARGET_WPM", "140"))
+GEMINI_TARGET_WPM = float(os.environ.get("GEMINI_TARGET_WPM", "150"))
+MAX_TEMPO = float(os.environ.get("GEMINI_MAX_TEMPO", "1.12"))  # más rápido que esto suena a robot
 
 
 def _gemini_fit(wav: Path, text: str) -> Path:
-    """Quita silencios largos al inicio/final/medio y acelera hasta ~140 ppm (Gemini con estilo «pausada» lee a ~50 ppm
-    y un vídeo de 3,5 min salía de 9,7 min, lo que hunde la retención y rompe el límite de 60 s de los Shorts)."""
+    """Recorta silencio inicial/final y COMPRIME (no borra) las pausas largas a ~0,35 s, para que queden pausas naturales entre
+    frases. Antes se borraban todas las pausas >0,45 s y se aceleraba hasta 1,6x: la voz sonaba corrida y robótica.
+    Solo acelera (máx. 1,12x) si la lectura es muy lenta."""
     fit = wav.with_suffix(".fit.wav")
     words = len(text.split())
     if not fit.exists():
         trimmed = wav.with_suffix(".trim.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB",
+                        "silenceremove=start_periods=1:start_threshold=-45dB:"
+                        "stop_periods=-1:stop_duration=0.8:stop_silence=0.35:stop_threshold=-45dB",
                         str(trimmed)], check=True)
         d = wav_duration(trimmed)
-        wpm = words / (d / 60) if d > 0 else TARGET_FALLBACK
-        tempo = min(1.6, max(1.0, GEMINI_TARGET_WPM / wpm))
+        wpm = words / (d / 60) if d > 0 else GEMINI_TARGET_WPM
+        tempo = min(MAX_TEMPO, max(1.0, GEMINI_TARGET_WPM / wpm))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(trimmed), "-af", f"atempo={tempo:.3f}", str(fit)], check=True)
-        print(f"  voz: {words} palabras, {wav_duration(wav):.1f}s bruto -> {d:.1f}s sin silencios ({wpm:.0f} ppm) -> {wav_duration(fit):.1f}s (x{tempo:.2f})")
+        print(f"  voz: {words} palabras, {wav_duration(wav):.1f}s bruto -> {d:.1f}s recortado ({wpm:.0f} ppm) -> {wav_duration(fit):.1f}s (x{tempo:.2f})")
         trimmed.unlink()
     return fit
 
 
-TARGET_FALLBACK = GEMINI_TARGET_WPM
 
 
 def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
@@ -156,7 +171,7 @@ def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
     cache, done = _gemini_cache_dir(outdir), 0
     for t in texts:
         try:
-            had = (cache / (hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{t}".encode()).hexdigest()[:20] + ".wav")).exists()
+            had = (cache / f"{_key(t, False)}.wav").exists() or (cache / f"{_key(t, True)}.wav").exists()
             _gemini_scene(t, cache)
             done += 0 if had else 1
         except GeminiQuota as e:

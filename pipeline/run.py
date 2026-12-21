@@ -71,6 +71,18 @@ def main(force_classic: bool = False) -> None:
     style = meta["style"]
     anim = {} if force_classic else meta.get("animation", {})  # {"parallax": true, "sound": true}; sin esto, producción clásica
 
+    # 0. Claridad del guion (informativo; CLARIDAD_ESTRICTO=1 bloquea con errores)
+    try:
+        import claridad
+        res = claridad.revisar(meta)
+        for nivel, n, msg in res:
+            if nivel != "idea":
+                print(f"[claridad {nivel}] escena {n}: {msg}")
+        if os.environ.get("CLARIDAD_ESTRICTO") == "1" and any(r[0] == "error" for r in res):
+            sys.exit("El guion tiene frases ilegibles al oído (ver [claridad error]); reescribir según docs/claridad.md.")
+    except ImportError:
+        pass
+
     # 1. Escenas únicas: ni dentro del vídeo ni respecto a los vídeos anteriores.
     registry = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
     keys = [images.prompt_key(s["prompt"]) for s in scenes]

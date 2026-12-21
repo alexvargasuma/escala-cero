@@ -16,7 +16,7 @@
  "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
  "scenes": [
   {
-   "narration": "El mar se retiró, y la gente fue a mirar. Minutos después, una pared de agua de hasta 30 metros mató a 230.000 personas en 14 países.",
+   "narration": "El mar se retiró, y la gente fue a mirar. Minutos después llegó una ola gigante, de hasta 30 metros: tan alta como un edificio de diez pisos. Murieron 230.000 personas en catorce países.",
    "prompt": "Wide empty sandy tropical beach with the sea pulled far back, wet seabed exposed with stranded boats, tiny people walking toward the water, distant dark line on the horizon",
    "chapter": "Introducción",
    "sfx": [
@@ -35,14 +35,14 @@
    "shake": 6
   },
   {
-   "narration": "Esta es la historia real del tsunami del océano Índico. 26 de diciembre de 2004. Minuto a minuto.",
+   "narration": "Esta es la historia real del tsunami del océano Índico: una ola gigante provocada por un terremoto bajo el mar. Ocurrió el 26 de diciembre de 2004, y vamos a contarla minuto a minuto.",
    "prompt": "Vintage calendar page showing late December lying on a wooden table beside a tropical seashell and an old map of the Indian Ocean",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "07:58 de la mañana, hora local. Frente a la isla de Sumatra, dos placas de la Tierra llevan siglos atascadas. Y de pronto, se sueltan.",
+   "narration": "Son las 07:58 de la mañana, hora local, frente a la isla indonesia de Sumatra. Allí, bajo el mar, se tocan dos placas: enormes bloques de roca que forman la corteza de la Tierra. Llevan siglos atascadas, y de pronto se sueltan.",
    "prompt": "Cross-section illustration of two tectonic plates under the ocean, one slipping beneath the other, red glowing stress line at the contact, deep blue water above",
    "chapter": "El terremoto",
    "sfx": [
@@ -59,7 +59,7 @@
    ]
   },
   {
-   "narration": "El fondo marino se rompe a lo largo de 1.300 kilómetros. Magnitud 9,1. Uno de los terremotos más fuertes jamás registrados.",
+   "narration": "El choque provoca un terremoto de magnitud 9,1, en la escala que mide su fuerza: uno de los más potentes jamás registrados. El fondo del mar se rompe a lo largo de 1.300 kilómetros, más que España de punta a punta.",
    "prompt": "Long fracture line crossing a seafloor map, glowing red along 1300 kilometers, small island of Sumatra at the edge",
    "sfx": [
     "impact",
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "narration": "La tierra tiembla durante ocho, nueve, diez minutos. En Banda Aceh, la gente se agarra a las paredes. Creen que lo peor ya ha pasado.",
+   "narration": "La tierra tiembla durante casi 10 minutos, una eternidad. En Banda Aceh, la gran ciudad del norte de Sumatra, la gente se agarra a las paredes. Cuando para, creen que lo peor ya ha pasado.",
    "prompt": "Streets of an Indonesian coastal city at dawn, cracked walls, people clutching doorframes, dust rising, palm trees swaying",
    "sfx": [
     "rumble"
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "narration": "Pero bajo el mar, el suelo se ha levantado varios metros de golpe. Y ha empujado hacia arriba toda el agua que tenía encima.",
+   "narration": "Lo peor aún no ha llegado. Bajo el mar, el fondo se ha levantado varios metros de golpe. Al subir, empuja hacia arriba toda el agua que tiene encima. Así nace el tsunami.",
    "prompt": "Illustration of the seafloor thrusting upward and a huge dome of water rising above it, concentric rings spreading across the ocean surface",
    "chapter": "La ola",
    "sfx": [
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "narration": "En mar abierto, la ola apenas se nota. Pero avanza a la velocidad de un avión: unos 800 kilómetros por hora.",
+   "narration": "En mar abierto, la ola del tsunami apenas se nota: un pescador podría tenerla debajo y no darse cuenta. Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora.",
    "prompt": "Open ocean at sunrise with a barely visible long low swell, a lone fishing boat riding it unaware, faint speed lines across the water",
    "sfx": [
     "wind"
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "narration": "En menos de media hora, el agua alcanza Sumatra. En algunos tramos del norte, la ola llega a los 30 metros.",
+   "narration": "Menos de media hora después del gran terremoto de 2004, el tsunami golpea la costa de Sumatra, en Indonesia. En algunos tramos del norte, la ola alcanza 30 metros: tan alta como un edificio de diez pisos.",
    "prompt": "Towering dark green wave rising above coconut palms and low houses on a tropical coastline, tiny figures running inland",
    "chapter": "Sumatra",
    "sfx": [
@@ -139,7 +139,7 @@
    ]
   },
   {
-   "narration": "Pueblos enteros desaparecen. Solo en la región de Aceh mueren unas 170.000 personas.",
+   "narration": "La ola del tsunami borra pueblos enteros de la costa: a veces solo queda en pie la mezquita. En la región de Aceh, al norte de Sumatra, mueren unas 170.000 personas: casi tres de cada cuatro víctimas.",
    "prompt": "Empty flat ground where a coastal town stood, only concrete foundations and a single mosque standing amid debris, gray sky",
    "sfx": [
     "wind"
@@ -155,14 +155,14 @@
    ]
   },
   {
-   "narration": "Y la ola sigue. Cruza el océano hacia países donde nadie ha sentido el terremoto.",
+   "narration": "La ola no se detiene en Sumatra. Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el terremoto y nadie sabe lo que se acerca.",
    "prompt": "Map view of the Indian Ocean with expanding circular wave fronts moving from Sumatra toward Thailand, Sri Lanka, India and Africa",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "Dos horas después, en Tailandia, las playas están llenas de turistas. Es el día después de Navidad. Una mañana de vacaciones.",
+   "narration": "Es 26 de diciembre, el día después de Navidad. En las playas de Tailandia, unas dos horas después del terremoto, el sol brilla y todo está lleno de turistas.",
    "prompt": "Crowded sunny Thai beach with umbrellas, longtail boats and tourists, calm turquoise sea, postcard colors",
    "chapter": "Tailandia",
    "sfx": [
@@ -179,14 +179,14 @@
    ]
   },
   {
-   "narration": "Entonces, el mar se retira. Barcos varados. Peces saltando sobre la arena. Mucha gente se acerca a mirar.",
+   "narration": "De repente, el mar se retira mucho más allá de la marea baja. Quedan barcos varados y peces saltando sobre la arena. Es la señal de que llega la ola, pero mucha gente no lo sabe y se acerca a mirar.",
    "prompt": "Wide shot of exposed wet seabed with flopping fish and stranded boats, a crowd of tiny people walking out onto the sand, odd flat light",
    "sfx": [
     "rumble"
    ]
   },
   {
-   "narration": "Pero una niña de diez años, Tilly Smith, reconoce lo que está viendo. Dos semanas antes, en clase de geografía, le habían enseñado qué es un tsunami.",
+   "narration": "En diciembre de 2004, Tilly Smith, una niña británica de 10 años, está de vacaciones en una playa de Tailandia. Ve el mar retirarse y lo reconoce. Dos semanas antes, en clase de geografía, le enseñaron que eso anuncia un tsunami, una ola gigante.",
    "prompt": "Young girl on a beach pointing at the retreating sea, her worried parents beside her, bubbling foam on the water, soft morning light",
    "sfx": [
     "whoosh"
@@ -203,7 +203,7 @@
    ]
   },
   {
-   "narration": "Avisa a sus padres. Ellos avisan al hotel. La playa de Maikhao se vacía a tiempo, y allí no muere nadie.",
+   "narration": "Tilly avisa a sus padres, y ellos avisan al personal del hotel. Desalojan la playa de Maikhao, en la isla de Phuket, justo a tiempo. Cuando llega la ola, allí no muere nadie.",
    "prompt": "Hotel staff waving guests away from a beach toward a concrete building, people running up a staircase, distant white line on the sea",
    "sfx": [
     "impact"
@@ -219,7 +219,7 @@
    ]
   },
   {
-   "narration": "Unas dos horas después del terremoto, la ola llega a Sri Lanka, a más de 1.500 kilómetros del epicentro. Nadie la espera.",
+   "narration": "Unas dos horas después del terremoto, la ola llega a Sri Lanka, una isla al sur de la India. Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor. Allí nadie la espera.",
    "prompt": "Coastal road and railway in Sri Lanka at mid-morning, brown water surging between palm trees and shops, vehicles floating",
    "chapter": "Sri Lanka",
    "sfx": [
@@ -238,7 +238,7 @@
    ]
   },
   {
-   "narration": "El tren «Reina del Mar», abarrotado de pasajeros, está detenido junto a la costa. La ola lo levanta y lo arrastra. Mueren cerca de 1.700 personas.",
+   "narration": "Durante el tsunami de 2004, en Sri Lanka, un tren de pasajeros llamado Reina del Mar está parado junto a la costa. Va abarrotado. La ola lo levanta y lo arrastra entre las palmeras. Mueren cerca de 1.700 personas.",
    "prompt": "Blue passenger train derailed and tilted among palm trees and flood water, carriages stacked against trees, debris everywhere",
    "sfx": [
     "impact"
@@ -254,7 +254,7 @@
    ]
   },
   {
-   "narration": "Es el peor accidente ferroviario de la historia. En todo Sri Lanka mueren unas 35.000 personas.",
+   "narration": "El desastre del Reina del Mar es el peor accidente ferroviario de la historia. Y es solo una parte: en todo Sri Lanka, el tsunami mata a unas 35.000 personas.",
    "prompt": "Silent railway embankment with torn tracks leading into the sea, an overturned carriage, gray overcast sky",
    "sfx": [
     "wind"
@@ -270,7 +270,7 @@
    ]
   },
   {
-   "narration": "Y nadie ha avisado. En el océano Índico no existe ningún sistema de alerta. En Hawái detectan el terremoto, pero no saben a quién llamar.",
+   "narration": "En 2004, el océano Índico no tiene ningún sistema de alerta de tsunamis. Por eso nadie avisa a las costas de que se acerca la ola. En Hawái, un centro de alertas del Pacífico detecta el terremoto, pero no sabe a quién llamar.",
    "prompt": "Empty control room with seismograph readouts spiking, a phone ringing on a desk, wall map of the Pacific with warning buoys but none in the Indian Ocean",
    "chapter": "Sin aviso",
    "sfx": [
@@ -287,14 +287,14 @@
    ]
   },
   {
-   "narration": "Mientras, en las islas, los moken ven retirarse el mar. Recuerdan las historias de sus abuelos y suben a las colinas. Casi todos se salvan.",
+   "narration": "Algunos, en cambio, sí sabían qué hacer. Los moken, un pueblo de pescadores que vive en barcas entre las islas de Tailandia, ven retirarse el mar. Recuerdan las historias de sus abuelos, suben a las colinas y casi todos se salvan.",
    "prompt": "Fishing people leading children and elders up a forested hillside, wooden boats left below on a bare seabed, sea receding in the distance",
    "sfx": [
     "wind"
    ]
   },
   {
-   "narration": "Unas siete horas después, la ola llega a Somalia, a casi 5.000 kilómetros. Mueren cientos de personas que ni siquiera sabían que había habido un terremoto.",
+   "narration": "En África, la ola llega a Somalia unas siete horas después del gran terremoto de 2004 en Sumatra. Ha cruzado todo el océano Índico: casi 5.000 kilómetros. Allí mueren cientos de personas que ni siquiera sabían que había habido un terremoto.",
    "prompt": "Remote East African fishing village on a dry coast, small boats thrown onto the shore, villagers looking at the sea, hazy afternoon light",
    "chapter": "África",
    "sfx": [
@@ -313,7 +313,7 @@
    ]
   },
   {
-   "narration": "En total, unas 230.000 personas murieron en catorce países. Uno de los desastres naturales más mortíferos de la historia.",
+   "narration": "En total, el tsunami mató a unas 230.000 personas en catorce países, de Indonesia a África. Es uno de los desastres naturales más mortíferos de la historia.",
    "prompt": "Map of the Indian Ocean with fourteen coastlines highlighted in red, faint wave arrows converging, muted palette",
    "chapter": "Lo que cambió",
    "sfx": [
@@ -330,7 +330,7 @@
    ]
   },
   {
-   "narration": "Desde 2006, el Índico tiene su propio sistema de alerta. Boyas y sensores que avisan en minutos.",
+   "narration": "Tras el tsunami de 2004, el océano Índico por fin tiene su propio sistema de alerta, que funciona desde 2006. Boyas en alta mar y sensores en el fondo detectan la ola y avisan a las costas en minutos.",
    "prompt": "Deep sea buoy floating on blue water with a small antenna and solar panel, satellite dish glowing above, calm horizon",
    "sfx": [
     "wind"
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "narration": "Si algún día estás en una playa y el mar se retira de golpe, no vayas a mirar. Corre hacia arriba, lejos de la costa. En el siguiente vídeo, otro desastre que nadie quiso ver venir.",
+   "narration": "La mejor alarma es reconocer la señal. Si algún día estás en una playa y el mar se retira de golpe, no vayas a mirar. Corre hacia un lugar alto, lejos de la costa. En el próximo vídeo, otro desastre que nadie quiso ver venir.",
    "prompt": "Tropical beach with a clear tsunami evacuation sign pointing uphill, palm trees, a path leading up toward green hills, golden evening light",
    "sfx": [
     "wind"
@@ -419,7 +419,7 @@
     15,
     16
    ],
-   "title": "La ola arrastró un tren con 1.500 personas en Sri Lanka #Shorts",
+   "title": "La ola arrastró un tren con 1.700 muertos en Sri Lanka #Shorts",
    "publish_offset_hours": 43,
    "description": "El tren Reina del Mar: el peor accidente ferroviario de la historia, durante el tsunami de 2004."
   },

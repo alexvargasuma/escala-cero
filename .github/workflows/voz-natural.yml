@@ -1,0 +1,35 @@
+name: Voz natural (muestra antes/después)
+on:
+  workflow_dispatch:
+    inputs:
+      escenas:
+        description: "Escenas (base 0, separadas por comas)"
+        default: "2,3,4"
+      estilos:
+        description: "Variantes de estilo a probar"
+        default: "estilo_A,estilo_B"
+permissions:
+  contents: write
+jobs:
+  muestra:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Generar muestra
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ESCENAS: ${{ inputs.escenas }}
+          ESTILOS: ${{ inputs.estilos }}
+        working-directory: .
+        run: PYTHONPATH=pipeline python pipeline/voz_natural.py pipeline/voz_natural_textos.json
+      - name: Guardar
+        run: |
+          ls -la demo/voz-natural
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo/voz-natural
+          git commit -m "Muestra de voz natural antes/después" && git pull --rebase origin main && git push origin HEAD:main

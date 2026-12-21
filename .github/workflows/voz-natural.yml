@@ -7,7 +7,7 @@ on:
         default: "2,3,4"
       estilos:
         description: "Variantes de estilo a probar"
-        default: "estilo_A,estilo_B"
+        default: "corto_C,tono_D,estilo_B"
 permissions:
   contents: write
 jobs:
@@ -24,6 +24,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ESCENAS: ${{ inputs.escenas }}
           ESTILOS: ${{ inputs.estilos }}
+          BASE: '0'
         working-directory: .
         run: PYTHONPATH=pipeline python pipeline/voz_natural.py pipeline/voz_natural_textos.json
       - name: Guardar

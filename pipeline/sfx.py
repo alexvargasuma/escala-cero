@@ -146,10 +146,15 @@ def mix(wavs: list[Path], durations: list[float], scenes: list[dict], out_wav: P
                 sfx[a:a + len(x)] += x[: total - a] * gain
     mixed = voice * 1.0
     if with_sound:
-        mixed += sfx * 0.22
+        # Ducking: música y efectos bajan bajo la voz (la voz se entiende mejor) y suben en las pausas.
+        win = int(0.25 * SR)
+        env = np.convolve(np.abs(voice), np.ones(win) / win, mode="same")
+        duck = 1.0 - 0.65 * np.clip(env / 0.05, 0.0, 1.0)  # 1 = sin voz, 0,35 = voz sonando
+        duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
+        mixed += sfx * 0.22 * (0.45 + 0.55 * duck)
         m = music(total / SR, mood)
         k = min(len(m), len(mixed))
-        mixed[:k] += m[:k] * 0.07
+        mixed[:k] += m[:k] * 0.10 * duck[:k]
     mixed = mixed[: total - SR + int(0.5 * SR)]
     pcm = (np.clip(mixed, -1, 1) * 32767).astype("<i2").tobytes()
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", str(out_wav)],

@@ -21,7 +21,21 @@ STYLES = {
     "estilo_A": "Narra como un buen documental: cercano, con ritmo natural y pausas breves entre ideas. Texto:",
     "estilo_B": "Dilo con voz natural y tranquila, como contándole una historia real a un amigo, sin prisa ni tono de robot:",
 }
-CHOSEN = os.environ.get("ESTILOS", "estilo_A,estilo_B").split(",")
+STYLES.update({"corto_C": "Con tensión contenida:", "tono_D": ""})  # tono_D: tono por escena (ver tono())
+CHOSEN = os.environ.get("ESTILOS", "corto_C,tono_D,estilo_B").split(",")
+
+
+def tono(text: str, i: int, n: int) -> str:
+    """Indicación MUY corta según la escena (el prefijo largo alarga la lectura >50 %)."""
+    if i == 0:
+        return "Directo y con gancho:"
+    if "?" in text:
+        return "Con intriga, entonación de pregunta:"
+    if i == n - 1:
+        return "Cercano, para cerrar:"
+    if any(w in text.lower() for w in ("mueren", "murieron", "muertos", "mata", "desaparecen", "arrastra")):
+        return "Grave y serio:"
+    return "Con tensión contenida:"
 informe = []
 
 
@@ -46,11 +60,15 @@ def concat(wavs, name):
                     "-b:a", "128k", str(OUT / f"{name}.mp3")], check=True)
 
 
-def variante(name, textos, style, viejo):
+def variante(name, textos, style, viejo, por_escena=False, todas=None):
     tts.GEMINI_STYLE = style
+    if style or por_escena:  # con estilo la lectura se alarga: se compensa con algo más de ritmo (máx. 1,25x)
+        tts.MAX_TEMPO = 1.25
     cache = tts._gemini_cache_dir(WORK / name / "voice")
     wavs = []
-    for t in textos:
+    for k, t in enumerate(textos):
+        if por_escena:
+            tts.GEMINI_STYLE = tono(t, ESCENAS[k], len(todas))
         try:
             raw = tts._gemini_scene(t, cache)
         except Exception as e:  # noqa: BLE001
@@ -59,7 +77,7 @@ def variante(name, textos, style, viejo):
             return
         brut = tts.wav_duration(raw)
         w = old_fit(raw, t) if viejo else tts._gemini_fit(raw, t)
-        informe.append({"variante": name, "palabras": len(t.split()), "bruto_s": round(brut, 1), "final_s": round(tts.wav_duration(w), 1)})
+        informe.append({"variante": name, "estilo": tts.GEMINI_STYLE, "palabras": len(t.split()), "bruto_s": round(brut, 1), "final_s": round(tts.wav_duration(w), 1)})
         wavs.append(w)
     concat(wavs, name)
 
@@ -68,10 +86,11 @@ def main():
     WORK.mkdir(parents=True, exist_ok=True)
     antes = json.loads(Path(sys.argv[1]).read_text())["antes"]
     despues = json.loads(Path(sys.argv[1]).read_text())["despues"]
-    variante("1_ANTES", [antes[i] for i in ESCENAS], "", True)
-    variante("2_DESPUES", [despues[i] for i in ESCENAS], "", False)
+    if os.environ.get("BASE", "1") == "1":
+        variante("1_ANTES", [antes[i] for i in ESCENAS], "", True)
+        variante("2_DESPUES", [despues[i] for i in ESCENAS], "", False)
     for st in CHOSEN:
-        variante(f"3_DESPUES_{st}", [despues[i] for i in ESCENAS], STYLES[st], False)
+        variante(f"3_DESPUES_{st}", [despues[i] for i in ESCENAS], STYLES[st], False, por_escena=(st == "tono_D"), todas=despues)
     (OUT / "informe.json").write_text(json.dumps(informe, ensure_ascii=False, indent=1))
 
 

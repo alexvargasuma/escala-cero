@@ -1,0 +1,58 @@
+[
+ {
+  "variante": "1_ANTES",
+  "palabras": 25,
+  "bruto_s": 9.7,
+  "final_s": 9.7
+ },
+ {
+  "variante": "1_ANTES",
+  "palabras": 21,
+  "bruto_s": 9.3,
+  "final_s": 9.0
+ },
+ {
+  "variante": "1_ANTES",
+  "palabras": 25,
+  "bruto_s": 9.2,
+  "final_s": 9.2
+ },
+ {
+  "variante": "2_DESPUES",
+  "palabras": 42,
+  "bruto_s": 17.2,
+  "final_s": 16.8
+ },
+ {
+  "variante": "2_DESPUES",
+  "palabras": 41,
+  "bruto_s": 14.0,
+  "final_s": 13.9
+ },
+ {
+  "variante": "2_DESPUES",
+  "palabras": 35,
+  "bruto_s": 11.3,
+  "final_s": 11.2
+ },
+ {
+  "variante": "3_DESPUES_estilo_A",
+  "palabras": 42,
+  "bruto_s": 26.3,
+  "final_s": 22.5
+ },
+ {
+  "variante": "3_DESPUES_estilo_A",
+  "palabras": 41,
+  "bruto_s": 21.1,
+  "final_s": 18.7
+ },
+ {
+  "variante": "3_DESPUES_estilo_A",
+  "error": "GeminiQuota('HTTP 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+ },
+ {
+  "variante": "3_DESPUES_estilo_B",
+  "error": "GeminiQuota('HTTP 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+ }
+]

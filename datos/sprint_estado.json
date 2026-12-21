@@ -1,13 +1,13 @@
 {
- "dia": 6,
+ "dia": 7,
  "semana": 1,
- "shorts_publicados_desde_inicio": 22,
+ "shorts_publicados_desde_inicio": 25,
  "meta_acumulada_shorts": 14,
- "shorts_en_cola": 9,
- "shorts_programados": 4,
- "vistas_shorts_total": 11702,
- "media_vistas_short": 531.9,
- "mediana_vistas_short": 330,
+ "shorts_en_cola": 13,
+ "shorts_programados": 5,
+ "vistas_shorts_total": 13627,
+ "media_vistas_short": 545.1,
+ "mediana_vistas_short": 481,
  "suscriptores": 16,
  "meta_semana": {
   "n": 1,
@@ -21,7 +21,7 @@
   {
    "id": "fmYpUEAfxfc",
    "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "vistas": 1304
+   "vistas": 1309
   },
   {
    "id": "3hRGztx58Rw",
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 22,
-   "media": 531.9
+   "shorts": 25,
+   "media": 545.1
   },
   "Álvaro (Edge)": {
    "shorts": 2,

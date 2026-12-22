@@ -1,0 +1,38 @@
+name: Revisar vídeo con Gemini
+# Prueba la revisión sobre un vídeo ya publicado (URL pública de YouTube) o un archivo del repo. Informativa: no publica ni borra nada.
+on:
+  workflow_dispatch:
+    inputs:
+      fuente:
+        description: "URL pública de YouTube"
+        default: "https://www.youtube.com/watch?v=KVi_ElfQS5A"
+      guion:
+        description: "Opcional: videos/<id>/video.json con el guion"
+        default: "videos/valdivia-1960/video.json"
+      modelos:
+        description: "Modelos a probar, en orden (vacío = los de por defecto)"
+        default: "gemini-3.8-flash,gemini-3.5-flash"
+permissions:
+  contents: write
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Modelos disponibles (no gasta cuota)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          curl -s -H "x-goog-api-key: $GEMINI_API_KEY" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" | grep '"name"' | grep -i flash || true
+      - name: Revisar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_REVIEW_MODELS: ${{ inputs.modelos }}
+        run: python3 pipeline/revision_gemini.py "${{ inputs.fuente }}" --guion "${{ inputs.guion }}" --salida demo/revision/informe.json --registro demo/revision/registro.json
+      - run: |
+          git config user.name "escala-cero-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demo/revision
+          git commit -m "Informe de revisión Gemini" && git pull --rebase -q origin main && git push origin HEAD:main

@@ -1,0 +1,12 @@
+[
+ {
+  "nombre": "short_1",
+  "fecha": "2026-12-22",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "El fragmento explica de forma clara la dinámica tectónica y el impacto del terremoto de Valdivia de 1960. La locución es precisa pero sintética, y el reloj del inicio no coincide exactamente con la hora mencionada.",
+  "fidelidad": 0.189,
+  "problemas": []
+ }
+]

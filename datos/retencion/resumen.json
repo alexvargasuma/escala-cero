@@ -1,7 +1,39 @@
 {
- "actualizado": "2026-12-21T16:26:01.570767Z",
+ "actualizado": "2026-12-22T14:43:06.132847Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "JEi9a2KPEzk",
+   "titulo": "El calor de enero que hizo reventar un tanque de melaza #Shorts",
+   "publicado": "2026-12-22",
+   "duracion_s": 25,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "46RphFhdOoQ",
+   "titulo": "Pintaron el tanque de marrón para esconder las fugas #Shorts",
+   "publicado": "2026-12-21",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "JG80Up0KWpE",
+   "titulo": "12.000 toneladas de melaza en un tanque que nadie probó #Shorts",
+   "publicado": "2026-12-21",
+   "duracion_s": 20,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "ssgT3U5ML7A",
+   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
+   "publicado": "2026-12-21",
+   "duracion_s": 248,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "D1igwaHtoAk",
    "titulo": "La ola de 46 metros que borró pueblos enteros #Shorts",
@@ -55,8 +87,11 @@
    "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
    "publicado": "2026-12-19",
    "duracion_s": 21,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -44.5,
+   "alerta_s3": false,
+   "final_pct": 54.0
   },
   {
    "id": "ozZGQwS7z14",
@@ -71,24 +106,33 @@
    "titulo": "Al amanecer, Armero ya no existía #Shorts",
    "publicado": "2026-12-19",
    "duracion_s": 26,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -32.4,
+   "alerta_s3": false,
+   "final_pct": 37.6
   },
   {
    "id": "hzQ7AvWuwAg",
    "titulo": "Faltan 8 horas para que el lodo borre una ciudad #Shorts",
    "publicado": "2026-12-19",
    "duracion_s": 32,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -5.8,
+   "alerta_s3": false,
+   "final_pct": 17.9
   },
   {
    "id": "kHTHqn5-T4E",
    "titulo": "La radio les pidió calma 8 horas antes del desastre #Shorts",
    "publicado": "2026-12-19",
    "duracion_s": 36,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -62.5,
+   "alerta_s3": false,
+   "final_pct": 66.7
   },
   {
    "id": "NZZUHf_2-FM",
@@ -97,9 +141,9 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -11.6,
+   "perdida_s3": -12.7,
    "alerta_s3": false,
-   "final_pct": 17.1
+   "final_pct": 19.4
   },
   {
    "id": "aC-XyNB__tI",
@@ -108,9 +152,9 @@
    "duracion_s": 31,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -9.4,
+   "perdida_s3": -17.0,
    "alerta_s3": false,
-   "final_pct": 15.6
+   "final_pct": 26.5
   },
   {
    "id": "uauP5vxSgwQ",
@@ -127,9 +171,9 @@
    "duracion_s": 39,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -23.4,
+   "perdida_s3": -24.4,
    "alerta_s3": false,
-   "final_pct": 36.5
+   "final_pct": 38.2
   },
   {
    "id": "aPKU_luj36w",
@@ -138,9 +182,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -19.4,
+   "perdida_s3": -19.1,
    "alerta_s3": false,
-   "final_pct": 29.8
+   "final_pct": 29.4
   },
   {
    "id": "ZCj5rsBLG9Q",
@@ -149,9 +193,9 @@
    "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -26.4,
+   "perdida_s3": -25.6,
    "alerta_s3": false,
-   "final_pct": 31.5
+   "final_pct": 30.5
   },
   {
    "id": "erzm2znJEjc",
@@ -173,7 +217,7 @@
    "estado": "ok",
    "perdida_s3": -35.4,
    "alerta_s3": false,
-   "final_pct": 48.7
+   "final_pct": 48.6
   },
   {
    "id": "pj96Lvs-eHI",
@@ -193,7 +237,7 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.6,
+   "perdida_s3": -24.5,
    "alerta_s3": false,
    "final_pct": 31.6
   },

@@ -1,0 +1,54 @@
+{
+ "transcripcion": [
+  {
+   "t": "00:00",
+   "texto": "Domingo 22 de mayo de 1960, 15:11."
+  },
+  {
+   "t": "00:04",
+   "texto": "Bajo el océano Pacífico, la placa de Nazca lleva siglos empujándose por debajo de Sudamérica, atascada. Ese domingo se suelta."
+  },
+  {
+   "t": "00:12",
+   "texto": "La fractura se abre a lo largo de más de 1000 kilómetros, como una cremallera que se rasga de norte a sur."
+  },
+  {
+   "t": "00:18",
+   "texto": "En Valdivia, los edificios se balancean, se agrietan y caen."
+  },
+  {
+   "t": "00:23",
+   "texto": "Ocho minutos. Cuenta ocho minutos en tu cabeza y piensa que el suelo no para en ningún momento."
+  },
+  {
+   "t": "00:28",
+   "texto": "La energía liberada fue unas 25 veces mayor que la del terremoto de Chile de 2010."
+  }
+ ],
+ "nota_global": 7.5,
+ "resumen": "El fragmento explica de forma clara la dinámica tectónica y el impacto del terremoto de Valdivia de 1960. La locución es precisa pero sintética, y el reloj del inicio no coincide exactamente con la hora mencionada.",
+ "problemas": [
+  {
+   "tipo": "imagen_no_cuadra",
+   "t": "00:00",
+   "cita": "15:11 en la locución frente a las 9:56 en el reloj",
+   "gravedad": "baja",
+   "confianza": 0.9,
+   "propuesta": "Ajustar la ilustración del reloj para que señale las 15:11 (3:11)."
+  },
+  {
+   "tipo": "voz_robotica",
+   "t": "00:00",
+   "cita": "Locución sintética constante",
+   "gravedad": "baja",
+   "confianza": 0.85,
+   "propuesta": "Añadir inflexiones de voz más dramáticas o emplear un locutor humano."
+  }
+ ],
+ "modelo": "gemini-3.5-flash",
+ "fidelidad_guion": {
+  "coincide": 0.189,
+  "palabras_guion": 435,
+  "no_oidas": []
+ }
+}

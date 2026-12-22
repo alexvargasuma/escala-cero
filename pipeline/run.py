@@ -6,7 +6,9 @@ Uso: python pipeline/run.py videos/valdivia-1960/video.json [--upload] [--publis
 import argparse
 import os
 import json
+import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -201,12 +203,31 @@ def main(force_classic: bool = False) -> None:
         print(f"short {n}: {path.name} ({secs:.0f}s) {'curado' if manual else 'auto'}: {sh['title']}")
     (cola_dir / "manifest.json").write_text(json.dumps({"video": meta["id"], "tags": meta.get("tags", []), "publish_at": args.publish_at, "voz": f"{tts.GEMINI_VOICE}", "shorts": shorts},
                                                        ensure_ascii=False, indent=1), encoding="utf-8")
+    # 5b. Revisión Gemini de los Shorts curados (máx. 4 por vídeo para cuidar la cuota gratuita; informativa)
+    if os.environ.get("GEMINI_API_KEY") and not os.environ.get("REVISION_OFF") and not args.solo_shorts:
+        for sh in [x for x in shorts if x["manual"]][:4]:
+            try:
+                subprocess.run([sys.executable, str(ROOT / "pipeline" / "revision_gemini.py"), str(cola_dir / sh["archivo"]), "--registro",
+                                str(ROOT / "datos" / "revisiones.json"), "--nombre", Path(sh["archivo"]).stem], timeout=900, check=False)
+            except Exception as e:  # noqa: BLE001
+                print(f"AVISO: revisión de Short omitida: {e!r}")
+            time.sleep(10)
+
     if args.solo_shorts:
         print(f"reciclaje: {len(shorts)} Shorts nuevos listos para la cola")
         return
 
     # 6. Miniaturas
     thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])])
+
+    # 6b. Revisión con Gemini (informativa: un fallo, un 503 o falta de cuota NUNCA impide publicar; no usa la cuota de voz)
+    if os.environ.get("GEMINI_API_KEY") and not os.environ.get("REVISION_OFF"):
+        try:
+            subprocess.run([sys.executable, str(ROOT / "pipeline" / "revision_gemini.py"), str(final), "--guion", args.video_json,
+                            "--salida", str(out / "revision.json"), "--registro", str(ROOT / "datos" / "revisiones.json"), "--nombre", meta["id"]],
+                           timeout=1500, check=False)
+        except Exception as e:  # noqa: BLE001
+            print(f"AVISO: revisión Gemini omitida: {e!r}")
 
     # 7. Subida
     if args.upload:

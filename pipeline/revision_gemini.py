@@ -23,8 +23,9 @@ Busca:
 3. "mezcla": música o efectos que tapan la voz o volumen desequilibrado.
 4. "imagen_no_cuadra": imágenes que no corresponden a lo que se narra, escenas repetidas o artefactos visuales (manos, texto deformado).
 5. "frase_confusa": frases que un oyente no entendería a la primera.
+Además transcribe LITERALMENTE lo que oyes (sin corregir ni usar el guion) en "transcripcion", un trozo por escena aproximadamente, con su minuto. Sé exigente con la nota: 10 solo si no hay nada que mejorar; una voz sintética sin emoción vale como máximo 7.
 Formato exacto:
-{"nota_global": 0-10, "resumen": "2 frases",
+{"transcripcion": [{"t": "mm:ss", "texto": "..."}], "nota_global": 0-10, "resumen": "2 frases",
  "problemas": [{"tipo": "ininteligible|voz_robotica|mezcla|imagen_no_cuadra|frase_confusa", "t": "mm:ss", "cita": "lo que se oye o se ve", "gravedad": "alta|media|baja", "confianza": 0-1, "propuesta": "arreglo concreto"}]}
 """
 
@@ -58,6 +59,26 @@ def subir(path):
     raise RuntimeError("tiempo agotado procesando el archivo")
 
 
+def _pal(t):
+    import re, unicodedata
+    t = unicodedata.normalize("NFD", t.lower())
+    return re.findall(r"[a-z0-9ñ]+", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+
+
+def fidelidad(guion, trans):
+    """Objetivo e independiente del juicio del modelo: qué parte de las palabras del guion aparece en lo que Gemini OYE."""
+    import difflib
+    esc = json.loads(Path(guion).read_text(encoding="utf-8")).get("scenes", [])
+    a = _pal(" ".join(s.get("narration", "") for s in esc))
+    b = _pal(" ".join(x.get("texto", "") for x in trans))
+    if not a or not b:
+        return None
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    ok = sum(bl.size for bl in sm.get_matching_blocks())
+    perdidas = [" ".join(a[i1:i2]) for tag, i1, i2, _, _ in sm.get_opcodes() if tag in ("delete", "replace") and i2 - i1 <= 6]
+    return {"coincide": round(ok / len(a), 3), "palabras_guion": len(a), "no_oidas": perdidas[:40]}
+
+
 def revisar(fuente, guion=None):
     tmp = None
     if fuente.startswith("http"):
@@ -76,17 +97,23 @@ def revisar(fuente, guion=None):
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     ultimo = None
     for m in MODELOS:
-        try:
-            j = json.load(_req(f"{API}/v1beta/models/{m}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json"}, timeout=900))
-            out = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
-            informe = json.loads(out)
-            informe["modelo"] = m
-            return informe
-        except urllib.error.HTTPError as e:
-            ultimo = f"{m}: HTTP {e.code} {e.read()[:300]!r}"
-        except Exception as e:  # noqa: BLE001
-            ultimo = f"{m}: {e!r}"[:400]
-        print("AVISO revisión:", ultimo, flush=True)
+        for intento in range(3):  # 503 = modelo saturado: se reintenta antes de pasar al siguiente
+            try:
+                j = json.load(_req(f"{API}/v1beta/models/{m}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json"}, timeout=900))
+                out = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
+                informe = json.loads(out)
+                informe["modelo"] = m
+                if guion:
+                    informe["fidelidad_guion"] = fidelidad(guion, informe.get("transcripcion", []))
+                return informe
+            except urllib.error.HTTPError as e:
+                ultimo = f"{m}: HTTP {e.code} {e.read()[:300]!r}"
+                if e.code not in (500, 503):
+                    break
+            except Exception as e:  # noqa: BLE001
+                ultimo = f"{m}: {e!r}"[:400]
+            print("AVISO revisión:", ultimo, flush=True)
+            time.sleep(20 * (intento + 1))
     raise RuntimeError(ultimo or "sin modelos")
 
 
@@ -101,6 +128,8 @@ def main():
     except Exception as e:  # noqa: BLE001  — informativa: nunca bloquea
         inf = {"error": str(e)[:500]}
         print("AVISO: revisión con Gemini no disponible:", inf["error"])
+    if inf.get("fidelidad_guion"):
+        print("Fidelidad al guion:", inf["fidelidad_guion"]["coincide"], "| no oídas:", inf["fidelidad_guion"]["no_oidas"][:15])
     if "problemas" in inf:
         print(f"Nota {inf.get('nota_global')}/10 ({inf['modelo']}): {inf.get('resumen','')}")
         for p in inf["problemas"]:

@@ -9,6 +9,9 @@ on:
       guion:
         description: "Opcional: videos/<id>/video.json con el guion"
         default: "videos/valdivia-1960/video.json"
+      modelos:
+        description: "Modelos a probar, en orden (vacío = los de por defecto)"
+        default: "gemini-3.8-flash,gemini-3.5-flash"
 permissions:
   contents: write
 jobs:
@@ -25,6 +28,7 @@ jobs:
       - name: Revisar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_REVIEW_MODELS: ${{ inputs.modelos }}
         run: python3 pipeline/revision_gemini.py "${{ inputs.fuente }}" --guion "${{ inputs.guion }}" --salida demo/revision/informe.json
       - run: |
           git config user.name "escala-cero-bot"

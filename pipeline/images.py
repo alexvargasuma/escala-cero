@@ -16,7 +16,11 @@ class QuotaError(RuntimeError):
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
 
 
+SIN_TEXTO = " Purely visual image: no text, no letters, no numbers, no words, no labels, no captions, no signs with writing."
+
+
 def _call(prompt: str, width: int, height: int, steps: int, use_size: bool) -> bytes:
+    prompt = prompt.rstrip() + SIN_TEXTO  # FLUX escribe mal (revisión Gemini 22-dic: «NACCA TECTIC LATE», «CHILLE»); los rótulos los pone el montaje. Solo cambia lo enviado: la caché no se invalida
     account = os.environ["CLOUDFLARE_ACCOUNT_ID"].strip()
     token = os.environ["CLOUDFLARE_API_TOKEN"].strip()
     if not re.fullmatch(r"[0-9a-f]{32}", account):

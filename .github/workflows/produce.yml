@@ -161,5 +161,5 @@ jobs:
         run: |
           git config user.name "escala-cero-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add registry.json
+          git add registry.json datos/revisiones.json
           git commit -m "Registra escenas de ${{ inputs.video || 'valdivia-1960' }}" && git pull --rebase -q && git push

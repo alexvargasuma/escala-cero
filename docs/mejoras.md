@@ -2,6 +2,9 @@
 
 Cada día: un experimento nuevo, evaluación de los anteriores. Datos en `datos/metricas.json`, `datos/mejora.json`, `datos/ab.json`.
 
+## Regla fija: revisión Gemini (22-dic)
+Cada día, leer `datos/revisiones.json` (lo escribe `pipeline/revision_gemini.py` al producir cada largo y sus Shorts curados; ver `docs/revision-gemini.md`): problemas de gravedad alta/media con confianza ≥0,7, nota y `fidelidad` (<0,93 = palabras mal dichas). Convertir cada hallazgo repetido en una corrección de raíz (guion, pronunciación, prompt, mezcla) y anotarla aquí con su efecto. Primer hallazgo (Valdivia): rótulos deformados de FLUX en mapas/diagramas → `images.py` añade «no text, no letters…» a todo prompt nuevo (las imágenes ya en caché, incluidas las del tsunami, no se regeneran); si siguen saliendo, sustituir esas escenas por infografías de código (`infografias.py`) o poner el rótulo en el montaje.
+
 ## Regla fija: prioridad de la cuota de voz (aprobada por Alejandro, 15-dic)
 La cuota diaria gratuita de Gemini TTS (voz Iapetus) se reserva primero para los **vídeos largos programados** y sus Shorts derivados. Los **Shorts sueltos** sobre temas en tendencia se mantienen, pero solo se producen con la cuota sobrante (`python pipeline/cola.py sueltos` devuelve la lista autorizada: vacía mientras haya un largo pendiente en los próximos 8 días) y nunca deben retrasar un estreno. Se registran en `shorts_sueltos` de `cola.json`. La tarea «Mejora continua del canal» debe respetarlo al proponer o producir Shorts nuevos.
 

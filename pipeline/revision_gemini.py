@@ -138,6 +138,16 @@ def main():
         print(f"Nota {inf.get('nota_global')}/10 ({inf['modelo']}): {inf.get('resumen','')}")
         for p in inf["problemas"]:
             print(f"- [{p.get('gravedad')}] {p.get('t')} {p.get('tipo')}: {p.get('cita')} → {p.get('propuesta')} (conf. {p.get('confianza')})")
+    if "--registro" in a:  # historial que lee la mejora continua (datos/revisiones.json)
+        reg = Path(a[a.index("--registro") + 1])
+        nombre = a[a.index("--nombre") + 1] if "--nombre" in a else Path(a[0]).stem
+        lista = json.loads(reg.read_text(encoding="utf-8")) if reg.exists() else []
+        lista = [x for x in lista if x.get("nombre") != nombre]
+        lista.append({"nombre": nombre, "fecha": time.strftime("%Y-%m-%d", time.gmtime()), "modelo": inf.get("modelo"), "error": inf.get("error"),
+                      "nota": inf.get("nota_global"), "resumen": inf.get("resumen"),
+                      "fidelidad": (inf.get("fidelidad_guion") or {}).get("coincide"),
+                      "problemas": [p for p in inf.get("problemas", []) if p.get("gravedad") in ("alta", "media") and (p.get("confianza") or 0) >= 0.7]})
+        reg.write_text(json.dumps(lista[-200:], ensure_ascii=False, indent=1), encoding="utf-8")
     if salida:
         Path(salida).parent.mkdir(parents=True, exist_ok=True)
         Path(salida).write_text(json.dumps(inf, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -13,7 +13,7 @@ import json, os, subprocess, sys, tempfile, time, urllib.error, urllib.request
 from pathlib import Path
 
 API = "https://generativelanguage.googleapis.com"
-MODELOS = [m.strip() for m in os.environ.get("GEMINI_REVIEW_MODELS", "gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash").split(",") if m.strip()]
+MODELOS = [m.strip() for m in (os.environ.get("GEMINI_REVIEW_MODELS") or "gemini-3.8-flash,gemini-3.5-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 
 PROMPT = """Eres el revisor de calidad de un canal de YouTube en español de documentales animados sobre desastres e historia real.
 Escucha y mira el vídeo entero y devuelve SOLO un JSON. Sé concreto y honesto: si no estás seguro, di baja confianza; no inventes fallos.

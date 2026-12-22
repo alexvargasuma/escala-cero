@@ -1,0 +1,29 @@
+name: Prueba de escenas animadas (solo mide el render)
+on:
+  push:
+    branches: [claude/project-thread-lorq0w]
+    paths: [pipeline/animadas.py, .github/workflows/prueba-animadas.yml]
+permissions: {contents: read}
+jobs:
+  medir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: (sudo apt-get update || true) && sudo apt-get install -y ffmpeg libegl1 libgl1
+      - run: pip install skia-python numpy opencv-python-headless
+      - name: Medir
+        working-directory: pipeline
+        run: |
+          nproc
+          python - <<'P'
+          import time, animadas as A
+          from pathlib import Path
+          D = dict(energia=6.76, mar_se_retira=9.96, bajan_a_mirar=2.96, muro_de_agua=9.72, tierra_hundida=7.08, cruza_pacifico=6.96)
+          t0 = time.time()
+          for k, d in D.items():
+              s = time.time(); A.render(k, d, Path(f"/tmp/{k}.mp4")); print(k, d, "->", round(time.time() - s, 1), "s", flush=True)
+          print("TOTAL", round(sum(D.values()), 1), "s de vídeo en", round(time.time() - t0, 1), "s")
+          P

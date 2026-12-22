@@ -114,16 +114,17 @@ def _gemini_call(text: str) -> bytes:
     raise RuntimeError(f"Gemini TTS falló tras reintentos: {last}")
 
 
-def _key(text: str, spoken: bool) -> str:
+def _key(text: str, spoken: bool, style: str | None = None) -> str:
     t = pronunciacion.hablado(text) if spoken else text
-    return hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}|{t}".encode()).hexdigest()[:20]
+    st = GEMINI_STYLE if style is None else style
+    return hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{st}|{t}".encode()).hexdigest()[:20]
 
 
 def _gemini_scene(text: str, cache: Path) -> Path:
     # Compatibilidad: voces ya generadas con el texto crudo (vídeos publicados, reciclaje de Shorts) se reutilizan.
-    legacy = cache / f"{_key(text, False)}.wav"
-    if legacy.exists() and legacy.stat().st_size > 4000:
-        return legacy
+    for legacy in (cache / f"{_key(text, False)}.wav", cache / f"{_key(text, False, '')}.wav"):  # con y sin estilo
+        if legacy.exists() and legacy.stat().st_size > 4000:
+            return legacy
     h = _key(text, True)
     wav = cache / f"{h}.wav"
     if wav.exists() and wav.stat().st_size > 4000:
@@ -171,7 +172,7 @@ def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
     cache, done = _gemini_cache_dir(outdir), 0
     for t in texts:
         try:
-            had = (cache / f"{_key(t, False)}.wav").exists() or (cache / f"{_key(t, True)}.wav").exists()
+            had = (cache / f"{_key(t, False)}.wav").exists() or (cache / f"{_key(t, False, '')}.wav").exists() or (cache / f"{_key(t, True)}.wav").exists()
             _gemini_scene(t, cache)
             done += 0 if had else 1
         except GeminiQuota as e:

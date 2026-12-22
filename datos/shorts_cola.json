@@ -458,7 +458,7 @@
    "id": "melaza-boston-1919_01-02",
    "video": "melaza-boston-1919",
    "asset": "melaza-boston-1919_01-02.mp4",
-   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston #Shorts",
+   "titulo": "La inundación más absurda de la historia: 8 metros de melaza y 21 muertos #Shorts",
    "descripcion": "Tú estás en Boston y una ola de melaza de 8 metros te alcanza.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "inundación de melaza",
@@ -470,8 +470,9 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-22T00:01:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Una ola de melaza de 8 metros mató a 21 personas en Boston #Shorts"
   },
   {
    "id": "krakatoa-1883_15-19",
@@ -521,7 +522,7 @@
    "id": "melaza-boston-1919_18-20",
    "video": "melaza-boston-1919",
    "asset": "melaza-boston-1919_18-20.mp4",
-   "titulo": "La melaza atrapaba a la gente como arenas movedizas #Shorts",
+   "titulo": "Una ola de melaza a 56 km/h: la gente no pudo huir #Shorts",
    "descripcion": "Por qué nadie pudo escapar de la inundación de melaza de Boston de 1919: 40 % más densa que el agua y espesa con el frío.",
    "tags": [
     "inundación de melaza",
@@ -533,8 +534,9 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-22T00:02:00Z",
+   "estado": "pendiente",
+   "titulo_original": "La melaza atrapaba a la gente como arenas movedizas #Shorts"
   },
   {
    "id": "melaza-boston-1919_05-07",
@@ -574,14 +576,14 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
+   "no_antes": "2026-12-22T00:06:00Z",
    "estado": "pendiente"
   },
   {
    "id": "melaza-boston-1919_24-26",
    "video": "melaza-boston-1919",
    "asset": "melaza-boston-1919_24-26.mp4",
-   "titulo": "La empresa dijo que fue una bomba. No lo fue. #Shorts",
+   "titulo": "La empresa culpó a una bomba. Mintió: 21 muertos por un tanque mal construido #Shorts",
    "descripcion": "Tras la inundación de melaza de Boston, la empresa culpó a los anarquistas. Tres años de juicio demostraron que el tanque era defectuoso.",
    "tags": [
     "inundación de melaza",
@@ -593,14 +595,15 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-22T00:04:00Z",
+   "estado": "pendiente",
+   "titulo_original": "La empresa dijo que fue una bomba. No lo fue. #Shorts"
   },
   {
    "id": "melaza-boston-1919_27-27",
    "video": "melaza-boston-1919",
    "asset": "melaza-boston-1919_27-27.mp4",
-   "titulo": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts",
+   "titulo": "El tanque de Boston guardaba 8,7 millones de litros de melaza #Shorts",
    "descripcion": "¿Sabes qué guarda el tanque más cercano a tu casa?\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "inundación de melaza",
@@ -612,8 +615,9 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-22T00:08:00Z",
+   "estado": "pendiente",
+   "titulo_original": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts"
   },
   {
    "id": "krakatoa-1883_08-10",
@@ -719,7 +723,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T10:05:23Z",
+   "no_antes": "2026-12-22T00:03:00Z",
    "estado": "pendiente"
   },
   {
@@ -738,7 +742,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T10:05:23Z",
+   "no_antes": "2026-12-22T00:05:00Z",
    "estado": "pendiente"
   },
   {
@@ -757,7 +761,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T10:05:23Z",
+   "no_antes": "2026-12-22T00:07:00Z",
    "estado": "pendiente"
   },
   {
@@ -776,7 +780,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-21T10:05:23Z",
+   "no_antes": "2026-12-22T00:00:00Z",
    "estado": "pendiente"
   }
  ]

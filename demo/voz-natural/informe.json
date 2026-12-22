@@ -1,58 +1,65 @@
 [
  {
-  "variante": "1_ANTES",
-  "palabras": 25,
-  "bruto_s": 9.7,
-  "final_s": 9.7
- },
- {
-  "variante": "1_ANTES",
-  "palabras": 21,
-  "bruto_s": 9.3,
-  "final_s": 9.0
- },
- {
-  "variante": "1_ANTES",
-  "palabras": 25,
-  "bruto_s": 9.2,
-  "final_s": 9.2
- },
- {
-  "variante": "2_DESPUES",
+  "variante": "3_DESPUES_corto_C",
+  "estilo": "Con tensión contenida:",
   "palabras": 42,
-  "bruto_s": 17.2,
+  "bruto_s": 18.3,
   "final_s": 16.8
  },
  {
-  "variante": "2_DESPUES",
+  "variante": "3_DESPUES_corto_C",
+  "estilo": "Con tensión contenida:",
   "palabras": 41,
-  "bruto_s": 14.0,
-  "final_s": 13.9
+  "bruto_s": 17.2,
+  "final_s": 16.4
  },
  {
-  "variante": "2_DESPUES",
+  "variante": "3_DESPUES_corto_C",
+  "estilo": "Con tensión contenida:",
   "palabras": 35,
-  "bruto_s": 11.3,
-  "final_s": 11.2
+  "bruto_s": 14.5,
+  "final_s": 14.0
  },
  {
-  "variante": "3_DESPUES_estilo_A",
+  "variante": "3_DESPUES_tono_D",
+  "estilo": "Con tensión contenida:",
   "palabras": 42,
-  "bruto_s": 26.3,
-  "final_s": 22.5
+  "bruto_s": 18.3,
+  "final_s": 16.8
  },
  {
-  "variante": "3_DESPUES_estilo_A",
+  "variante": "3_DESPUES_tono_D",
+  "estilo": "Con tensión contenida:",
   "palabras": 41,
-  "bruto_s": 21.1,
-  "final_s": 18.7
+  "bruto_s": 17.2,
+  "final_s": 16.4
  },
  {
-  "variante": "3_DESPUES_estilo_A",
-  "error": "GeminiQuota('HTTP 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+  "variante": "3_DESPUES_tono_D",
+  "estilo": "Con tensión contenida:",
+  "palabras": 35,
+  "bruto_s": 14.5,
+  "final_s": 14.0
  },
  {
   "variante": "3_DESPUES_estilo_B",
-  "error": "GeminiQuota('HTTP 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+  "estilo": "Dilo con voz natural y tranquila, como contándole una historia real a un amigo, sin prisa ni tono de robot:",
+  "palabras": 42,
+  "bruto_s": 23.5,
+  "final_s": 18.8
+ },
+ {
+  "variante": "3_DESPUES_estilo_B",
+  "estilo": "Dilo con voz natural y tranquila, como contándole una historia real a un amigo, sin prisa ni tono de robot:",
+  "palabras": 41,
+  "bruto_s": 22.1,
+  "final_s": 17.1
+ },
+ {
+  "variante": "3_DESPUES_estilo_B",
+  "estilo": "Dilo con voz natural y tranquila, como contándole una historia real a un amigo, sin prisa ni tono de robot:",
+  "palabras": 35,
+  "bruto_s": 22.4,
+  "final_s": 17.9
  }
 ]

@@ -5,6 +5,9 @@ on:
       escenas:
         description: "Escenas (base 0, separadas por comas)"
         default: "2,3,4"
+      base:
+        description: "Generar también ANTES y DESPUÉS (1) o solo estilos (0)"
+        default: "0"
       estilos:
         description: "Variantes de estilo a probar"
         default: "corto_C,tono_D,estilo_B"
@@ -24,7 +27,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ESCENAS: ${{ inputs.escenas }}
           ESTILOS: ${{ inputs.estilos }}
-          BASE: '0'
+          BASE: ${{ inputs.base || '0' }}
         working-directory: .
         run: PYTHONPATH=pipeline python pipeline/voz_natural.py pipeline/voz_natural_textos.json
       - name: Guardar

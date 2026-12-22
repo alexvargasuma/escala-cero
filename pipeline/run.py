@@ -6,6 +6,7 @@ Uso: python pipeline/run.py videos/valdivia-1960/video.json [--upload] [--publis
 import argparse
 import os
 import json
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -207,6 +208,14 @@ def main(force_classic: bool = False) -> None:
 
     # 6. Miniaturas
     thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])])
+
+    # 6b. Revisión con Gemini (informativa: un fallo, un 503 o falta de cuota NUNCA impide publicar; no usa la cuota de voz)
+    if os.environ.get("GEMINI_API_KEY") and not os.environ.get("REVISION_OFF"):
+        try:
+            subprocess.run([sys.executable, str(ROOT / "pipeline" / "revision_gemini.py"), str(final), "--guion", args.video_json,
+                            "--salida", str(out / "revision.json")], timeout=1500, check=False)
+        except Exception as e:  # noqa: BLE001
+            print(f"AVISO: revisión Gemini omitida: {e!r}")
 
     # 7. Subida
     if args.upload:

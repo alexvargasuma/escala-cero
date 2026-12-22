@@ -150,6 +150,7 @@ jobs:
             build/${{ inputs.video || 'valdivia-1960' }}/video.mp4
             build/${{ inputs.video || 'valdivia-1960' }}/cola_shorts/*.mp4
             build/${{ inputs.video || 'valdivia-1960' }}/subtitulos.srt
+            build/${{ inputs.video || 'valdivia-1960' }}/revision.json
             build/${{ inputs.video || 'valdivia-1960' }}/descripcion.txt
             build/${{ inputs.video || 'valdivia-1960' }}/thumbs/thumb_*.jpg
             build/${{ inputs.video || 'valdivia-1960' }}/thumbs/scores.json

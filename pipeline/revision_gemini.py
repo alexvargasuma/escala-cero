@@ -59,10 +59,14 @@ def subir(path):
     raise RuntimeError("tiempo agotado procesando el archivo")
 
 
+NUMEROS = set("cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte veinti treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos mil millon millones y".split())
+
+
 def _pal(t):
     import re, unicodedata
     t = unicodedata.normalize("NFD", t.lower())
-    return re.findall(r"[a-z0-9ñ]+", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+    pal = re.findall(r"[a-z0-9ñ]+", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+    return [w for w in pal if not w.isdigit() and w not in NUMEROS]  # cifras: el guion lleva dígitos y Gemini escribe palabras (o al revés)
 
 
 def fidelidad(guion, trans):

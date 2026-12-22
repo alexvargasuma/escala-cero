@@ -2,7 +2,7 @@
 
 Problema (21-dic): hay frases que no se entienden al oírlas una vez: saltos sin contexto, datos sin explicar, frases demasiado comprimidas.
 
-## Reglas para el guionista (Opus, `claude-opus-5-5`)
+## Reglas para el guionista (Opus, `claude-opus-5-6`)
 1. **Una idea por frase, 8-18 palabras.** Máximo 24. Se escribe para el oído, no para leer.
 2. **Cada escena se entiende sola.** No empieza con «Pero/Y/Entonces» sin sujeto; repite el sujeto («La ola…», «Tilly…»).
 3. **Cada cifra lleva unidad y comparación** («30 metros: como un edificio de 10 pisos»). Máximo 3 cifras por escena.

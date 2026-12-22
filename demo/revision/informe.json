@@ -1,6 +1,140 @@
 {
- "nota_global": 10,
- "resumen": "El video cuenta con una narración clara, excelente calidad de audio e imágenes bien sincronizadas que acompañan el tono documental. No se han detectado fallos significativos.",
- "problemas": [],
- "modelo": "gemini-3.5-flash-lite"
+ "transcripcion": [
+  {
+   "t": "00:00",
+   "texto": "Durante 8 minutos, el suelo de Chile no dejó de moverse."
+  },
+  {
+   "t": "00:05",
+   "texto": "Fue el terremoto más fuerte que la humanidad ha medido jamás. Tan fuerte que, casi un día después, mató a gente al otro lado del planeta."
+  },
+  {
+   "t": "00:15",
+   "texto": "Y lo más inquietante: la Tierra avisó un día antes."
+  },
+  {
+   "t": "00:20",
+   "texto": "21 de mayo de 1960. De madrugada, un sismo de magnitud 8,3 sacude la costa de Lota, en el sur de Chile. Por sí solo ya sería uno de los grandes terremotos del siglo."
+  },
+  {
+   "t": "00:35",
+   "texto": "La gente duerme en la calle. Piensan que lo peor ya ha pasado."
+  },
+  {
+   "t": "00:41",
+   "texto": "Durante las horas siguientes llegan más sismos: ocho de ellos superan la magnitud 5,8, y uno alcanza el 7,8. Se equivocan."
+  },
+  {
+   "t": "00:52",
+   "texto": "Domingo 22 de mayo de 1960, 15:11."
+  },
+  {
+   "t": "00:58",
+   "texto": "Bajo el océano Pacífico, la placa de Nazca lleva siglos empujándose por debajo de Sudamérica, atascada. Ese domingo se suelta."
+  },
+  {
+   "t": "01:08",
+   "texto": "La fractura se abre a lo largo de más de 1.000 kilómetros, como una cremallera que se rasga de norte a sur."
+  },
+  {
+   "t": "01:15",
+   "texto": "En Valdivia, los edificios se balancean, se agrietan y caen."
+  },
+  {
+   "t": "01:21",
+   "texto": "Ocho minutos. Cuenta ocho minutos en tu cabeza y piensa que el suelo no para en ningún momento."
+  },
+  {
+   "t": "01:29",
+   "texto": "La energía liberada fue unas 25 veces mayor que la del terremoto de Chile de 2010."
+  },
+  {
+   "t": "01:36",
+   "texto": "Entonces el mar hace algo extraño: se retira. Deja al descubierto el fondo, barcas varadas, peces saltando en la arena."
+  },
+  {
+   "t": "01:45",
+   "texto": "Muchos bajan a mirar."
+  },
+  {
+   "t": "01:48",
+   "texto": "Entre 15 y 30 minutos después, vuelve en forma de muro. 10 metros de agua en Corral, 9 en Puerto Saavedra."
+  },
+  {
+   "t": "01:58",
+   "texto": "En algunos puntos de la costa, la tierra misma se ha hundido más de un metro, y el mar ya no se irá."
+  },
+  {
+   "t": "02:05",
+   "texto": "El tsunami no se detiene en Chile. Cruza el Pacífico a la velocidad de un avión."
+  },
+  {
+   "t": "02:12",
+   "texto": "Horas después llega a Hawái: en la ciudad de Hilo mueren 61 personas."
+  },
+  {
+   "t": "02:18",
+   "texto": "Casi un día después alcanza Japón, a más de 17.000 kilómetros, con olas de más de 6 metros. Allí mueren más de 130 personas que ni siquiera habían sentido el terremoto."
+  },
+  {
+   "t": "02:31",
+   "texto": "38 horas después, el complejo volcánico Puyehue-Cordón Caulle entra en erupción."
+  },
+  {
+   "t": "02:38",
+   "texto": "Pero el mayor peligro es silencioso. Los deslizamientos han taponado el río San Pedro, la salida del lago Riñihue."
+  },
+  {
+   "t": "02:47",
+   "texto": "El agua sube cada día. Si el tapón revienta de golpe, una ola arrasará Valdivia y los pueblos del valle. Cientos de trabajadores cavan a mano y con máquinas durante semanas para abrir un canal y vaciar el lago poco a poco. Es la lucha contra el reloj del Riñihuazo."
+  },
+  {
+   "t": "03:08",
+   "texto": "El balance oficial habla de entre 1.600 y más de 2.000 muertos, miles de heridos y más de 58.000 viviendas destruidas. Los geólogos calculan que un terremoto así se repite en esa zona cada 300 años o más. Pero la placa de Nazca sigue empujando. Hoy mismo. Mientras ves esto. Si quieres saber cuál es el próximo gran desastre que los científicos están vigilando, ese es nuestro siguiente vídeo."
+  }
+ ],
+ "nota_global": 7,
+ "resumen": "Vídeo explicativo bien estructurado y con un diseño de audio adecuado, pero con narración realizada por voz sintética (IA) que resta emotividad. Presenta además pequeños errores tipográficos y artefactos ortográficos generados por IA en las ilustraciones visuales.",
+ "problemas": [
+  {
+   "tipo": "voz_robotica",
+   "t": "00:00",
+   "cita": "Locución entera con síntesis vocal (TTS)",
+   "gravedad": "media",
+   "confianza": 0.95,
+   "propuesta": "Utilizar un locutor humano para dotar de dramatismo y naturalidad a la narración histórica."
+  },
+  {
+   "tipo": "imagen_no_cuadra",
+   "t": "00:58",
+   "cita": "Texto en gráfico tectónico: 'NACCA TECTIC LATE', 'Fatercia', 'Pectorn Plant'",
+   "gravedad": "media",
+   "confianza": 0.9,
+   "propuesta": "Corregir los textos falsos generados por IA en la animación 3D por términos científicos correctos en español ('Placa de Nazca', etc.)."
+  },
+  {
+   "tipo": "imagen_no_cuadra",
+   "t": "03:08",
+   "cita": "En la infografía del mapa pone 'CHILLE'",
+   "gravedad": "baja",
+   "confianza": 0.95,
+   "propuesta": "Corregir el rótulo del mapa para que ponga correctamente 'CHILE'."
+  }
+ ],
+ "modelo": "gemini-3.5-flash",
+ "fidelidad_guion": {
+  "coincide": 0.976,
+  "palabras_guion": 496,
+  "no_oidas": [
+   "ocho",
+   "mil",
+   "quince",
+   "treinta",
+   "diez",
+   "nueve",
+   "diecisiete mil",
+   "seis",
+   "treinta y ocho"
+  ]
+ }
 }

@@ -47,6 +47,14 @@ def _solo_imagenes(meta, scenes, style, out) -> None:
     print(f"{meta['id']}: imágenes listas (generadas hoy {hechas}, ya en caché antes {len([s for s in scenes if not s.get("draw")]) + len(meta.get("thumbnails", [])) - len(pendientes)})")
 
 
+def _anota(i, s, clip, clips, starts, chapters, srt, t, dur) -> None:
+    clips.append(clip)
+    starts.append(t)
+    if s.get("chapter"):
+        chapters.append(f"{assemble.fmt_ts(t)} {s['chapter']}")
+    srt.append(f"{i}\n{assemble.srt_ts(t)} --> {assemble.srt_ts(t + dur - PAUSE)}\n{s['narration']}\n")
+
+
 def main(force_classic: bool = False) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("video_json")
@@ -114,6 +122,20 @@ def main(force_classic: bool = False) -> None:
     use_new = bool(anim.get("parallax") or anim.get("sound"))
     clips, t, chapters, srt, starts, events = [], 0.0, [], [], [], []
     for i, s in enumerate(scenes, 1):
+        if use_new and anim.get("parallax") and s.get("anima"):  # escena animada por código (pipeline/piezas.py); si falla, imagen de siempre
+            try:
+                import piezas
+                clip = out / "clips" / f"clip_{i:02d}.mp4"
+                golpes = piezas.render(s, durations[i - 1], clip)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{durations[i - 1] * 0.8:.2f}", "-i", str(clip), "-frames:v", "1",
+                                str(out / "clips" / f"anim_{i:02d}.jpg")], check=False)  # respaldo para miniaturas
+                events += [(t, "impact", 0.9 if i == 1 else 0.4)] + [(t + g, k, v) for g, k, v in golpes]
+                _anota(i, s, clip, clips, starts, chapters, srt, t, durations[i - 1])
+                t += durations[i - 1]
+                print(f"escena {i}/{len(scenes)} lista (animada: {s['anima']['tipo']})")
+                continue
+            except Exception as e:  # noqa: BLE001
+                print(f"AVISO: la escena animada {i} ha fallado ({e!r}); se usa la imagen")
         try:
             if s.get("draw"):  # ilustración dibujada por código: dato exacto y sin cuota
                 import infografias
@@ -143,11 +165,7 @@ def main(force_classic: bool = False) -> None:
                 assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
         else:
             assemble.scene_clip(i - 1, img, wavs[i - 1], durations[i - 1], clip)
-        clips.append(clip)
-        starts.append(t)
-        if s.get("chapter"):
-            chapters.append(f"{assemble.fmt_ts(t)} {s['chapter']}")
-        srt.append(f"{i}\n{assemble.srt_ts(t)} --> {assemble.srt_ts(t + durations[i - 1] - PAUSE)}\n{s['narration']}\n")
+        _anota(i, s, clip, clips, starts, chapters, srt, t, durations[i - 1])
         t += durations[i - 1]
         print(f"escena {i}/{len(scenes)} lista")
 
@@ -218,7 +236,7 @@ def main(force_classic: bool = False) -> None:
         return
 
     # 6. Miniaturas
-    thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])])
+    thumb = None if args.skip_thumbs else thumbnails.build(meta["thumbnails"], style, out / "thumbs", fallback=[out / f"scene_{n:02d}.jpg" for n in meta.get("thumbnail_fallback_scenes", [])] + sorted((out / "clips").glob("anim_*.jpg")))
 
     # 6b. Revisión con Gemini (informativa: un fallo, un 503 o falta de cuota NUNCA impide publicar; no usa la cuota de voz)
     if os.environ.get("GEMINI_API_KEY") and not os.environ.get("REVISION_OFF"):

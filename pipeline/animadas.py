@@ -219,6 +219,21 @@ def persona(c, x, y, alto, rgb, fase=0.0, paso=1.0, dir=1, brazos=0.0):
     c.restore()
 
 
+def palmera(c, x, y, alto, t, inc=.1, ang=0.0, rgb=0x4F6B3C):
+    c.save(); c.translate(x, y); c.rotate(ang)
+    v = 6 * math.sin(t * 1.4 + x); tx, ty = alto * inc + v, -alto; e = alto / 520
+    tr = skia.Path(); tr.moveTo(-15 * e, 0); tr.quadTo(-6 * e + alto * inc * .1, -alto * .5, tx - 7 * e, ty); tr.lineTo(tx + 7 * e, ty); tr.quadTo(14 * e + alto * inc * .1, -alto * .5, 17 * e, 0); tr.close()
+    c.drawPath(tr, P(0x7A4F2E))
+    for k in range(9):
+        q = k / 9; c.drawLine(alto * inc * q * q - 11 * e * (1 - q * .4), -alto * q, alto * inc * q * q + 12 * e * (1 - q * .4), -alto * q - 5 * e, P(DARK, .35, stroke=4 * e))
+    for k, a in enumerate((-2.95, -2.45, -1.95, -1.35, -.8, -.3, .15, 3.05)):
+        a += .05 * math.sin(t * 1.8 + k); L = 205 * e; ex, ey = tx + math.cos(a) * L, ty + math.sin(a) * L * .72 + 70 * e
+        mx, my = tx + math.cos(a) * L * .55, ty + math.sin(a) * L * .85 - 26 * e
+        h = skia.Path(); h.moveTo(tx, ty); h.quadTo(mx, my - 20 * e, ex, ey); h.quadTo(mx, my + 32 * e, tx, ty); h.close(); c.drawPath(h, P(mix(rgb, [DARK, 0x9DB56A][k % 2], .22)))
+    for k in (-1, 1): c.drawCircle(tx + k * 10 * e, ty + 10 * e, 11 * e, P(0x5A3520))
+    c.restore()
+
+
 # ---------- 1. Corte de las placas ----------
 _X = np.arange(-300, 2300, 20.0)
 _pend = 0.62 * np.clip((_X - 560) / 620, 0, 1) ** 1.3
@@ -233,13 +248,13 @@ def _placa(x, prof=0.0):
     return x - m / n * prof, y + prof / n
 
 
-def subduccion(c, t, d, rompe=8.35):
-    ten = sm(0.3, 6.6, t) * (1 if t < rompe else 0)
+def subduccion(c, t, d, rompe=8.35, nombre="PLACA DE NAZCA", tierra="SUDAMÉRICA", desde=1.2, nieve=True, casas=True):
+    ten = sm(0.3, rompe * .8, t) * (1 if t < rompe else 0)
     post = t - rompe
     salto = math.exp(-post * 3.2) * math.cos(post * 17) if post > 0 else 0
     libre = sm(0, 0.25, post)
     zoom = lerp(1.0, 1.32, sm(0.5, rompe, t)) - 0.27 * sm(0, 0.5, post)
-    tem = 16 * math.exp(-post * 1.3) if post > 0 else 1.6 * ten * sm(5.8, rompe, t)
+    tem = 16 * math.exp(-post * 1.3) if post > 0 else 1.6 * ten * sm(rompe - 2.5, rompe, t)
     cx, cy = lerp(960, 1010, sm(.5, 7, t)), lerp(540, 590, sm(.5, 7, t))
     c.drawPaint(P(shader=vgrad(0, 460, 0xE9C27A, CREAM)))
     c.save()
@@ -296,7 +311,7 @@ def subduccion(c, t, d, rompe=8.35):
         c.drawPath(smooth(pts), P(col, .8, stroke=w))
     c.drawPath(smooth(sup[4:]), P(0x6F8F58, 1, stroke=22))
     c.restore()
-    for x0, y0, s in ((1420 + 42, 236, 38), (1598, 150, 62), (1760, 232, 34)):  # nieve
+    for x0, y0, s in ((1420 + 42, 236, 38), (1598, 150, 62), (1760, 232, 34)) if nieve else ():
         X, Y = x0 + dx(x0), y0 + dy(x0)
         c.drawPath(poly([(X, Y - 2), (X + s * .78, Y + s), (X + s * .3, Y + s * .72), (X, Y + s * 1.1), (X - s * .32, Y + s * .7), (X - s * .8, Y + s)]), P(FOAM))
     # zona atascada
@@ -360,16 +375,16 @@ def subduccion(c, t, d, rompe=8.35):
         c.drawRect(skia.Rect.MakeLTRB(-13, -24, 13, 4), P([CREAM, RED, 0x3F7C88, CREAM][k]))
         c.drawPath(poly([(-17, -23), (0, -40), (17, -23)]), P(0x7A3324)); c.restore()
     # nombres
-    a = sm(1.2, 1.8, t)
+    a = sm(desde, desde + .6, t)
     x, y = 250 + av * .8, 742
-    text(c, "PLACA DE NAZCA", 520, y, 46, CREAM, a, space=3)
+    text(c, nombre, 520, y, 46, CREAM, a, space=3)
     for k in range(3):
         xx = 520 + 180 + k * 30 + 10 * ((t * 1.6) % 1)
         c.drawPath(poly([(xx, y - 32), (xx + 17, y - 16), (xx, y)], False), P(OCHRE, a * (.4 + .3 * k), stroke=8))
-    text(c, "SUDAMÉRICA", 1570, 520, 60, CREAM, sm(3.0, 3.6, t), space=5)
+    text(c, tierra, 1570, 520, 60, CREAM, sm(desde + .8, desde + 1.4, t), space=5)
     c.restore()
-    if 4.9 < t < rompe:
-        k = back((t - 4.9) / .35) * (1 + .03 * math.sin(t * 16))
+    if rompe - 3.4 < t < rompe:
+        k = back((t - rompe + 3.4) / .35) * (1 + .03 * math.sin(t * 16))
         c.save(); c.translate(1010, 815); c.scale(k, k)
         c.drawRoundRect(skia.Rect.MakeLTRB(-190, -52, 190, 36), 8, 8, P(0x080C10, .8)); text(c, "ATASCADA", 0, 20, 66, 0xFF6A55, space=5); c.restore()
     if 0 < post < .3:
@@ -512,8 +527,8 @@ def _pez(c, x, y, s, ang, rgb):
     c.drawCircle(18, -4, 3, P(DARK)); c.restore()
 
 
-def mar_se_retira(c, t, d):
-    ret = sm(1.7, 6.2, t)
+def mar_se_retira(c, t, d, r0=1.7, r1=6.2, tropical=False, gente=0, ola=None):
+    ret = sm(r0, r1, t)
     HZ = 400
     c.save()
     z = lerp(1.0, 1.10, sm(0, d, t)); c.translate(960, 560); c.scale(z, z); c.translate(-960, -lerp(560, 580, t / d))
@@ -522,6 +537,16 @@ def mar_se_retira(c, t, d):
     nubes(c, t, 170, FOAM, .7, 12, 6, 1.25, 10); nubes(c, t, 300, 0xF2DDB4, .6, 13, 5, .7, 6)
     c.drawPath(poly([(-100, HZ + 4), (-100, 330), (80, 296), (210, 332), (360, 310), (520, 372), (700, HZ + 4)]), P(0x5E8C8C))
     c.drawPath(poly([(1500, HZ + 4), (1640, 362), (1790, 340), (1900, 300), (2020, 290), (2020, HZ + 4)]), P(0x5E8C8C))
+    if ola is not None and t > ola:  # la ola asoma en el horizonte y crece hasta tapar el cielo
+        k = sm(ola, d, t) ** 1.5; hh = 14 + 330 * k
+        def cr(x): return HZ - hh * (.86 + .14 * math.sin(x / 260 + 1)) - 7 * k * math.sin(x / 40 + t * 3)
+        X = list(range(-100, W + 101, 20)); muro = poly([(x, cr(x)) for x in X] + [(W + 100, HZ + 30), (-100, HZ + 30)])
+        c.drawPath(muro, P(shader=vgrad(HZ - hh, HZ + 20, 0x3F939B, 0x1F5F70, 0x12303C))); c.save(); c.clipPath(muro, True)
+        for q in range(26): c.drawLine(q * 82 - 60, HZ + 30, q * 82 - 20 + 30 * math.sin(q), HZ - hh, P(0x9CD0CB, .35, stroke=5, dash=((50, 34), -t * 150 - q * 31)))
+        c.restore()
+        rr = random.Random(5)
+        for q in range(150):
+            x = rr.uniform(-100, W + 100); c.drawCircle(x, cr(x) + rr.uniform(-6, 10) * k, (4 + 17 * k) * rr.uniform(.5, 1) * (1 + .2 * math.sin(t * 6 + q)), P(FOAM))
     # fondo marino descubierto
     c.drawRect(skia.Rect.MakeLTRB(-100, HZ, W + 100, H + 100), P(shader=vgrad(HZ, H, 0xB9A078, 0xA57F52, 0x8D6238)))
     r = random.Random(6)
@@ -592,8 +617,12 @@ def mar_se_retira(c, t, d):
         c.drawPath(smooth([(x, orilla(x, o * kk)) for x in xs]), P(FOAM, a, stroke=w * kk + 2))
     for o in objetos:
         if o[0] <= borde + 12: pinta(o, False)
+    rg = random.Random(44)
+    for k in range(gente):  # curiosos que caminan hacia el agua
+        f, x = rg.random(), rg.uniform(500, W - 80); y0 = 1000 - 40 * f; y = max(borde + 46 + 170 * f, y0 - 62 * t * (.7 + .6 * f)); e = .16 + .84 * (y - HZ) / 600
+        c.drawOval(skia.Rect.MakeXYWH(x - 30 * e, y - 5 * e, 90 * e, 13 * e), P(0x3A2417, .4)); persona(c, x, y, 165 * e, rg.choice([RED, CREAM, ORANGE, PETROL, 0x6F8F58]), t * 7 + k, 1 if y > borde + 47 + 170 * f else 0)
     # flechas de retirada
-    a = sm(1.8, 2.3, t) * (1 - sm(4.6, 5.4, t))
+    a = sm(r0 + .1, r0 + .6, t) * (1 - sm(r1 - 1.6, r1 - .8, t))
     if a > 0:
         for x in (330, 960, 1590):
             for k in range(3):
@@ -602,8 +631,10 @@ def mar_se_retira(c, t, d):
     # primer plano: playa seca con hierba
     pts = [(x, 985 + 16 * math.sin(x / 260) + 6 * math.sin(x / 90)) for x in range(-100, W + 101, 30)]
     c.drawPath(poly(pts + [(W + 100, H + 200), (-100, H + 200)]), P(shader=vgrad(960, 1090, 0xE3B468, 0xC4873E)))
+    if tropical:
+        palmera(c, 90, 1010, 620, t, .16); palmera(c, 330, 1050, 430, t + 1, -.1); palmera(c, 1820, 1030, 560, t + 2, -.18)
     r = random.Random(31)
-    for _ in range(90):
+    for _ in range(0 if tropical else 90):
         x = r.choice([r.uniform(-60, 420), r.uniform(1480, W + 60)]); b = 1040 + r.uniform(-20, 60); h = r.uniform(50, 120); v = 10 * math.sin(t * 1.6 + x / 90)
         c.drawPath(smooth([(x, b), (x + v * .3, b - h * .6), (x + v + r.uniform(-16, 16), b - h)]), P(r.choice([0x4F6B3C, 0x6F8F58, 0x3C5434]), 1, stroke=5))
     c.restore()
@@ -666,7 +697,7 @@ def _casa(c, x, w, h, col, tejado, ang=0.0):
     c.drawRect(skia.Rect.MakeXYWH(w * .58, -112, 58, 112), P(mix(tejado, DARK, .4))); c.restore()
 
 
-def _muro(c, fx, h, t, a=1.0):
+def _muro(c, fx, h, t, a=1.0, SUELO=SUELO):
     """Ola de altura h (px) con el pie delantero en fx."""
     w = 1 + .02 * math.sin(t * 3)
     def q(x, y): return fx + x * h, SUELO + 40 - (y * (h + 40)) * w
@@ -778,11 +809,14 @@ def _gc(a, b, f):
     return (math.sin((1 - f) * w) * a + math.sin(f * w) * b) / math.sin(w)
 
 
-def cruza_pacifico(c, t, d):
-    prog = .07 * sm(.2, 2, t) + .93 * max(0, min(1, (t - 1.9) / 4.3)) ** 1.05
-    g = sm(1.7, 5.6, t)
-    cen = _gc(EPI, JAP, lerp(.03, .52, g)); cen = cen / np.linalg.norm(cen)
-    R = lerp(900, 452, sm(1.4, 3.8, t))
+PACIFICO = [(HAW, "HAWÁI", "15 H", "l"), (JAP, "JAPÓN", "22 H", "r")]
+
+
+def cruza_pacifico(c, t, d, EPI=EPI, JAP=JAP, sitios=PACIFICO, t0=1.9, t1=6.2, avion=True, cartel=True, radios=(900, 452), giro=(.03, .52)):
+    prog = .07 * sm(.2, t0 + .1, t) + .93 * max(0, min(1, (t - t0) / (t1 - t0))) ** 1.05
+    g = sm(t0 - .2, t1 - .6, t)
+    cen = _gc(EPI, JAP, lerp(*giro, g)); cen = cen / np.linalg.norm(cen)
+    R = lerp(*radios, sm(t0 - .5, t0 + 1.9, t))
     X0, Y0 = lerp(1020, 1080, g), lerp(560, 545, g)
     norte = np.array([0, 0, 1.0]); e = np.cross(norte, cen); e /= np.linalg.norm(e); n = np.cross(cen, e)
 
@@ -848,7 +882,7 @@ def cruza_pacifico(c, t, d):
         q = (t * .8 + k / 3) % 1; c.drawCircle(float(x), float(y), 14 + 70 * q, P(RED, (1 - q), stroke=6))
     c.drawCircle(float(x), float(y), 13, P(RED)); c.drawCircle(float(x), float(y), 13, P(FOAM, stroke=4))
     # avión a la par de la ola
-    va = sm(3.0, 3.6, t)
+    va = sm(3.0, 3.6, t) if avion else 0
     if va > 0:
         f = min(.955, prog + .012); ruta = np.array([_gc(EPI, JAP, i / 60 * f) for i in range(61)])
         linea(ruta * 1.0, P(ORANGE, va, stroke=6, dash=((18, 14), 0)))
@@ -858,7 +892,7 @@ def cruza_pacifico(c, t, d):
             c.save(); c.translate(off * .5, off); q = P(col, al)
             c.drawRoundRect(skia.Rect.MakeLTRB(-36, -6, 38, 6), 7, 7, q); c.drawPath(poly([(10, 0), (-14, -42), (-24, -42), (-8, 0), (-24, 42), (-14, 42)]), q); c.drawPath(poly([(-28, 0), (-40, -17), (-46, -17), (-38, 0), (-46, 17), (-40, 17)]), q); c.restore()
         c.drawCircle(27, 0, 4, P(PETROL)); c.restore()
-    for (lo, la), name, hrs, an in ((HAW, "HAWÁI", "15 H", "l"), (JAP, "JAPÓN", "22 H", "r")):
+    for (lo, la), name, hrs, an in sitios:
         v = _vec(lo, la); x, y, z = map(float, pr(v)); lleg = math.acos(float(E0 @ v))
         a = sm(.05, .2, z)
         if a <= 0: continue
@@ -867,6 +901,7 @@ def cruza_pacifico(c, t, d):
             q = min(1, (ang - lleg) * 5 + (.25 if name == "JAPÓN" else 0)); c.drawCircle(x, y, 11 + 60 * q, P(RED, 1 - q * .8, stroke=6))
         if an == "l": text(c, name, x + 26, y - 14, 44, FOAM, a, "l", halo=0x103643); (hit and text(c, hrs, x + 26, y + 34, 44, OCHRE, a, "l", halo=0x103643))
         else: text(c, name, x - 30, y - 24, 44, FOAM, a, "r", halo=0x103643); (hit and text(c, hrs, x - 30, y + 24, 44, OCHRE, a, "r", halo=0x103643))
+    if not cartel: return
     v = 700 * (1 - (1 - min(1, max(0, (t - 3.3) / 1.0))) ** 3)
     rotulo(c, t, 3.2, d + 1, f"+{miles(v)} KM/H", "COMO UN AVIÓN DE PASAJEROS", "+700 KM/H")
 
@@ -1021,33 +1056,3 @@ def tierra_hundida(c, t, d):
     text(c, "NIVEL ANTERIOR DEL SUELO", 312, y0 - 16, 34, FOAM, a, "l", halo=0x3C5A5C, space=1)
     c.restore()
     rotulo(c, t, 2.2, d + 1, "+1 M" if h > px else f"{h / px:.1f} M".replace(".", ","), "SE HUNDIÓ LA COSTA", "+1 M", y=1010)
-
-
-ESCENAS = {f.__name__: f for f in (subduccion, fractura, mar_se_retira, bajan_a_mirar, muro_de_agua, cruza_pacifico, energia, tierra_hundida)}
-
-
-# ---------- render ----------
-_S = None
-
-
-def fotograma(nombre, t, d):
-    global _S
-    if _S is None: _S = skia.Surface(W, H)
-    c = _S.getCanvas(); c.save(); ESCENAS[nombre](c, t, d); c.restore(); papel(c)
-    return _S.toarray(colorType=skia.kBGRA_8888_ColorType)
-
-
-def _tarea(a):
-    return np.ascontiguousarray(fotograma(*a)).tobytes()
-
-
-def render(nombre: str, duracion: float, out: Path, procesos: int | None = None) -> Path:
-    n = max(1, round(duracion * FPS))
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
-    with Pool(procesos) as pool:
-        for b in pool.imap(_tarea, [(nombre, i / FPS, duracion) for i in range(n)], chunksize=2):
-            ff.stdin.write(b)
-    ff.stdin.close()
-    if ff.wait(): raise RuntimeError("FFmpeg falló")
-    return out

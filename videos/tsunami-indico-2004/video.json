@@ -28,18 +28,57 @@
      "kind": "count",
      "value": 230000,
      "label": "muertos en 14 países",
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "230.000"
     }
    ],
-   "shake": 6
+   "shake": 6,
+   "anima": {
+    "tipo": "retirada",
+    "empieza": -0.6,
+    "termina": 3,
+    "tropical": true,
+    "gente": 16,
+    "ola": "Minutos después",
+    "golpes": [
+     [
+      "ola gigante",
+      "whoosh",
+      0.9
+     ]
+    ]
+   }
   },
   {
    "narration": "Esta es la historia real del tsunami del océano Índico: una ola gigante provocada por un terremoto bajo el mar. Ocurrió el 26 de diciembre de 2004, y vamos a contarla minuto a minuto.",
    "prompt": "Vintage calendar page showing late December lying on a wooden table beside a tropical seashell and an old map of the Indian Ocean",
    "sfx": [
     "whoosh"
-   ]
+   ],
+   "anima": {
+    "tipo": "calendario",
+    "mes": "DICIEMBRE",
+    "anio": "2004",
+    "dias": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "hora": [
+     7,
+     58
+    ],
+    "dia_en": "26 de diciembre",
+    "reloj_en": "vamos a contarla",
+    "golpes": [
+     [
+      "26 de diciembre",
+      "impact",
+      0.7
+     ]
+    ]
+   }
   },
   {
    "narration": "Son las 07:58 de la mañana, hora local, frente a la isla indonesia de Sumatra. Allí, bajo el mar, se tocan dos placas: enormes bloques de roca que forman la corteza de la Tierra. Llevan siglos atascadas, y de pronto se sueltan.",
@@ -56,7 +95,22 @@
      "at": 1.2,
      "dur": 2.8
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "placas",
+    "rompe": "se sueltan",
+    "placa": "PLACA INDIA",
+    "tierra": "SUMATRA",
+    "nombres": "se tocan dos placas",
+    "nieve": false,
+    "golpes": [
+     [
+      "se sueltan",
+      "impact",
+      1.0
+     ]
+    ]
+   }
   },
   {
    "narration": "El choque provoca un terremoto de magnitud 9,1, en la escala que mide su fuerza: uno de los más potentes jamás registrados. El fondo del mar se rompe a lo largo de 1.300 kilómetros, más que España de punta a punta.",
@@ -71,10 +125,64 @@
      "value": 9.1,
      "label": "de magnitud",
      "decimals": 1,
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "magnitud 9,1"
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "fractura_mapa",
+    "linea": [
+     [
+      95.2,
+      2.4
+     ],
+     [
+      94.2,
+      3.8
+     ],
+     [
+      93.3,
+      5.5
+     ],
+     [
+      92.6,
+      7.5
+     ],
+     [
+      92.0,
+      9.5
+     ],
+     [
+      91.9,
+      11.5
+     ],
+     [
+      92.5,
+      13.7
+     ]
+    ],
+    "km": 1300,
+    "empieza": "El fondo del mar",
+    "termina": "más que España",
+    "compara": "más que España",
+    "pais": "Spain",
+    "pais_nombre": "ESPAÑA",
+    "dx": 5.2,
+    "ciudades": [
+     [
+      "BANDA ACEH",
+      95.32,
+      5.55
+     ]
+    ],
+    "golpes": [
+     [
+      "El fondo del mar",
+      "impact",
+      0.9
+     ]
+    ]
+   }
   },
   {
    "narration": "La tierra tiembla durante casi 10 minutos, una eternidad. En Banda Aceh, la gran ciudad del norte de Sumatra, la gente se agarra a las paredes. Cuando para, creen que lo peor ya ha pasado.",
@@ -100,7 +208,25 @@
    "sfx": [
     "whoosh",
     "rumble"
-   ]
+   ],
+   "anima": {
+    "tipo": "levantamiento",
+    "sube": "se ha levantado",
+    "empuja": "empuja hacia",
+    "nace": "Así nace",
+    "golpes": [
+     [
+      "se ha levantado",
+      "impact",
+      1.0
+     ],
+     [
+      "Así nace",
+      "whoosh",
+      0.9
+     ]
+    ]
+   }
   },
   {
    "narration": "En mar abierto, la ola del tsunami apenas se nota: un pescador podría tenerla debajo y no darse cuenta. Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora.",
@@ -114,10 +240,22 @@
      "value": 800,
      "suffix": " km/h",
      "label": "velocidad de la ola",
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "800 kil"
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "mar_abierto",
+    "bajo": "tenerla debajo",
+    "avion": "velocidad de un avión",
+    "golpes": [
+     [
+      "velocidad de un avión",
+      "whoosh",
+      0.9
+     ]
+    ]
+   }
   },
   {
    "narration": "Menos de media hora después del gran terremoto de 2004, el tsunami golpea la costa de Sumatra, en Indonesia. En algunos tramos del norte, la ola alcanza 30 metros: tan alta como un edificio de diez pisos.",
@@ -127,16 +265,27 @@
     "impact",
     "rumble"
    ],
-   "captions": [
-    {
-     "kind": "count",
-     "value": 30,
-     "suffix": " M",
-     "label": "de altura",
-     "at": 1.2,
-     "dur": 2.8
-    }
-   ]
+   "captions": [],
+   "anima": {
+    "tipo": "muro",
+    "metros": 30,
+    "pisos": 10,
+    "llega": "golpea la costa",
+    "regla": "alcanza 30",
+    "edificio": "un edificio",
+    "golpes": [
+     [
+      "golpea la costa",
+      "whoosh",
+      0.9
+     ],
+     [
+      "un edificio",
+      "impact",
+      0.7
+     ]
+    ]
+   }
   },
   {
    "narration": "La ola del tsunami borra pueblos enteros de la costa: a veces solo queda en pie la mezquita. En la región de Aceh, al norte de Sumatra, mueren unas 170.000 personas: casi tres de cada cuatro víctimas.",
@@ -149,17 +298,97 @@
      "kind": "count",
      "value": 170000,
      "label": "muertos en Aceh",
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "170.000"
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "arrasada",
+    "ola": 0.4,
+    "queda": "a veces solo queda",
+    "golpes": [
+     [
+      0.4,
+      "whoosh",
+      0.9
+     ]
+    ]
+   }
   },
   {
    "narration": "La ola no se detiene en Sumatra. Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el terremoto y nadie sabe lo que se acerca.",
    "prompt": "Map view of the Indian Ocean with expanding circular wave fronts moving from Sumatra toward Thailand, Sri Lanka, India and Africa",
    "sfx": [
     "whoosh"
-   ]
+   ],
+   "anima": {
+    "tipo": "globo",
+    "origen": [
+     95.9,
+     3.3
+    ],
+    "destino": [
+     48,
+     6
+    ],
+    "empieza": "Cruza el",
+    "sitios": [
+     {
+      "en": [
+       98.3,
+       8
+      ],
+      "nombre": "TAILANDIA"
+     },
+     {
+      "en": [
+       80.8,
+       7.5
+      ],
+      "nombre": "SRI LANKA",
+      "lado": "r"
+     },
+     {
+      "en": [
+       80.2,
+       15.5
+      ],
+      "nombre": "INDIA",
+      "lado": "r"
+     },
+     {
+      "en": [
+       73.3,
+       0.6
+      ],
+      "nombre": "MALDIVAS",
+      "lado": "r"
+     },
+     {
+      "en": [
+       48.5,
+       6.5
+      ],
+      "nombre": "SOMALIA",
+      "lado": "r"
+     }
+    ],
+    "radios": [
+     1500,
+     640
+    ],
+    "giro": [
+     0.05,
+     0.45
+    ],
+    "golpes": [
+     [
+      "Cruza el",
+      "whoosh",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "Es 26 de diciembre, el día después de Navidad. En las playas de Tailandia, unas dos horas después del terremoto, el sol brilla y todo está lleno de turistas.",
@@ -226,16 +455,55 @@
     "rumble",
     "impact"
    ],
-   "captions": [
-    {
-     "kind": "count",
-     "value": 1500,
-     "suffix": " km",
-     "label": "desde el epicentro",
-     "at": 1.2,
-     "dur": 2.8
-    }
-   ]
+   "captions": [],
+   "anima": {
+    "tipo": "mapa_ondas",
+    "origen": [
+     95.9,
+     3.3
+    ],
+    "origen_nombre": "EPICENTRO",
+    "vista": [
+     [
+      95,
+      4,
+      60
+     ],
+     [
+      87.6,
+      5.5,
+      62
+     ]
+    ],
+    "km": 1600,
+    "dicho": 1500,
+    "horas": 2,
+    "empieza": 0.3,
+    "termina": "una isla al sur",
+    "acerca": "Allí nadie",
+    "final": [
+     82.4,
+     7.4,
+     150
+    ],
+    "destino": {
+     "nombre": "SRI LANKA",
+     "en": [
+      81.6,
+      7.2
+     ],
+     "pais": "Sri Lanka",
+     "dx": -34,
+     "lado": "r"
+    },
+    "golpes": [
+     [
+      "una isla al sur",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "Durante el tsunami de 2004, en Sri Lanka, un tren de pasajeros llamado Reina del Mar está parado junto a la costa. Va abarrotado. La ola lo levanta y lo arrastra entre las palmeras. Mueren cerca de 1.700 personas.",
@@ -248,10 +516,22 @@
      "kind": "count",
      "value": 1700,
      "label": "muertos en el tren",
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "1.700"
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "tren",
+    "ola": "La ola lo levanta",
+    "arrastra": "lo arrastra",
+    "golpes": [
+     [
+      "La ola lo levanta",
+      "impact",
+      1.0
+     ]
+    ]
+   }
   },
   {
    "narration": "El desastre del Reina del Mar es el peor accidente ferroviario de la historia. Y es solo una parte: en todo Sri Lanka, el tsunami mata a unas 35.000 personas.",
@@ -284,7 +564,19 @@
      "at": 1.2,
      "dur": 2.8
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "sismografo",
+    "detecta": "En Hawái",
+    "llamar": "pero no sabe",
+    "golpes": [
+     [
+      "En Hawái",
+      "impact",
+      0.6
+     ]
+    ]
+   }
   },
   {
    "narration": "Algunos, en cambio, sí sabían qué hacer. Los moken, un pueblo de pescadores que vive en barcas entre las islas de Tailandia, ven retirarse el mar. Recuerdan las historias de sus abuelos, suben a las colinas y casi todos se salvan.",
@@ -310,7 +602,60 @@
      "at": 1.2,
      "dur": 2.8
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "mapa_ondas",
+    "origen": [
+     95.9,
+     3.3
+    ],
+    "origen_nombre": "SUMATRA",
+    "lado": "r",
+    "tono": "crema",
+    "rojo": true,
+    "paso": 420,
+    "vista": [
+     [
+      90,
+      3,
+      40
+     ],
+     [
+      72.5,
+      3,
+      28
+     ]
+    ],
+    "km": 5250,
+    "dicho": 5000,
+    "horas": 7,
+    "empieza": 0.3,
+    "termina": "Ha cruzado",
+    "acerca": "Allí mueren",
+    "final": [
+     53,
+     5,
+     62
+    ],
+    "destino": {
+     "nombre": "SOMALIA",
+     "en": [
+      48.8,
+      6.5
+     ],
+     "pais": "Somalia",
+     "dx": -40,
+     "dy": -26,
+     "lado": "r"
+    },
+    "golpes": [
+     [
+      "Ha cruzado",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "En total, el tsunami mató a unas 230.000 personas en catorce países, de Indonesia a África. Es uno de los desastres naturales más mortíferos de la historia.",
@@ -324,10 +669,117 @@
      "kind": "count",
      "value": 14,
      "label": "países afectados",
-     "at": 1.2,
-     "dur": 2.8
+     "dur": 2.8,
+     "en": "catorce"
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "mapa_paises",
+    "origen": [
+     95.9,
+     3.3
+    ],
+    "vista": [
+     [
+      75,
+      -1,
+      24
+     ],
+     [
+      67,
+      -4,
+      18
+     ]
+    ],
+    "paises": [
+     [
+      "Indonesia",
+      "INDONESIA",
+      100.5,
+      0.5
+     ],
+     [
+      "Malaysia",
+      "MALASIA",
+      101.8,
+      4.2
+     ],
+     [
+      "Thailand",
+      "TAILANDIA",
+      100.5,
+      15
+     ],
+     [
+      "Myanmar",
+      "MYANMAR",
+      96,
+      20.5
+     ],
+     [
+      "Bangladesh",
+      "BANGLADÉS",
+      90.2,
+      23.8
+     ],
+     [
+      "India",
+      "INDIA",
+      78.5,
+      19.5
+     ],
+     [
+      "Sri Lanka",
+      "SRI LANKA",
+      80.8,
+      7.4
+     ],
+     [
+      "Maldives",
+      "MALDIVAS",
+      73.4,
+      2
+     ],
+     [
+      "Seychelles",
+      "SEYCHELLES",
+      55.5,
+      -4.7
+     ],
+     [
+      "Yemen",
+      "YEMEN",
+      48,
+      15.6
+     ],
+     [
+      "Somalia",
+      "SOMALIA",
+      46.5,
+      5
+     ],
+     [
+      "Kenya",
+      "KENIA",
+      37.8,
+      0.5
+     ],
+     [
+      "Tanzania",
+      "TANZANIA",
+      34.8,
+      -6.3
+     ],
+     [
+      "South Africa",
+      "SUDÁFRICA",
+      23.5,
+      -29.5
+     ]
+    ],
+    "empieza": "en catorce",
+    "termina": "Es uno"
+   }
   },
   {
    "narration": "Tras el tsunami de 2004, el océano Índico por fin tiene su propio sistema de alerta, que funciona desde 2006. Boyas en alta mar y sensores en el fondo detectan la ola y avisan a las costas en minutos.",
@@ -343,14 +795,38 @@
      "at": 1.2,
      "dur": 2.8
     }
-   ]
+   ],
+   "anima": {
+    "tipo": "boya",
+    "sensor": "sensores en el fondo",
+    "avisa": "avisan a las costas",
+    "golpes": [
+     [
+      "avisan a las costas",
+      "impact",
+      0.5
+     ]
+    ]
+   }
   },
   {
    "narration": "La mejor alarma es reconocer la señal. Si algún día estás en una playa y el mar se retira de golpe, no vayas a mirar. Corre hacia un lugar alto, lejos de la costa. En el próximo vídeo, otro desastre que nadie quiso ver venir.",
    "prompt": "Tropical beach with a clear tsunami evacuation sign pointing uphill, palm trees, a path leading up toward green hills, golden evening light",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "a_lo_alto",
+    "retira": "el mar se retira",
+    "corre": "Corre hacia",
+    "golpes": [
+     [
+      "Corre hacia",
+      "whoosh",
+      0.8
+     ]
+    ]
+   }
   }
  ],
  "thumbnails": [

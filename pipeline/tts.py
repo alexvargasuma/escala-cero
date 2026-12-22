@@ -25,7 +25,7 @@ GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
 # Sin instrucción de estilo: con «Narrador... pausada... Lee exactamente este texto:» delante, Gemini leía/rellenaba ~17 s
 # extra por escena (11 palabras = 21,6 s; solo el texto = 4,2 s) y el vídeo de Lituya salía de 9,7 min en vez de ~3,5.
 # Estilo opcional (variable de entorno GEMINI_TTS_STYLE); vacío = sin prefijo. Solo activarlo tras medir duración (workflow «Voz natural»).
-GEMINI_STYLE = os.environ.get("GEMINI_TTS_STYLE", "")
+GEMINI_STYLE = os.environ.get("GEMINI_TTS_STYLE", "Con tensión contenida:")  # activo desde 22-dic (medido: misma duración que sin estilo). Vacío = sin prefijo
 GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "21"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
@@ -140,7 +140,7 @@ def _gemini_scene(text: str, cache: Path) -> Path:
 
 
 GEMINI_TARGET_WPM = float(os.environ.get("GEMINI_TARGET_WPM", "150"))
-MAX_TEMPO = float(os.environ.get("GEMINI_MAX_TEMPO", "1.12"))  # más rápido que esto suena a robot
+MAX_TEMPO = float(os.environ.get("GEMINI_MAX_TEMPO", "1.25" if GEMINI_STYLE else "1.12"))  # más rápido que esto suena a robot
 
 
 def _gemini_fit(wav: Path, text: str) -> Path:

@@ -4,60 +4,27 @@
   "fecha": "2026-12-23",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 4.0,
-  "resumen": "El vídeo contiene un grave error de locución: se cuela dos veces la frase parásita 'Contención contenida' al inicio y en la transición central. La animación y los datos son correctos, pero la voz sintética y estos fallos de edición arruinan la pieza.",
+  "nota": 7.0,
+  "resumen": "La animación complementa perfectamente la narración y los datos explicativos sobre el impacto del tsunami en Sumatra. La locución es sintética pero clara y con buen ritmo, aunque carece del dramatismo propio de un documental de catástrofes.",
   "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "ininteligible",
-    "t": "00:00",
-    "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.98,
-    "propuesta": "Eliminar la locución parásita 'Contención contenida' antes de iniciar la frase 'Menos de media hora después...'."
-   },
-   {
-    "tipo": "ininteligible",
-    "t": "00:15",
-    "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.98,
-    "propuesta": "Cortar el audio residual 'Contención contenida' durante la transición de la ola."
-   },
-   {
-    "tipo": "voz_robotica",
-    "t": "00:02",
-    "cita": "después del gran terremoto de 2004",
-    "gravedad": "media",
-    "confianza": 0.9,
-    "propuesta": "Usar una entonación con más dramatismo y pausas naturales acorde a un documental sobre una catástrofe."
-   }
-  ]
+  "problemas": []
  },
  {
   "nombre": "tsunami-indico-2004_13-14",
   "fecha": "2026-12-23",
-  "modelo": "gemini-3.8-flash",
+  "modelo": "gemini-3.5-flash-lite",
   "error": null,
-  "nota": 4,
-  "resumen": "El relato histórico y las ilustraciones son interesantes y claros, pero el audio contiene un error grave de locución automatizada. La voz sintética lee la frase 'Contención contenida' al inicio y en medio del vídeo, arruinando por completo la inmersión.",
+  "nota": 7,
+  "resumen": "El vídeo relata cómo una niña británica de 10 años salvó a los bañistas de una playa tailandesa en 2004 al reconocer los signos de un tsunami gracias a una clase reciente de geografía.",
   "fidelidad": null,
   "problemas": [
    {
-    "tipo": "frase_confusa",
+    "tipo": "voz_robotica",
     "t": "00:00",
     "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.99,
-    "propuesta": "Eliminar la frase inicial generada por error en el software de texto a voz antes de empezar la narración."
-   },
-   {
-    "tipo": "frase_confusa",
-    "t": "00:18",
-    "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.99,
-    "propuesta": "Eliminar la frase residual leída por la voz sintética en la transición de escenas."
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Mejorar la naturalidad y entonación de la locución."
    }
   ]
  },
@@ -66,71 +33,38 @@
   "fecha": "2026-12-23",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 5.5,
-  "resumen": "El vídeo resume de forma visualmente clara el desastre ferroviario del tsunami de 2004 en Sri Lanka con animaciones y cifras acordes. Sin embargo, contiene una frase parásita e inconexa ('Contención contenida') que se repite al inicio y a mitad del metraje, además de una narración por voz sintética con entonación monótona.",
+  "nota": 7,
+  "resumen": "El relato es claro, conciso y está bien acompañado por las animaciones y efectos de sonido. Sin embargo, la locución es sintética y mantiene un tono algo plano y falto de dramatismo para la gravedad del hecho narrado.",
   "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "frase_confusa",
-    "t": "00:00",
-    "cita": "Contención contenida.",
-    "gravedad": "alta",
-    "confianza": 0.98,
-    "propuesta": "Eliminar esta frase al comienzo, ya que parece un residuo de instrucción o error en el guion del generador de voz."
-   },
-   {
-    "tipo": "frase_confusa",
-    "t": "00:16",
-    "cita": "Contención contenida.",
-    "gravedad": "alta",
-    "confianza": 0.98,
-    "propuesta": "Eliminar este corte espurio antes de 'El desastre del Reina del Mar'."
-   },
-   {
-    "tipo": "voz_robotica",
-    "t": "00:02",
-    "cita": "Durante el tsunami de 2004...",
-    "gravedad": "media",
-    "confianza": 0.9,
-    "propuesta": "Moderar la cadencia sintética o utilizar un locutor humano para dotar de mayor dramatismo a una tragedia de esta magnitud."
-   }
-  ]
+  "problemas": []
  },
  {
   "nombre": "tsunami-indico-2004_18-19",
   "fecha": "2026-12-23",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 4,
-  "resumen": "El vídeo explica de forma clara y concisa la falta de alerta ante el tsunami de 2004 y cómo el pueblo moken logró salvarse. Sin embargo, el montaje incluye un error grave con una locución residual o marca de agua audible en dos puntos del metraje.",
+  "nota": 7.0,
+  "resumen": "El relato se comprende a la perfección con una locución clara y bien mezclada. Visualmente la segunda mitad recurre a una ilustración con coníferas poco representativa del paisaje tropical tailandés donde habita el pueblo moken.",
   "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "mezcla",
-    "t": "00:00",
-    "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.95,
-    "propuesta": "Eliminar la pista residual o marca de agua de voz femenina que se cuela antes de la narración principal."
-   },
-   {
-    "tipo": "mezcla",
-    "t": "00:16",
-    "cita": "Contención contenida",
-    "gravedad": "alta",
-    "confianza": 0.95,
-    "propuesta": "Eliminar la pista residual o marca de agua de voz femenina que vuelve a colarse al inicio de la segunda escena."
-   }
-  ]
+  "problemas": []
  },
  {
   "nombre": "tsunami-indico-2004",
   "fecha": "2026-12-23",
   "modelo": "gemini-3.5-flash-lite",
   "error": null,
-  "nota": 8,
-  "resumen": "Video documental animado que narra paso a paso el devastador tsunami del océano Índico en 2004, explicando sus causas físicas, la falta de sistemas de alerta y las historias de supervivencia.",
-  "fidelidad": 0.382,
-  "problemas": []
+  "nota": 7,
+  "resumen": "Documental animado sobre el tsunami del océano Índico en 2004, narrando su origen tectónico, impacto y consecuencias minuto a minuto.",
+  "fidelidad": 0.126,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "narración general",
+    "gravedad": "media",
+    "confianza": 0.8,
+    "propuesta": "utilizar una voz con mayor entonación y naturalidad"
+   }
+  ]
  }
 ]

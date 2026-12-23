@@ -9,6 +9,7 @@ el vídeo que publicarlo así.
 """
 import difflib
 import re
+import subprocess
 import sys
 import unicodedata
 import wave
@@ -30,8 +31,9 @@ def _palabras(wav: Path, hasta: float | None = None) -> list[tuple[str, float, f
     if _modelo is None:
         from faster_whisper import WhisperModel
         _modelo = WhisperModel("small", device="cpu", compute_type="int8")
-    extra = {"clip_timestamps": [0, hasta]} if hasta else {}
-    segs, _ = _modelo.transcribe(str(wav), language="es", word_timestamps=True, condition_on_previous_text=False, **extra)
+    crudo = subprocess.run(["ffmpeg", "-loglevel", "error", *(["-t", str(hasta)] if hasta else []), "-i", str(wav), "-ar", "16000", "-ac", "1",
+                            "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    segs, _ = _modelo.transcribe(np.frombuffer(crudo, dtype=np.float32), language="es", word_timestamps=True, condition_on_previous_text=False)
     return [(w.word.strip(), w.start, w.end) for s in segs for w in (s.words or [])]
 
 

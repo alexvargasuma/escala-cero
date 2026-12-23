@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-22T14:43:06.132847Z",
+ "actualizado": "2026-12-23T14:29:43.508077Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "9GUUjAGruGs",
+   "titulo": "Omayra resistió 60 horas atrapada en el lodo de Armero #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 14,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "kAu5gsFwDbM",
+   "titulo": "Sebesi tenía 3.000 habitantes. Tras Krakatoa, ninguno #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 14,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "7ipVx2Laiic",
+   "titulo": "Tres explosiones en 5 horas borraron una isla entera #Shorts",
+   "publicado": "2026-12-22",
+   "duracion_s": 18,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "s2SAivb0fhk",
+   "titulo": "27 km de ceniza: las horas previas a Krakatoa #Shorts",
+   "publicado": "2026-12-22",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "cPQv1_hDeUc",
+   "titulo": "Una ola de melaza aplastó un parque de bomberos en Boston #Shorts",
+   "publicado": "2026-12-22",
+   "duracion_s": 23,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "dCEUsxk07B8",
+   "titulo": "Una ola de melaza de 8 metros arrasó Boston #Shorts",
+   "publicado": "2026-12-22",
+   "duracion_s": 21,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "JEi9a2KPEzk",
    "titulo": "El calor de enero que hizo reventar un tanque de melaza #Shorts",
@@ -39,48 +87,66 @@
    "titulo": "La ola de 46 metros que borró pueblos enteros #Shorts",
    "publicado": "2026-12-20",
    "duracion_s": 30,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -25.0,
+   "alerta_s3": false,
+   "final_pct": 41.7
   },
   {
    "id": "XWMmTppX9eE",
    "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
    "publicado": "2026-12-20",
    "duracion_s": 34,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -27.8,
+   "alerta_s3": false,
+   "final_pct": 27.8
   },
   {
    "id": "0S8IOXi6Y7k",
    "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
    "publicado": "2026-12-20",
    "duracion_s": 29,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -27.3,
+   "alerta_s3": false,
+   "final_pct": 34.2
   },
   {
    "id": "FrgQcfpIWus",
    "titulo": "El sonido más fuerte de la historia #Shorts",
    "publicado": "2026-12-20",
    "duracion_s": 27,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -128.6,
+   "alerta_s3": false,
+   "final_pct": 143.8
   },
   {
    "id": "xiNG50oAOAU",
    "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
    "publicado": "2026-12-20",
    "duracion_s": 17,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -17.3,
+   "alerta_s3": false,
+   "final_pct": 25.7
   },
   {
    "id": "jDSPaCrMsjE",
    "titulo": "¿Y si mañana la radio te volviera a pedir calma? #Shorts",
    "publicado": "2026-12-19",
    "duracion_s": 24,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -10.0,
+   "alerta_s3": false,
+   "final_pct": 30.0
   },
   {
    "id": "gYSAgRt-P18",
@@ -89,9 +155,9 @@
    "duracion_s": 21,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -44.5,
+   "perdida_s3": -29.9,
    "alerta_s3": false,
-   "final_pct": 54.0
+   "final_pct": 38.7
   },
   {
    "id": "ozZGQwS7z14",
@@ -108,7 +174,7 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -32.4,
+   "perdida_s3": -31.7,
    "alerta_s3": false,
    "final_pct": 37.6
   },
@@ -119,9 +185,9 @@
    "duracion_s": 32,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -5.8,
+   "perdida_s3": -15.2,
    "alerta_s3": false,
-   "final_pct": 17.9
+   "final_pct": 24.3
   },
   {
    "id": "kHTHqn5-T4E",
@@ -130,9 +196,9 @@
    "duracion_s": 36,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -62.5,
+   "perdida_s3": -57.7,
    "alerta_s3": false,
-   "final_pct": 66.7
+   "final_pct": 61.5
   },
   {
    "id": "NZZUHf_2-FM",
@@ -141,9 +207,9 @@
    "duracion_s": 44,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -12.7,
+   "perdida_s3": -13.6,
    "alerta_s3": false,
-   "final_pct": 19.4
+   "final_pct": 20.6
   },
   {
    "id": "aC-XyNB__tI",
@@ -171,9 +237,9 @@
    "duracion_s": 39,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.4,
+   "perdida_s3": -24.2,
    "alerta_s3": false,
-   "final_pct": 38.2
+   "final_pct": 37.9
   },
   {
    "id": "aPKU_luj36w",
@@ -237,9 +303,9 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.5,
+   "perdida_s3": -24.4,
    "alerta_s3": false,
-   "final_pct": 31.6
+   "final_pct": 31.5
   },
   {
    "id": "f7zdLYEoK34",

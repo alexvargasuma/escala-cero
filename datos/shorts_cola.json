@@ -583,7 +583,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-22T00:06:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "F4m0tSZKGrg",
+   "slot": "2026-12-24T18:00:00Z",
+   "subido_el": "2026-12-23T23:49:20Z"
   },
   {
    "id": "melaza-boston-1919_24-26",
@@ -602,8 +605,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-22T00:04:00Z",
-   "estado": "pendiente",
-   "titulo_original": "La empresa dijo que fue una bomba. No lo fue. #Shorts"
+   "estado": "subido",
+   "titulo_original": "La empresa dijo que fue una bomba. No lo fue. #Shorts",
+   "yt_id": "9VbzFVGUal8",
+   "slot": "2026-12-24T13:00:00Z",
+   "subido_el": "2026-12-23T23:49:20Z"
   },
   {
    "id": "melaza-boston-1919_27-27",
@@ -752,7 +758,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-22T00:05:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "p1xDJefjEJc",
+   "slot": "2026-12-24T15:00:00Z",
+   "subido_el": "2026-12-23T23:49:20Z"
   },
   {
    "id": "armero-1985_04-05",
@@ -771,7 +780,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-22T00:07:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "7oddNTCzEBY",
+   "slot": "2026-12-24T22:30:00Z",
+   "subido_el": "2026-12-23T23:49:20Z"
   },
   {
    "id": "armero-1985_18-19",

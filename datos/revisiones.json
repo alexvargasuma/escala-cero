@@ -2,12 +2,21 @@
  {
   "nombre": "tsunami-indico-2004_08-09",
   "fecha": "2026-12-23",
-  "modelo": "gemini-3.8-flash",
+  "modelo": "gemini-3.5-flash-lite",
   "error": null,
-  "nota": 7.0,
-  "resumen": "La animación complementa perfectamente la narración y los datos explicativos sobre el impacto del tsunami en Sumatra. La locución es sintética pero clara y con buen ritmo, aunque carece del dramatismo propio de un documental de catástrofes.",
+  "nota": 9,
+  "resumen": "Vídeo animado sobre el tsunami de Sumatra en 2004, su altura y la enorme cantidad de víctimas en la región de Aceh.",
   "fidelidad": null,
-  "problemas": []
+  "problemas": [
+   {
+    "tipo": "ininteligible",
+    "t": "00:20",
+    "cita": "En la región de H",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Pronunciar claramente 'región de Aceh' en lugar de 'H'."
+   }
+  ]
  },
  {
   "nombre": "tsunami-indico-2004_13-14",
@@ -15,36 +24,36 @@
   "modelo": "gemini-3.5-flash-lite",
   "error": null,
   "nota": 7,
-  "resumen": "El vídeo relata cómo una niña británica de 10 años salvó a los bañistas de una playa tailandesa en 2004 al reconocer los signos de un tsunami gracias a una clase reciente de geografía.",
+  "resumen": "Vídeo animado en español que relata cómo una niña de diez años salvó a cientos de personas de un tsunami en Tailandia en 2004 gracias a lo que aprendió en el colegio.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "tsunami-indico-2004_16-17",
+  "fecha": "2026-12-23",
+  "modelo": "gemini-3.5-flash-lite",
+  "error": null,
+  "nota": 6,
+  "resumen": "El vídeo relata el trágico accidente del tren Reina del Mar durante el tsunami de Sri Lanka en 2004. Presenta una narración fluida pero con una voz sintética monótona.",
   "fidelidad": null,
   "problemas": [
    {
     "tipo": "voz_robotica",
     "t": "00:00",
-    "cita": "Contención contenida",
+    "texto": "Durante el tsunami de 2004...",
     "gravedad": "media",
     "confianza": 0.9,
-    "propuesta": "Mejorar la naturalidad y entonación de la locución."
+    "propuesta": "Utilizar una voz en off con mayor expresividad y variación tonal para evitar el tono robótico."
    }
   ]
  },
  {
-  "nombre": "tsunami-indico-2004_16-17",
-  "fecha": "2026-12-23",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 7,
-  "resumen": "El relato es claro, conciso y está bien acompañado por las animaciones y efectos de sonido. Sin embargo, la locución es sintética y mantiene un tono algo plano y falto de dramatismo para la gravedad del hecho narrado.",
-  "fidelidad": null,
-  "problemas": []
- },
- {
   "nombre": "tsunami-indico-2004_18-19",
   "fecha": "2026-12-23",
-  "modelo": "gemini-3.8-flash",
+  "modelo": "gemini-3.5-flash-lite",
   "error": null,
-  "nota": 7.0,
-  "resumen": "El relato se comprende a la perfección con una locución clara y bien mezclada. Visualmente la segunda mitad recurre a una ilustración con coníferas poco representativa del paisaje tropical tailandés donde habita el pueblo moken.",
+  "nota": 8,
+  "resumen": "El vídeo explica cómo la falta de sistemas de alerta en el Índico en 2004 contrastó con el conocimiento tradicional del pueblo Moken. La narración es fluida y la animación acompaña correctamente la historia.",
   "fidelidad": null,
   "problemas": []
  },
@@ -53,18 +62,9 @@
   "fecha": "2026-12-23",
   "modelo": "gemini-3.5-flash-lite",
   "error": null,
-  "nota": 7,
-  "resumen": "Documental animado sobre el tsunami del océano Índico en 2004, narrando su origen tectónico, impacto y consecuencias minuto a minuto.",
-  "fidelidad": 0.126,
-  "problemas": [
-   {
-    "tipo": "voz_robotica",
-    "t": "00:00",
-    "cita": "narración general",
-    "gravedad": "media",
-    "confianza": 0.8,
-    "propuesta": "utilizar una voz con mayor entonación y naturalidad"
-   }
-  ]
+  "nota": 9,
+  "resumen": "Documental animado detallando la cronología y el impacto devastador del tsunami del océano Índico de 2004, destacando datos científicos, historias humanas y los sistemas de alerta posteriores.",
+  "fidelidad": 0.999,
+  "problemas": []
  }
 ]

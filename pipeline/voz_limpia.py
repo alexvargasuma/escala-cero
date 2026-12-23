@@ -68,15 +68,24 @@ def punto_corte(x: np.ndarray, sr: int, desde: float, hasta: float) -> float:
     return (a + int(rms.argmin())) / 100
 
 
+def _detecta(wav: Path, estilo: str) -> tuple[list, int]:
+    """Whisper a veces se salta la instrucción en trozos largos (escena 13 del tsunami): se prueba también con trozos cortos."""
+    for hasta in (12, 5, 3):
+        pal = _palabras(wav, hasta)
+        n = fin_instruccion([p[0] for p in pal], estilo)
+        if n:
+            return pal, n
+    return pal, 0
+
+
 def limpiar(wav: Path, estilo: str) -> Path:
-    """Devuelve el WAV sin la instrucción (en caché como <nombre>.limpia.wav)."""
-    out = wav.with_suffix(".limpia.wav")
+    """Devuelve el WAV sin la instrucción (en caché como <nombre>.limpia2.wav)."""
+    out = wav.with_suffix(".limpia2.wav")
     if out.exists() and out.stat().st_size > 4000:
         return out
     with wave.open(str(wav), "rb") as w:
         sr, x = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
-    pal = _palabras(wav, 12)
-    n = fin_instruccion([p[0] for p in pal], estilo)
+    pal, n = _detecta(wav, estilo)
     corte = 0.0
     if n:
         sig = pal[n][1] if n < len(pal) else pal[n - 1][2] + 0.6
@@ -88,10 +97,12 @@ def limpiar(wav: Path, estilo: str) -> Path:
         w.setframerate(sr)
         w.writeframes(x[int(corte * sr):].tobytes())
     if n:
-        if fin_instruccion([p[0] for p in _palabras(tmp, 12)], estilo):
+        if _detecta(tmp, estilo)[1]:
             tmp.unlink()
             raise RuntimeError(f"la voz sigue leyendo la instrucción de estilo ({wav.name})")
         print(f"  voz: quitada la instrucción leída en alto «{' '.join(p[0] for p in pal[:n])}» ({corte:.2f}s)")
+    else:
+        print(f"  voz: sin instrucción audible; al principio se oye: {' '.join(p[0] for p in pal)}")
     tmp.rename(out)
     return out
 
@@ -107,6 +118,7 @@ if __name__ == "__main__":
         wav = tts._gemini_fit(tts._gemini_scene(s["narration"], cache), s["narration"])
         oido = " ".join(p[0] for p in _palabras(wav))
         r = difflib.SequenceMatcher(None, _norm(tts.pronunciacion.hablado(s["narration"])), _norm(oido), autojunk=False).ratio()
-        malas += r < 0.8
-        print(f"{i:02d} [{r:.2f}] {tts.wav_duration(wav):.1f}s\n   guion: {s['narration']}\n   se oye: {oido}")
-    print(f"escenas con parecido < 0,80: {malas}")
+        inicio = " ".join(p[0] for p in _palabras(wav, 3))
+        malas += r < 0.8 or bool(_detecta(wav, tts.GEMINI_STYLE)[1])
+        print(f"{i:02d} [{r:.2f}] {tts.wav_duration(wav):.1f}s\n   guion: {s['narration']}\n   se oye: {oido}\n   primeros 3 s: {inicio}")
+    print(f"escenas dudosas: {malas}")

@@ -27,6 +27,8 @@ jobs:
       publish_at: ${{ steps.cola.outputs.publish_at }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # si esperó en cola, lee el estado actual y no repite un vídeo ya subido
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

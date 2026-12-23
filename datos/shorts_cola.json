@@ -794,6 +794,63 @@
    "yt_id": "9GUUjAGruGs",
    "slot": "2026-12-23T13:00:00Z",
    "subido_el": "2026-12-22T23:55:38Z"
+  },
+  {
+   "id": "lituya-bay-1958_11-14",
+   "video": "lituya-bay-1958",
+   "asset": "lituya-bay-1958_11-14.mp4",
+   "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
+   "descripcion": "Más alta que la Torre Eiffel y el Empire State: la ola de 524 m",
+   "tags": [
+    "Lituya Bay",
+    "megatsunami",
+    "la ola más alta de la historia",
+    "tsunami Alaska 1958",
+    "desastres naturales",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-23T10:06:15Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "lituya-bay-1958_15-17",
+   "video": "lituya-bay-1958",
+   "asset": "lituya-bay-1958_15-17.mp4",
+   "titulo": "Un padre puso proa a la ola de 524 metros con su hijo de 7 años #Shorts",
+   "descripcion": "Soltó toda la cadena, puso proa a la ola y rezó",
+   "tags": [
+    "Lituya Bay",
+    "megatsunami",
+    "la ola más alta de la historia",
+    "tsunami Alaska 1958",
+    "desastres naturales",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-23T10:06:15Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "lituya-bay-1958_18-20",
+   "video": "lituya-bay-1958",
+   "asset": "lituya-bay-1958_18-20.mp4",
+   "titulo": "La ola más alta de la historia hundió un barco y se llevó a dos personas #Shorts",
+   "descripcion": "El Badger se hundió. A los Wagner nunca los encontraron",
+   "tags": [
+    "Lituya Bay",
+    "megatsunami",
+    "la ola más alta de la historia",
+    "tsunami Alaska 1958",
+    "desastres naturales",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-23T10:06:15Z",
+   "estado": "pendiente"
   }
  ]
 }

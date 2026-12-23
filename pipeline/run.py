@@ -203,7 +203,10 @@ def main(force_classic: bool = False) -> None:
         plan_shorts += [(sh, False) for sh in auto]
     shorts = []
     for n, (sh, manual) in enumerate(plan_shorts, 1):
-        a, b = sh["scenes"]
+        a, b = sh["scenes"]  # la primera escena es la 1
+        if not 1 <= a <= b <= len(meta["scenes"]):  # un Short mal numerado no tumba el vídeo
+            print(f"AVISO: Short con escenas fuera de rango {sh['scenes']}; se omite: {sh['title']}")
+            continue
         if args.scenes and b > len(scenes):
             continue
         path = cola_dir / f"{meta['id']}_{a:02d}-{b:02d}.mp4"  # id estable: no se duplica al repetir el reciclaje
@@ -280,5 +283,10 @@ if __name__ == "__main__":
         if not animated or "--solo-shorts" in sys.argv:
             raise
         traceback.print_exc()
-        print(f"AVISO: la versión animada ha fallado ({e!r}). Se repite con la versión clásica.")
-        main(force_classic=True)
+        if "motor de voz" in str(e):  # fallo de voz (cuota): se reintenta igual, sin perder la animación
+            print("AVISO: ha fallado la voz; se reintenta una vez con la misma versión animada.")
+            time.sleep(60)
+            main()
+        else:
+            print(f"AVISO: la versión animada ha fallado ({e!r}). Se repite con la versión clásica.")
+            main(force_classic=True)

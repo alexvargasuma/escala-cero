@@ -7,6 +7,7 @@ Una escena se anima añadiendo `"anima"` en `video.json`. Se dibuja en CPU con s
 - Los tiempos son un trozo literal de la narración (`"rompe": "se sueltan"`) o segundos. La acción ocurre cuando la voz llega ahí.
 - Los rótulos admiten `"en": "texto"` en lugar de `"at"`.
 - `"golpes": [["texto", "impact|whoosh", volumen]]` añade sonido sincronizado.
+- Los Shorts numeran las escenas desde 1.
 - **Reutilizar antes que escribir código.** Una pieza nueva solo si ninguna sirve, y con parámetros. No usar la misma pieza dos veces en un vídeo salvo con otro lugar y aspecto (regla: ninguna escena repetida).
 
 | Pieza | Qué muestra | Parámetros |

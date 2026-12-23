@@ -1,0 +1,26 @@
+name: Comprobar voz de un vídeo
+# Transcribe las voces en caché y las compara con el guion. No gasta cuota de Gemini.
+on:
+  workflow_dispatch:
+    inputs:
+      video: {description: "Carpeta del vídeo dentro de videos/", default: "tsunami-indico-2004"}
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: (sudo apt-get update || sudo apt-get update) && sudo apt-get install -y ffmpeg
+      - run: pip install numpy faster-whisper==1.1.1 requests
+      - uses: actions/cache/restore@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
+          restore-keys: voz-todos-
+      - env:
+          VIDEO: ${{ inputs.video }}
+        run: python pipeline/voz_limpia.py "videos/$VIDEO/video.json"

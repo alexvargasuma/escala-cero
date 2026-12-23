@@ -25,7 +25,7 @@ GEMINI_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Iapetus")
 # Sin instrucción de estilo: con «Narrador... pausada... Lee exactamente este texto:» delante, Gemini leía/rellenaba ~17 s
 # extra por escena (11 palabras = 21,6 s; solo el texto = 4,2 s) y el vídeo de Lituya salía de 9,7 min en vez de ~3,5.
 # Estilo opcional (variable de entorno GEMINI_TTS_STYLE); vacío = sin prefijo. Solo activarlo tras medir duración (workflow «Voz natural»).
-GEMINI_STYLE = os.environ.get("GEMINI_TTS_STYLE", "Con tensión contenida:")  # activo desde 22-dic (medido: misma duración que sin estilo). Vacío = sin prefijo
+GEMINI_STYLE = os.environ.get("GEMINI_TTS_STYLE", "Con tensión contenida:")  # activo desde 22-dic. Gemini la lee en alto al empezar: voz_limpia.py la recorta. Vacío = sin prefijo
 GEMINI_GAP = float(os.environ.get("GEMINI_GAP", "21"))  # segundos mínimos entre llamadas (cuota por minuto)
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_VOICE = "em_alex"
@@ -148,6 +148,9 @@ def _gemini_fit(wav: Path, text: str) -> Path:
     """Recorta silencio inicial/final y COMPRIME (no borra) las pausas largas a ~0,35 s, para que queden pausas naturales entre
     frases. Antes se borraban todas las pausas >0,45 s y se aceleraba hasta 1,6x: la voz sonaba corrida y robótica.
     Solo acelera (máx. 1,12x) si la lectura es muy lenta."""
+    if GEMINI_STYLE and wav.stem != _key(text, False, ""):  # voz generada con estilo: quita la instrucción si se lee en alto
+        import voz_limpia
+        wav = voz_limpia.limpiar(wav, GEMINI_STYLE)
     fit = wav.with_suffix(".fit.wav")
     words = len(text.split())
     if not fit.exists():

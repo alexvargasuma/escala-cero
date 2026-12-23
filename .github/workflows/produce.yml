@@ -56,7 +56,7 @@ jobs:
       - name: Instalar Piper y Pillow
         run: |
           pip install --index-url https://download.pytorch.org/whl/cpu torch
-          pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts skia-python
+          pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts skia-python faster-whisper==1.1.1 requests
       - name: Recuperar imágenes ya generadas (no gastan cuota de Cloudflare)
         uses: actions/cache/restore@v4
         with:

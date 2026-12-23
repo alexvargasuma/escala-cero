@@ -1,13 +1,13 @@
 {
- "dia": 8,
+ "dia": 9,
  "semana": 2,
- "shorts_publicados_desde_inicio": 29,
+ "shorts_publicados_desde_inicio": 35,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 9,
- "shorts_programados": 5,
- "vistas_shorts_total": 13794,
- "media_vistas_short": 475.7,
- "mediana_vistas_short": 273,
+ "shorts_en_cola": 19,
+ "shorts_programados": 3,
+ "vistas_shorts_total": 13819,
+ "media_vistas_short": 394.8,
+ "mediana_vistas_short": 221,
  "suscriptores": 16,
  "meta_semana": {
   "n": 2,
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 29,
-   "media": 475.7
+   "shorts": 35,
+   "media": 394.8
   },
   "Álvaro (Edge)": {
    "shorts": 2,

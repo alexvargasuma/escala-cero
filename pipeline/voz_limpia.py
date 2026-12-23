@@ -100,7 +100,7 @@ if __name__ == "__main__":
     os.environ["GEMINI_SOLO_CACHE"] = "1"
     import tts
     v = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    cache, malas = tts._gemini_cache_dir(Path("build") / v["id"] / "voice"), 0
+    cache, malas = tts._gemini_cache_dir(Path.cwd() / "build" / v["id"]), 0
     for i, s in enumerate(v["scenes"], 1):
         wav = tts._gemini_fit(tts._gemini_scene(s["narration"], cache), s["narration"])
         oido = " ".join(p[0] for p in _palabras(wav))

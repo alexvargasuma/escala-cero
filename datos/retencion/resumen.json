@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-23T14:29:43.508077Z",
+ "actualizado": "2026-12-24T14:30:21.521817Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "9VbzFVGUal8",
+   "titulo": "La empresa culpó a una bomba. Mintió: 21 muertos por un tanque mal construido #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 32,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "uddMfLo4nt4",
+   "titulo": "Una ola de lodo de 30 metros golpeó Armero a medianoche #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 16,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "n60IOlEiSV4",
+   "titulo": "Una ola de melaza a 56 km/h: la gente no pudo huir #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "bvmQXC9nD34",
+   "titulo": "La inundación más absurda de la historia: 8 metros de melaza y 21 muertos #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 17,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "rEjV7cRlTwQ",
+   "titulo": "El mar se retiró y la gente fue a mirar: el tsunami que mató a 230.000 (2004)",
+   "publicado": "2026-12-23",
+   "duracion_s": 305,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "5dWQzgo1rAY",
+   "titulo": "El cielo rojo de «El grito» podría ser de Krakatoa #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 22,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "9GUUjAGruGs",
    "titulo": "Omayra resistió 60 horas atrapada en el lodo de Armero #Shorts",
@@ -71,16 +119,22 @@
    "titulo": "12.000 toneladas de melaza en un tanque que nadie probó #Shorts",
    "publicado": "2026-12-21",
    "duracion_s": 20,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -16.7,
+   "alerta_s3": false,
+   "final_pct": 20.8
   },
   {
    "id": "ssgT3U5ML7A",
    "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
    "publicado": "2026-12-21",
    "duracion_s": 248,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 3.2,
+   "alerta_s3": false,
+   "final_pct": 23.1
   },
   {
    "id": "D1igwaHtoAk",
@@ -89,9 +143,9 @@
    "duracion_s": 30,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -25.0,
+   "perdida_s3": -18.8,
    "alerta_s3": false,
-   "final_pct": 41.7
+   "final_pct": 31.2
   },
   {
    "id": "XWMmTppX9eE",
@@ -100,9 +154,9 @@
    "duracion_s": 34,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -27.8,
+   "perdida_s3": -25.0,
    "alerta_s3": false,
-   "final_pct": 27.8
+   "final_pct": 25.0
   },
   {
    "id": "0S8IOXi6Y7k",
@@ -111,9 +165,9 @@
    "duracion_s": 29,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -27.3,
+   "perdida_s3": -26.5,
    "alerta_s3": false,
-   "final_pct": 34.2
+   "final_pct": 33.8
   },
   {
    "id": "FrgQcfpIWus",
@@ -122,9 +176,9 @@
    "duracion_s": 27,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -128.6,
+   "perdida_s3": -121.6,
    "alerta_s3": false,
-   "final_pct": 143.8
+   "final_pct": 135.9
   },
   {
    "id": "xiNG50oAOAU",
@@ -185,9 +239,9 @@
    "duracion_s": 32,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -15.2,
+   "perdida_s3": -14.8,
    "alerta_s3": false,
-   "final_pct": 24.3
+   "final_pct": 26.3
   },
   {
    "id": "kHTHqn5-T4E",

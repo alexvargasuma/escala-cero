@@ -3,12 +3,22 @@
   "variante": "1_ANTES",
   "estilo": "",
   "palabras": 27,
-  "bruto_s": 10.0,
-  "final_s": 9.8
+  "bruto_s": 10.3,
+  "final_s": 10.0
  },
  {
   "variante": "1_ANTES",
-  "error": "GeminiQuota('HTTP 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+  "estilo": "",
+  "palabras": 13,
+  "bruto_s": 7.1,
+  "final_s": 5.6
+ },
+ {
+  "variante": "1_ANTES",
+  "estilo": "",
+  "palabras": 36,
+  "bruto_s": 11.5,
+  "final_s": 11.5
  },
  {
   "variante": "2_DESPUES",
@@ -16,6 +26,13 @@
   "palabras": 34,
   "bruto_s": 14.5,
   "final_s": 13.6
+ },
+ {
+  "variante": "2_DESPUES",
+  "estilo": "",
+  "palabras": 37,
+  "bruto_s": 13.1,
+  "final_s": 13.1
  },
  {
   "variante": "2_DESPUES",

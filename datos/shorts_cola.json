@@ -824,7 +824,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-24T10:01:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "JuYCv1U_H_M",
+   "slot": "2026-12-25T13:00:00Z",
+   "subido_el": "2026-12-24T23:41:53Z"
   },
   {
    "id": "lituya-bay-1958_15-17",
@@ -900,8 +903,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-24T10:03:00Z",
-   "estado": "pendiente",
-   "titulo_original": "Una niña de 10 años salvó una playa entera del tsunami #Shorts"
+   "estado": "subido",
+   "titulo_original": "Una niña de 10 años salvó una playa entera del tsunami #Shorts",
+   "yt_id": "DvPxp4bNZwI",
+   "slot": "2026-12-25T18:00:00Z",
+   "subido_el": "2026-12-24T23:41:53Z"
   },
   {
    "id": "tsunami-indico-2004_16-17",
@@ -920,8 +926,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-24T10:00:00Z",
-   "estado": "pendiente",
-   "titulo_original": "La ola arrastró un tren con 1.700 muertos en Sri Lanka #Shorts"
+   "estado": "subido",
+   "titulo_original": "La ola arrastró un tren con 1.700 muertos en Sri Lanka #Shorts",
+   "yt_id": "Dr8NXGb0OlA",
+   "slot": "2026-12-25T07:30:00Z",
+   "subido_el": "2026-12-24T23:41:53Z"
   },
   {
    "id": "tsunami-indico-2004_18-19",
@@ -997,7 +1006,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-24T10:02:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "mO-IUkWr02Y",
+   "slot": "2026-12-25T15:00:00Z",
+   "subido_el": "2026-12-24T23:41:53Z"
   },
   {
    "id": "tsunami-indico-2004_22-23",

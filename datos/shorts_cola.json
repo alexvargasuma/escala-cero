@@ -627,7 +627,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-22T00:08:00Z",
+   "no_antes": "2026-12-24T10:14:00Z",
    "estado": "pendiente",
    "titulo_original": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts"
   },
@@ -823,7 +823,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T10:06:15Z",
+   "no_antes": "2026-12-24T10:01:00Z",
    "estado": "pendiente"
   },
   {
@@ -842,7 +842,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T10:06:15Z",
+   "no_antes": "2026-12-24T10:04:00Z",
    "estado": "pendiente"
   },
   {
@@ -861,7 +861,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T10:06:15Z",
+   "no_antes": "2026-12-24T10:07:00Z",
    "estado": "pendiente"
   },
   {
@@ -880,14 +880,14 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:06:00Z",
    "estado": "pendiente"
   },
   {
    "id": "tsunami-indico-2004_13-14",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_13-14.mp4",
-   "titulo": "Una niña de 10 años salvó una playa entera del tsunami #Shorts",
+   "titulo": "Una niña de 10 años salvó a 100 personas de un tsunami gracias a una clase de geografía #Shorts",
    "descripcion": "Tilly Smith reconoció el mar retirándose porque lo había visto en clase de geografía dos semanas antes.",
    "tags": [
     "tsunami 2004",
@@ -899,14 +899,15 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-24T10:03:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Una niña de 10 años salvó una playa entera del tsunami #Shorts"
   },
   {
    "id": "tsunami-indico-2004_16-17",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_16-17.mp4",
-   "titulo": "La ola arrastró un tren con 1.700 muertos en Sri Lanka #Shorts",
+   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
    "descripcion": "El tren Reina del Mar: el peor accidente ferroviario de la historia, durante el tsunami de 2004.",
    "tags": [
     "tsunami 2004",
@@ -918,8 +919,9 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-24T10:00:00Z",
+   "estado": "pendiente",
+   "titulo_original": "La ola arrastró un tren con 1.700 muertos en Sri Lanka #Shorts"
   },
   {
    "id": "tsunami-indico-2004_18-19",
@@ -937,7 +939,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:09:00Z",
    "estado": "pendiente"
   },
   {
@@ -956,7 +958,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:08:00Z",
    "estado": "pendiente"
   },
   {
@@ -975,7 +977,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:05:00Z",
    "estado": "pendiente"
   },
   {
@@ -994,7 +996,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:02:00Z",
    "estado": "pendiente"
   },
   {
@@ -1013,14 +1015,14 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
+   "no_antes": "2026-12-24T10:13:00Z",
    "estado": "pendiente"
   },
   {
    "id": "tsunami-indico-2004_06-07",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_06-07.mp4",
-   "titulo": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora #Shorts",
+   "titulo": "La ola viaja a 800 km/h, como un avión de pasajeros #Shorts",
    "descripcion": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami 2004",
@@ -1032,14 +1034,15 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-24T10:10:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora #Shorts"
   },
   {
    "id": "tsunami-indico-2004_10-12",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_10-12.mp4",
-   "titulo": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el… #Shorts",
+   "titulo": "El tsunami más mortal de la historia cruzó un océano entero: 14 países #Shorts",
    "descripcion": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el terremoto y nadie sabe lo que se acerca.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami 2004",
@@ -1051,14 +1054,15 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-24T10:11:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el… #Shorts"
   },
   {
    "id": "tsunami-indico-2004_15-15",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_15-15.mp4",
-   "titulo": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts",
+   "titulo": "A 1.500 km del terremoto, miles murieron sin haber sentido nada #Shorts",
    "descripcion": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami 2004",
@@ -1070,8 +1074,9 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-23T19:00:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-24T10:12:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts"
   }
  ]
 }

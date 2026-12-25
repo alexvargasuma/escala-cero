@@ -628,8 +628,9 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-25T10:10:00Z",
-   "estado": "pendiente",
-   "titulo_original": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts"
+   "estado": "pausado",
+   "titulo_original": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts",
+   "nota": "exp.14: Melaza sin tracción, no subir"
   },
   {
    "id": "krakatoa-1883_08-10",

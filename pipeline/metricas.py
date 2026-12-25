@@ -15,8 +15,24 @@ up = get(yt + "channels", part="contentDetails,statistics", mine="true")["items"
 print("canal:", up["statistics"])
 os.makedirs("datos", exist_ok=True)
 json.dump({**up["statistics"], "actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat()}, open("datos/canal.json", "w"), indent=1)
-ids = [i["contentDetails"]["videoId"] for i in get(yt + "playlistItems", part="contentDetails", maxResults=50,
-       playlistId=up["contentDetails"]["relatedPlaylists"]["uploads"])["items"]]
+_todos, _tok = [], None
+while True:
+    _q = dict(part="contentDetails", maxResults=50, playlistId=up["contentDetails"]["relatedPlaylists"]["uploads"])
+    if _tok:
+        _q["pageToken"] = _tok
+    _r = get(yt + "playlistItems", **_q)
+    _todos += [i["contentDetails"]["videoId"] for i in _r["items"]]
+    _tok = _r.get("nextPageToken")
+    if not _tok:
+        break
+# totales de TODOS los vídeos (el detalle con Analytics se limita a los 50 más recientes)
+_tot = {}
+for _k in range(0, len(_todos), 50):
+    for _v in get(yt + "videos", part="statistics,contentDetails,status", id=",".join(_todos[_k:_k + 50]))["items"]:
+        _tot[_v["id"]] = {"vistas": int(_v["statistics"].get("viewCount", 0)), "dur": _v["contentDetails"]["duration"], "privacidad": _v["status"]["privacyStatus"]}
+os.makedirs("datos", exist_ok=True)
+json.dump({"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(), "videos": _tot}, open("datos/totales.json", "w"), indent=1)
+ids = _todos[:50]
 vids = get(yt + "videos", part="snippet,status,statistics,contentDetails", id=",".join(ids))["items"]
 today = datetime.date.today().isoformat()
 out = []

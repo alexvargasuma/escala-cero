@@ -22,8 +22,8 @@ ESTADO = ROOT / "datos" / "shorts_cola.json"
 LARGOS = ROOT / "datos" / "largos.json"
 RELEASE = "shorts-cola"
 TZ = ZoneInfo("Europe/Madrid")
-HUECOS = ["08:30", "14:00", "16:00", "19:00", "23:30"]  # exp. 10 (22-dic): sin 20:00/22:00 (peor vistas/h), prueba 14:00 y 19:00; largos a las 18:00 (lun/mié/vie/sáb)
-MAX_DIA = 4  # por día de cuota de YouTube (se reinicia a las 08:00 UTC); deja ~3.500 unidades para el largo y el resto
+HUECOS = ["08:30", "16:00", "19:00"]  # exp. 13 (25-dic): 3 al día (antes 5)  # exp. 10 (22-dic): sin 20:00/22:00 (peor vistas/h), prueba 14:00 y 19:00; largos a las 18:00 (lun/mié/vie/sáb)
+MAX_DIA = 3  # por día de cuota de YouTube (se reinicia a las 08:00 UTC); deja ~3.500 unidades para el largo y el resto
 TAGS = ["shorts", "historia", "desastres", "documental animado", "curiosidades"]
 
 

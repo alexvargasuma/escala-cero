@@ -627,7 +627,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:14:00Z",
+   "no_antes": "2026-12-25T10:10:00Z",
    "estado": "pendiente",
    "titulo_original": "¿Sabes qué guarda el tanque más cercano a tu casa? #Shorts"
   },
@@ -845,7 +845,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:04:00Z",
+   "no_antes": "2026-12-25T10:00:00Z",
    "estado": "pendiente"
   },
   {
@@ -864,7 +864,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:07:00Z",
+   "no_antes": "2026-12-25T10:01:00Z",
    "estado": "pendiente"
   },
   {
@@ -883,7 +883,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:06:00Z",
+   "no_antes": "2026-12-25T10:03:00Z",
    "estado": "pendiente"
   },
   {
@@ -936,7 +936,7 @@
    "id": "tsunami-indico-2004_18-19",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_18-19.mp4",
-   "titulo": "Detectaron el tsunami y no sabían a quién llamar #Shorts",
+   "titulo": "El tsunami más mortal de la historia se detectó a tiempo y nadie sabía a quién llamar #Shorts",
    "descripcion": "En 2004 no había ningún sistema de alerta en el océano Índico.",
    "tags": [
     "tsunami 2004",
@@ -948,14 +948,15 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:09:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-25T10:05:00Z",
+   "estado": "pendiente",
+   "titulo_original": "Detectaron el tsunami y no sabían a quién llamar #Shorts"
   },
   {
    "id": "tsunami-indico-2004_01-02",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_01-02.mp4",
-   "titulo": "El mar se retiró y la gente fue a mirar #Shorts",
+   "titulo": "El mar se retiró de golpe y miles fueron a mirar: 230.000 murieron #Shorts",
    "descripcion": "El mar se retiró y la gente fue a mirar",
    "tags": [
     "tsunami 2004",
@@ -967,8 +968,9 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:08:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-25T10:06:00Z",
+   "estado": "pendiente",
+   "titulo_original": "El mar se retiró y la gente fue a mirar #Shorts"
   },
   {
    "id": "tsunami-indico-2004_03-05",
@@ -986,7 +988,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:05:00Z",
+   "no_antes": "2026-12-25T10:04:00Z",
    "estado": "pendiente"
   },
   {
@@ -1027,7 +1029,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:13:00Z",
+   "no_antes": "2026-12-25T10:09:00Z",
    "estado": "pendiente"
   },
   {
@@ -1046,7 +1048,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:10:00Z",
+   "no_antes": "2026-12-25T10:07:00Z",
    "estado": "pendiente",
    "titulo_original": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora #Shorts"
   },
@@ -1066,7 +1068,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:11:00Z",
+   "no_antes": "2026-12-25T10:02:00Z",
    "estado": "pendiente",
    "titulo_original": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el… #Shorts"
   },
@@ -1086,7 +1088,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-24T10:12:00Z",
+   "no_antes": "2026-12-25T10:08:00Z",
    "estado": "pendiente",
    "titulo_original": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts"
   }

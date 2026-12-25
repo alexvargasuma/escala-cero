@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-24T14:30:21.521817Z",
+ "actualizado": "2026-12-25T14:24:09.546771Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "JuYCv1U_H_M",
+   "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
+   "publicado": "2026-12-25",
+   "duracion_s": 30,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "Dr8NXGb0OlA",
+   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
+   "publicado": "2026-12-25",
+   "duracion_s": 25,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "7oddNTCzEBY",
+   "titulo": "El mapa que señalaba Armero 1 mes antes de borrarla #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 16,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "F4m0tSZKGrg",
+   "titulo": "La bahía de Boston se quedó marrón hasta el verano #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "p1xDJefjEJc",
+   "titulo": "Hubo orden de evacuar Armero, pero cortaron la luz #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 16,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "9VbzFVGUal8",
    "titulo": "La empresa culpó a una bomba. Mintió: 21 muertos por un tanque mal construido #Shorts",
@@ -121,9 +161,9 @@
    "duracion_s": 20,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -16.7,
+   "perdida_s3": -20.0,
    "alerta_s3": false,
-   "final_pct": 20.8
+   "final_pct": 28.0
   },
   {
    "id": "ssgT3U5ML7A",
@@ -209,9 +249,9 @@
    "duracion_s": 21,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -29.9,
+   "perdida_s3": -29.8,
    "alerta_s3": false,
-   "final_pct": 38.7
+   "final_pct": 38.6
   },
   {
    "id": "ozZGQwS7z14",
@@ -403,26 +443,23 @@
    "final_pct": 19.6
   },
   {
-   "id": "oiX-4zhGyCU",
-   "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
+   "id": "f7zdLYEoK34",
+   "titulo": "¿Por qué chocaron dos Boeing 747 en Tenerife? El peor accidente aéreo de la historia",
    "publicado": "2026-12-16",
-   "duracion_s": 29,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -63.5,
-   "alerta_s3": false,
-   "final_pct": 73.1
+   "duracion_s": 219,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
   },
   {
-   "id": "3hRGztx58Rw",
-   "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
-   "publicado": "2026-12-15",
-   "duracion_s": 26,
+   "id": "hLfKNn0UmOY",
+   "titulo": "Un niño de 7 años sobrevivió a la ola más alta de la historia #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -17.1,
+   "perdida_s3": -5.3,
    "alerta_s3": false,
-   "final_pct": 25.3
+   "final_pct": 15.8
   },
   {
    "id": "L1IVXmVmnpQ",

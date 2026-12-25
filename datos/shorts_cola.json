@@ -847,7 +847,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-25T10:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "r3fDyU1lapc",
+   "slot": "2026-12-26T07:30:00Z",
+   "subido_el": "2026-12-25T23:30:31Z"
   },
   {
    "id": "lituya-bay-1958_18-20",
@@ -866,7 +869,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-25T10:01:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "Vh6CGpW46h0",
+   "slot": "2026-12-26T15:00:00Z",
+   "subido_el": "2026-12-25T23:30:31Z"
   },
   {
    "id": "tsunami-indico-2004_08-09",
@@ -885,7 +891,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-25T10:03:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "ewC0vPZmQdA",
+   "slot": "2026-12-27T07:30:00Z",
+   "subido_el": "2026-12-25T23:30:31Z"
   },
   {
    "id": "tsunami-indico-2004_13-14",
@@ -1070,8 +1079,11 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-25T10:02:00Z",
-   "estado": "pendiente",
-   "titulo_original": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el… #Shorts"
+   "estado": "subido",
+   "titulo_original": "Cruza el océano Índico en todas direcciones, hacia costas donde nadie ha sentido el… #Shorts",
+   "yt_id": "p1-LWpO64pk",
+   "slot": "2026-12-26T18:00:00Z",
+   "subido_el": "2026-12-25T23:30:31Z"
   },
   {
    "id": "tsunami-indico-2004_15-15",

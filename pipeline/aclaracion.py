@@ -1,6 +1,6 @@
 """Añade una aclaración a la descripción de un vídeo y la publica como comentario del canal (idempotente).
 Uso: aclaracion.py video_id "marcador" "texto" """
-import json, sys, urllib.request, urllib.parse
+import json, sys, urllib.error, urllib.request, urllib.parse
 import upload
 vid, marca, texto = sys.argv[1:4]
 H = {"Authorization": f"Bearer {upload._access_token()}", "Content-Type": "application/json"}
@@ -9,7 +9,11 @@ API = "https://www.googleapis.com/youtube/v3/"
 
 def call(path, method="GET", body=None, **p):
     url = API + path + ("?" + urllib.parse.urlencode(p) if p else "")
-    r = urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode() if body else None, H, method=method))
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode() if body else None, H, method=method))
+    except urllib.error.HTTPError as e:
+        print("ERROR", path, e.code, e.read()[:500])
+        raise
     return json.load(r)
 
 

@@ -1,13 +1,31 @@
 [
  {
+  "id": "JuYCv1U_H_M",
+  "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
+  "privacidad": "public",
+  "publicado": "2026-12-25T13:00:35Z",
+  "dur": "PT30S",
+  "stats": {
+   "viewCount": "3",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
   "id": "Dr8NXGb0OlA",
   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
   "privacidad": "public",
   "publicado": "2026-12-25T07:30:33Z",
   "dur": "PT25S",
   "stats": {
-   "viewCount": "182",
-   "likeCount": "1",
+   "viewCount": "243",
+   "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
@@ -54,31 +72,13 @@
   "curva": []
  },
  {
-  "id": "JuYCv1U_H_M",
-  "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
-  "privacidad": "private",
-  "publicado": "2026-12-24T23:41:59Z",
-  "dur": "PT30S",
-  "stats": {
-   "viewCount": "0",
-   "likeCount": "0",
-   "dislikeCount": "0",
-   "favoriteCount": "0",
-   "commentCount": "0"
-  },
-  "resumen": [],
-  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
-  "fuentes": [],
-  "curva": []
- },
- {
   "id": "7oddNTCzEBY",
   "titulo": "El mapa que señalaba Armero 1 mes antes de borrarla #Shorts",
   "privacidad": "public",
   "publicado": "2026-12-24T22:30:33Z",
   "dur": "PT16S",
   "stats": {
-   "viewCount": "18",
+   "viewCount": "21",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -132,7 +132,7 @@
   "publicado": "2026-12-24T13:00:15Z",
   "dur": "PT32S",
   "stats": {
-   "viewCount": "4",
+   "viewCount": "5",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -222,7 +222,7 @@
   "publicado": "2026-12-23T15:00:15Z",
   "dur": "PT22S",
   "stats": {
-   "viewCount": "56",
+   "viewCount": "57",
    "likeCount": "1",
    "dislikeCount": "0",
    "favoriteCount": "0",

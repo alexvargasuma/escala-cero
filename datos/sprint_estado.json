@@ -1,13 +1,13 @@
 {
  "dia": 11,
  "semana": 2,
- "shorts_publicados_desde_inicio": 40,
+ "shorts_publicados_desde_inicio": 41,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 11,
- "shorts_programados": 3,
- "vistas_shorts_total": 10807,
- "media_vistas_short": 270.2,
- "mediana_vistas_short": 67,
+ "shorts_en_cola": 10,
+ "shorts_programados": 2,
+ "vistas_shorts_total": 10876,
+ "media_vistas_short": 265.3,
+ "mediana_vistas_short": 61,
  "suscriptores": 18,
  "meta_semana": {
   "n": 2,
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 40,
-   "media": 270.2
+   "shorts": 41,
+   "media": 265.3
   }
  }
 }

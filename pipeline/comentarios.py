@@ -70,7 +70,8 @@ def fetch():
         except urllib.error.HTTPError as e:
             if e.code == 403:  # comentarios desactivados / sin vídeos públicos
                 print("commentThreads 403:", e.read()[:300])
-                break
+                print("::error::El token no puede leer comentarios (falta el permiso youtube.force-ssl): regenera YOUTUBE_REFRESH_TOKEN con auth/get_refresh_token.py")
+                sys.exit(1)
             raise
         stop = False
         for t in r.get("items", []):

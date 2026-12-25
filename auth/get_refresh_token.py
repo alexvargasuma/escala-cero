@@ -14,7 +14,8 @@ REDIRECT = "http://127.0.0.1:8080"
 SCOPE = (
     "https://www.googleapis.com/auth/youtube.upload "
     "https://www.googleapis.com/auth/youtube "
-    "https://www.googleapis.com/auth/yt-analytics.readonly"
+    "https://www.googleapis.com/auth/yt-analytics.readonly "
+    "https://www.googleapis.com/auth/youtube.force-ssl"  # leer y publicar comentarios
 )
 
 client_id = input("client_id: ").strip()

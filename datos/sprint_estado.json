@@ -1,14 +1,14 @@
 {
- "dia": 10,
+ "dia": 11,
  "semana": 2,
- "shorts_publicados_desde_inicio": 39,
+ "shorts_publicados_desde_inicio": 40,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 15,
+ "shorts_en_cola": 11,
  "shorts_programados": 3,
- "vistas_shorts_total": 13879,
- "media_vistas_short": 355.9,
- "mediana_vistas_short": 120,
- "suscriptores": 17,
+ "vistas_shorts_total": 10807,
+ "media_vistas_short": 270.2,
+ "mediana_vistas_short": 67,
+ "suscriptores": 18,
  "meta_semana": {
   "n": 2,
   "hasta": "2026-12-28",
@@ -24,30 +24,30 @@
    "vistas": 1309
   },
   {
-   "id": "3hRGztx58Rw",
-   "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
-   "vistas": 1196
-  },
-  {
    "id": "abHqTO3L2Ao",
    "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
    "vistas": 1180
   },
   {
-   "id": "L1IVXmVmnpQ",
-   "titulo": "La ola más alta de la historia subió 524 metros #Shorts",
-   "vistas": 1147
+   "id": "Z6KSwUgrgZw",
+   "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
+   "vistas": 926
   },
   {
-   "id": "oiX-4zhGyCU",
-   "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
-   "vistas": 993
+   "id": "pj96Lvs-eHI",
+   "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
+   "vistas": 914
+  },
+  {
+   "id": "xiNG50oAOAU",
+   "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
+   "vistas": 794
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 39,
-   "media": 355.9
+   "shorts": 40,
+   "media": 270.2
   }
  }
 }

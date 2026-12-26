@@ -1307,6 +1307,186 @@
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:00Z",
    "estado": "descartado"
+  },
+  {
+   "id": "andes-1972_05-07",
+   "video": "andes-1972",
+   "asset": "andes-1972_05-07.mp4",
+   "titulo": "Un error de 3 minutos estrelló este avión en los Andes con 45 personas #Shorts",
+   "descripcion": "Vuelo 571, 13 de octubre de 1972.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_10-12",
+   "video": "andes-1972",
+   "asset": "andes-1972_10-12.mp4",
+   "titulo": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts",
+   "descripcion": "La búsqueda del vuelo 571 se canceló con supervivientes en la montaña.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_15-16",
+   "video": "andes-1972",
+   "asset": "andes-1972_15-16.mp4",
+   "titulo": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts",
+   "descripcion": "Andes, 29 de octubre de 1972.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_20-22",
+   "video": "andes-1972",
+   "asset": "andes-1972_20-22.mp4",
+   "titulo": "Caminaron 60 km por los Andes sin mapa y una piedra les salvó la vida #Shorts",
+   "descripcion": "Parrado y Canessa encontraron al arriero Sergio Catalán.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_08-09",
+   "video": "andes-1972",
+   "asset": "andes-1972_08-09.mp4",
+   "titulo": "La noche más dura de los Andes: 30 grados bajo cero dentro de un avión roto #Shorts",
+   "descripcion": "Primera noche del vuelo 571.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_17-19",
+   "video": "andes-1972",
+   "asset": "andes-1972_17-19.mp4",
+   "titulo": "Escalaron 4.500 metros sin cuerdas ni botas para salvar a sus amigos #Shorts",
+   "descripcion": "Tres supervivientes del vuelo 571 salieron a buscar ayuda.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_01-04",
+   "video": "andes-1972",
+   "asset": "andes-1972_01-04.mp4",
+   "titulo": "Un avión, 45 personas y 72 días en la nieve: solo 16 volvieron a casa #Shorts",
+   "descripcion": "Vuelo 571, Andes, 1972.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_13-14",
+   "video": "andes-1972",
+   "asset": "andes-1972_13-14.mp4",
+   "titulo": "72 días en los Andes sin comida: la decisión más dura de su vida #Shorts",
+   "descripcion": "Los supervivientes del vuelo 571 la tomaron juntos.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "andes-1972_23-24",
+   "video": "andes-1972",
+   "asset": "andes-1972_23-24.mp4",
+   "titulo": "De las 45 personas que subieron al vuelo, 16 vuelven a casa #Shorts",
+   "descripcion": "De las 45 personas que subieron al vuelo, 16 vuelven a casa.\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "Andes 1972",
+    "vuelo 571",
+    "La sociedad de la nieve",
+    "milagro de los Andes",
+    "supervivencia",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": false,
+   "voz": "Iapetus",
+   "no_antes": "2026-12-30T19:00:00Z",
+   "estado": "pendiente"
   }
  ]
 }

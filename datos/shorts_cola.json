@@ -959,8 +959,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-26T10:00:00Z",
-   "estado": "pendiente",
-   "titulo_original": "Detectaron el tsunami y no sabían a quién llamar #Shorts"
+   "estado": "subido",
+   "titulo_original": "Detectaron el tsunami y no sabían a quién llamar #Shorts",
+   "yt_id": "PLuQUt0j9CI",
+   "slot": "2026-12-27T15:00:00Z",
+   "subido_el": "2026-12-26T22:56:36Z"
   },
   {
    "id": "tsunami-indico-2004_01-02",
@@ -979,8 +982,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-26T10:01:00Z",
-   "estado": "pendiente",
-   "titulo_original": "El mar se retiró y la gente fue a mirar #Shorts"
+   "estado": "subido",
+   "titulo_original": "El mar se retiró y la gente fue a mirar #Shorts",
+   "yt_id": "H3qi6jYpxZg",
+   "slot": "2026-12-27T18:00:00Z",
+   "subido_el": "2026-12-26T22:56:36Z"
   },
   {
    "id": "tsunami-indico-2004_03-05",
@@ -999,8 +1005,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-26T10:02:00Z",
-   "estado": "pendiente",
-   "titulo_original": "1.300 kilómetros de fondo marino se rompieron en 10 minutos #Shorts"
+   "estado": "subido",
+   "titulo_original": "1.300 kilómetros de fondo marino se rompieron en 10 minutos #Shorts",
+   "yt_id": "BKwIqL5RHxs",
+   "slot": "2026-12-28T07:30:00Z",
+   "subido_el": "2026-12-26T22:56:36Z"
   },
   {
    "id": "tsunami-indico-2004_20-21",
@@ -1103,8 +1112,11 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-26T10:03:00Z",
-   "estado": "pendiente",
-   "titulo_original": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts"
+   "estado": "subido",
+   "titulo_original": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts",
+   "yt_id": "qw6iOPJ-Rzc",
+   "slot": "2026-12-28T15:00:00Z",
+   "subido_el": "2026-12-26T22:56:36Z"
   },
   {
    "id": "tsunami-japon-2011_08-09",

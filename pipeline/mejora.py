@@ -19,7 +19,8 @@ for v in m:
                 "pct_visto": r[3] if r else None, "subs": r[4] if r else None,
                 "ctr": v.get("impresiones") if isinstance(v.get("impresiones"), list) else None})
 out.sort(key=lambda x: -x["vistas_por_hora"])
-res = {"actualizado": ahora.isoformat(), "videos": out}
+import cola  # noqa: E402  (al principio del informe: si la cola de largos se está vaciando, es lo primero que hay que ver)
+res = {"actualizado": ahora.isoformat(), "cola_largos": cola.vigilar(), "videos": out}
 for t in ("short", "largo"):
     xs = [x for x in out if x["tipo"] == t and x["horas"] >= 24]
     res[f"media_vistas_{t}"] = round(sum(x["vistas"] for x in xs) / len(xs), 1) if xs else None

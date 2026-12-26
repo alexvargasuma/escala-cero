@@ -76,8 +76,14 @@ def _gemini_cache_dir(outdir: Path) -> Path:
     return d
 
 
+def _limite(msg: str) -> str:
+    """Qué límite de la cuota ha saltado (para el registro): identificador y valor."""
+    ids = re.findall(r'"quotaId":\s*"([^"]+)"', msg) + re.findall(r'"quotaValue":\s*"?(\d+)', msg) + re.findall(r"limit: \d+", msg)
+    return " ".join(dict.fromkeys(ids))
+
+
 def _gemini_call(text: str) -> bytes:
-    text = pronunciacion.hablado(text)  # cifras, horas y nombres tal como se pronuncian
+    text = "\n\n".join(pronunciacion.hablado(p) for p in text.split("\n\n"))  # cifras, horas y nombres tal como se pronuncian
     key = os.environ.get("GEMINI_API_KEY", "")
     if not key:
         raise RuntimeError("falta GEMINI_API_KEY")
@@ -99,7 +105,7 @@ def _gemini_call(text: str) -> bytes:
             last = "audio vacío"
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf8", "replace")
-            last = f"HTTP {e.code} {msg[:300]}"
+            last = f"HTTP {e.code} {_limite(msg)} {msg[:300]}"
             if e.code == 429:
                 if re.search(r"PerDay|per day|daily", msg, re.I):
                     raise GeminiQuota(last) from None
@@ -118,6 +124,45 @@ def _key(text: str, spoken: bool, style: str | None = None) -> str:
     t = pronunciacion.hablado(text) if spoken else text
     st = GEMINI_STYLE if style is None else style
     return hashlib.sha1(f"{GEMINI_MODEL}|{GEMINI_VOICE}|{st}|{t}".encode()).hexdigest()[:20]
+
+
+def _en_cache(text: str, cache: Path) -> bool:
+    return any(f.exists() and f.stat().st_size > 4000 for f in
+               (cache / f"{_key(text, False)}.wav", cache / f"{_key(text, False, '')}.wav", cache / f"{_key(text, True)}.wav"))
+
+
+def _gemini_bloques(texts: list[str], cache: Path) -> int:
+    """Genera las escenas que faltan de 3 en 3 por llamada (la cuota diaria cuenta llamadas). Devuelve cuántas ha dejado en caché.
+    Un bloque que no se puede cortar con seguridad se deja sin guardar: _gemini_scene lo hará escena a escena."""
+    if os.environ.get("GEMINI_SOLO_CACHE") == "1" or os.environ.get("GEMINI_BLOQUES", "1") == "0":
+        return 0
+    try:
+        import voz_bloques
+    except ImportError:
+        return 0
+    if not voz_bloques.disponible():
+        return 0
+    hechas = 0
+    for g in voz_bloques.grupos(texts, [not _en_cache(t, cache) for t in texts]):
+        if len(g) < 2:
+            continue
+        partes = [texts[k] for k in g]
+        nombre = "bloque_" + _key(" ".join(partes), True)
+        raw, wav = cache / f"{nombre}.raw", cache / f"{nombre}.tmp"
+        try:
+            raw.write_bytes(_gemini_call("\n\n".join(partes)))
+            fmt = [] if raw.read_bytes()[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1"]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *fmt, "-i", str(raw), "-ar", "44100", "-ac", "1", "-f", "wav", str(wav)], check=True)
+            voz_bloques.separar(wav, partes, [cache / f"{_key(t, True)}.wav" for t in partes])
+            hechas += len(g)
+            print(f"  voz: escenas {g[0] + 1}-{g[-1] + 1} en una sola llamada")
+        except voz_bloques.CorteDudoso as e:
+            print(f"  AVISO voz: el bloque {g[0] + 1}-{g[-1] + 1} no se puede cortar con seguridad ({e}); irá escena a escena")
+        finally:
+            raw.unlink(missing_ok=True)
+            wav.unlink(missing_ok=True)
+        time.sleep(GEMINI_GAP)
+    return hechas
 
 
 def _gemini_scene(text: str, cache: Path) -> Path:
@@ -172,20 +217,22 @@ def _gemini_fit(wav: Path, text: str) -> Path:
 
 def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
     """Genera (y deja en caché) las escenas que falten. Devuelve (hechas hoy, total). Para sin error si se agota la cuota."""
-    cache, done = _gemini_cache_dir(outdir), 0
-    for t in texts:
-        try:
-            had = (cache / f"{_key(t, False)}.wav").exists() or (cache / f"{_key(t, False, '')}.wav").exists() or (cache / f"{_key(t, True)}.wav").exists()
+    cache = _gemini_cache_dir(outdir)
+    antes = sum(_en_cache(t, cache) for t in texts)
+    try:
+        _gemini_bloques(texts, cache)
+        for t in texts:
             _gemini_scene(t, cache)
-            done += 0 if had else 1
-        except GeminiQuota as e:
-            print(f"Gemini: cuota diaria agotada ({e}); el resto, otro día")
-            break
-    return done, len(texts)
+    except GeminiQuota as e:
+        print(f"Gemini: cuota diaria agotada ({e}); el resto, otro día")
+    ahora = sum(_en_cache(t, cache) for t in texts)
+    print(f"voz en caché: {ahora} de {len(texts)} escenas")
+    return ahora - antes, len(texts)
 
 
 def _gemini(texts: list[str], outdir: Path) -> list[Path]:
     cache = _gemini_cache_dir(outdir)
+    _gemini_bloques(texts, cache)
     outs = []
     for i, t in enumerate(texts, 1):
         wav = outdir / f"voice_{i:02d}.wav"

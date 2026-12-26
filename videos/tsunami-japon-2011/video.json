@@ -1,0 +1,475 @@
+{
+ "id": "tsunami-japon-2011",
+ "title": "El agua subió 40 metros: el tsunami que superó los muros de Japón (2011)",
+ "description": "11 de marzo de 2011, 14:46. Un terremoto de magnitud 9,1 frente a Japón lanza un tsunami contra uno de los países mejor preparados del mundo. El agua llega a subir 40 metros y pasa por encima de los muros. Unos 570 alumnos se salvan corriendo. Así fue, minuto a minuto.\n\n{chapters}\n\nFuentes: USGS, Agencia Meteorológica de Japón, Gobierno de Japón (gov-online.go.jp), The Japan Times, Associated Press, Wikipedia.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "tsunami Japón 2011",
+  "terremoto de Japón",
+  "Fukushima",
+  "Kamaishi",
+  "tsunami",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "El agua subió hasta 40 metros, tan alto como un edificio de 13 pisos. Japón tenía muros gigantes contra los tsunamis. Y el mar les pasó por encima.",
+   "prompt": "Colossal dark ocean wave pouring over the top of a massive concrete seawall, tiny Japanese coastal houses behind it",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble",
+    "water"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 40,
+     "label": "de altura",
+     "at": 0.2,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la historia real del tsunami de Japón, el 11 de marzo de 2011. Un tsunami es una ola gigante que nace cuando un terremoto sacude el fondo del mar.",
+   "prompt": "Quiet Japanese fishing harbor at midday in late winter, small boats moored, snowy pine hills, calm grey sea",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "11 mar 2011",
+     "label": "Japón",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Son las 14:46 de un viernes frío. En Tokio, la alerta automática salta en televisores y teléfonos. Avisa de que un gran terremoto llegará en cosa de un minuto.",
+   "prompt": "Crowded Tokyo crossing seen from above, pedestrians stopping at once and looking at glowing phones, tall buildings",
+   "chapter": "14:46, el terremoto",
+   "sfx": [
+    "siren"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "14:46",
+     "label": "viernes",
+     "at": 0.2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El terremoto empieza a unos 70 kilómetros de la costa, bajo el océano Pacífico. Tiene magnitud 9,1, en la escala que mide la energía de un terremoto. Es el más fuerte jamás registrado en Japón.",
+   "prompt": "Cutaway of dark ocean and seabed off a mountainous island coast, red shock rings spreading from a glowing point in the rock",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "9,1",
+     "label": "magnitud",
+     "at": 3.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El suelo tiembla durante unos seis minutos. La isla principal de Japón se desplaza 2,4 metros hacia el este. Es como si el país entero diera un paso de gigante.",
+   "prompt": "Office interior shaking violently, shelves toppling, papers flying, workers sheltering under desks seen from behind",
+   "sfx": [
+    "rumble",
+    "crackle"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 6,
+     "label": "minutos de temblor",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Bajo el mar, el fondo sube de golpe unos 7 metros. Al subir, empuja hacia arriba toda el agua que tiene encima. Así nace la ola.",
+   "prompt": "Underwater view of a huge slab of ocean floor thrusting upward, bulging column of blue water above it, sediment clouds",
+   "chapter": "Nace la ola",
+   "sfx": [
+    "rumble",
+    "water"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 7,
+     "label": "sube el fondo del mar",
+     "at": 0.8,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Tres minutos después del terremoto, las autoridades avisan de que viene un gran tsunami. Pero el primer cálculo se queda corto. Anuncian olas de 3 a 6 metros, y las de verdad serán mucho más altas.",
+   "prompt": "Emergency control room with a wall map of a coastline glowing red, operators at consoles seen from behind",
+   "sfx": [
+    "siren"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "3 a 6 metros",
+     "label": "el primer cálculo",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Muchos vecinos se quedan tranquilos, porque viven detrás de un muro. En el pueblo de Taro, el muro mide 10 metros de alto y más de 2 kilómetros de largo. La gente lo llama la Gran Muralla.",
+   "prompt": "Long grey concrete tsunami wall curving around a small Japanese town, rooftops sheltered behind it, sea on the other side",
+   "chapter": "La Gran Muralla",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 10,
+     "label": "mide el muro",
+     "at": 3.4,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Más de media hora después del terremoto, el mar llega a Taro. El agua pasa por encima del muro y arrasa las casas que había detrás. Quien se confió ya no tiene tiempo de huir.",
+   "prompt": "Black water cascading over a concrete barrier like a waterfall into narrow streets, wooden houses breaking apart",
+   "sfx": [
+    "water",
+    "impact",
+    "rumble"
+   ],
+   "shake": 9
+  },
+  {
+   "narration": "Al sur está la llanura de Sendai, una ciudad de un millón de habitantes. Allí no hay colinas que frenen el agua. La ola avanza varios kilómetros tierra adentro y arrastra coches, barcos y casas enteras.",
+   "prompt": "Aerial view of a dark wave front spreading across flat farmland and greenhouses, carrying cars, boats and whole houses",
+   "chapter": "Sendai",
+   "sfx": [
+    "water",
+    "rumble"
+   ],
+   "shake": 5
+  },
+  {
+   "narration": "Poco más de una hora después del terremoto, el agua cubre el aeropuerto de Sendai. Los viajeros se refugian en los pisos altos. Desde las ventanas ven flotar los coches por la pista.",
+   "prompt": "Airport runway submerged in brown flood water, drifting cars and small planes, people watching from terminal upper windows",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "15:55",
+     "label": "aeropuerto de Sendai",
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Mucha gente había corrido a los refugios oficiales. Pero nadie había previsto una ola tan alta. El agua alcanza más de 100 de esos refugios.",
+   "prompt": "School gymnasium on low ground surrounded by rising dark water at dusk, abandoned blankets by the doorway",
+   "sfx": [
+    "water",
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 100,
+     "label": "refugios inundados",
+     "at": 5,
+     "dur": 2.8,
+     "prefix": "+"
+    }
+   ]
+  },
+  {
+   "narration": "En la ciudad de Kamaishi, un instituto está muy cerca del mar. El temblor corta la luz, y los altavoces no funcionan. Los alumnos no esperan órdenes: echan a correr hacia las colinas.",
+   "prompt": "Group of Japanese students in school uniforms running up a road away from a seaside school, seen from behind",
+   "chapter": "El milagro de Kamaishi",
+   "sfx": [
+    "whoosh"
+   ],
+   "shake": 3
+  },
+  {
+   "narration": "Al lado hay un colegio de primaria. Los niños pequeños ven correr a los mayores y salen detrás de ellos. Los mayores los ayudan durante todo el camino.",
+   "prompt": "Older students holding hands with small children wearing yellow caps, hurrying together along a mountain road, back view",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Llegan al punto de encuentro, a un kilómetro. Una anciana les avisa de que la ladera se está derrumbando, así que siguen subiendo. Minutos después, el mar cubre el lugar donde estaban.",
+   "prompt": "Elderly woman pointing up a steep hillside with fallen rocks, a line of children climbing, dark water filling the valley below",
+   "sfx": [
+    "crackle",
+    "water"
+   ],
+   "shake": 4
+  },
+  {
+   "narration": "Las dos escuelas quedan destruidas, pero los alumnos se salvan: son unos 570. Habían ensayado esa carrera muchas veces. En Japón lo llaman el milagro de Kamaishi.",
+   "prompt": "Hundreds of children standing safe on a high wooded ridge at sunset, looking down over a flooded valley, silhouettes",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 570,
+     "label": "alumnos a salvo",
+     "at": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Más al norte está Fudai, un pueblo de pescadores. En los años 70, su alcalde se empeñó en construir una compuerta de 15 metros y medio. Muchos dijeron que era tirar el dinero.",
+   "prompt": "Giant concrete floodgate under construction between two forested cliffs, 1970s cranes and workers with helmets, small village",
+   "chapter": "El alcalde que acertó",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "15,5 metros",
+     "label": "la compuerta de Fudai",
+     "at": 4.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En 2011, la ola choca contra la compuerta de Fudai. Algo de agua pasa por encima, pero las casas quedan casi intactas. De unos 3.000 vecinos, solo desaparece uno.",
+   "prompt": "Huge wave smashing against tall closed steel floodgate towers between cliffs, peaceful green village sheltered behind",
+   "sfx": [
+    "impact",
+    "water"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 3000,
+     "label": "vecinos protegidos",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En la aldea de Aneyoshi hay una piedra con un aviso de sus antepasados: no construyáis casas por debajo de este punto. Los vecinos obedecieron. La ola se detuvo a unos 100 metros de la piedra.",
+   "prompt": "Old mossy carved stone tablet beside a mountain road in a cedar forest, debris line far below on the slope",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "No construir",
+     "label": "por debajo de este punto",
+     "at": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En la central nuclear de Fukushima, el mar también salta el muro. El agua inunda los generadores que enfrían los reactores. Tres reactores se funden, y más de 100.000 personas tienen que dejar sus casas.",
+   "prompt": "Coastal nuclear power plant with square reactor buildings hit by flood water, smoke rising, ominous grey sky",
+   "chapter": "Fukushima",
+   "sfx": [
+    "siren",
+    "rumble"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 100000,
+     "label": "evacuados",
+     "at": 7,
+     "dur": 2.8,
+     "prefix": "+"
+    }
+   ]
+  },
+  {
+   "narration": "La ola cruza el océano entero. Llega a la Antártida, a 13.000 kilómetros, y rompe el hielo de la costa. Se desprende tanto hielo como dos veces la isla de Manhattan.",
+   "prompt": "Antarctic ice shelf cracking, a gigantic flat iceberg breaking away into deep blue water, long swell lines",
+   "sfx": [
+    "crackle",
+    "water"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 13000,
+     "label": "de viaje",
+     "at": 2.6,
+     "dur": 2.8,
+     "suffix": " KM"
+    }
+   ]
+  },
+  {
+   "narration": "El balance es terrible: más de 22.000 personas muertas o desaparecidas. A nueve de cada diez víctimas las mató el agua, no el temblor.",
+   "prompt": "Rows of white paper lanterns floating on a calm dark bay at night, ruined shoreline in the distance",
+   "chapter": "El precio",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 22000,
+     "label": "muertos y desaparecidos",
+     "at": 1.2,
+     "dur": 2.8,
+     "prefix": "+"
+    }
+   ]
+  },
+  {
+   "narration": "Después, Japón levantó muros todavía más altos. Pero a los niños de Kamaishi los salvó correr. Si estás junto al mar y la tierra tiembla mucho rato, no esperes ningún aviso: sube a un lugar alto. En el próximo vídeo, 72 días perdidos en la nieve.",
+   "prompt": "Family climbing a stairway up a green coastal hill marked by lamps, calm sea and new white seawall behind them",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Monstrous black wave spilling over a concrete seawall above small houses",
+   "text": "40 METROS"
+  },
+  {
+   "prompt": "Tiny town behind a giant wall as an enormous wave rises beyond",
+   "text": "El muro no bastó"
+  },
+  {
+   "prompt": "Students running uphill from a wall of dark water",
+   "text": "570 niños corrieron"
+  },
+  {
+   "prompt": "Cars and boats swirling in black flood water between buildings",
+   "text": "14:46"
+  },
+  {
+   "prompt": "Nuclear plant by the sea under a towering wave",
+   "text": "Fukushima"
+  },
+  {
+   "prompt": "Lone floodgate standing against a gigantic wave",
+   "text": "Se rieron de él"
+  },
+  {
+   "prompt": "Ancient stone tablet with a tsunami approaching the valley",
+   "text": "La piedra avisó"
+  },
+  {
+   "prompt": "Flooded airport with floating planes at dusk",
+   "text": "Japón 2011"
+  },
+  {
+   "prompt": "Red shock rings under a dark ocean beside an island",
+   "text": "9,1"
+  },
+  {
+   "prompt": "Lone figure on a hill watching a drowned city",
+   "text": "22.000"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    8,
+    9
+   ],
+   "title": "El muro antitsunamis más famoso de Japón medía 10 metros. La ola lo superó #Shorts",
+   "gancho": "El muro medía 10 metros. La ola, más",
+   "publish_offset_hours": 19,
+   "description": "Taro, Japón, 11 de marzo de 2011: el agua pasó por encima de la Gran Muralla."
+  },
+  {
+   "scenes": [
+    13,
+    16
+   ],
+   "title": "El mayor milagro del tsunami de Japón: 570 alumnos corrieron y se salvaron todos #Shorts",
+   "gancho": "570 alumnos corrieron sin esperar órdenes",
+   "publish_offset_hours": 26,
+   "description": "Kamaishi, 2011: los alumnos subieron a las colinas y el mar cubrió sus escuelas."
+  },
+  {
+   "scenes": [
+    17,
+    18
+   ],
+   "title": "Se rieron de su compuerta de 15 metros. En 2011 salvó a 3.000 personas #Shorts",
+   "gancho": "Se rieron de él. Salvó a 3.000 personas",
+   "publish_offset_hours": 43,
+   "description": "La compuerta de Fudai frenó el tsunami de 2011."
+  },
+  {
+   "scenes": [
+    21,
+    22
+   ],
+   "title": "El tsunami de Japón rompió el hielo de la Antártida a 13.000 km #Shorts",
+   "gancho": "La ola rompió hielo a 13.000 km",
+   "publish_offset_hours": 50,
+   "description": "El tsunami de 2011 cruzó el planeta y dejó más de 22.000 muertos y desaparecidos en Japón."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  9,
+  13,
+  10,
+  20,
+  18,
+  19,
+  11,
+  6,
+  16
+ ]
+}

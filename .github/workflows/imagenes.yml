@@ -38,7 +38,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow
+      - run: pip install pillow numpy faster-whisper==1.1.1 requests  # whisper: corta la voz generada por bloques
       - uses: actions/cache/restore@v4
         with:
           path: build/*/**/*.jpg

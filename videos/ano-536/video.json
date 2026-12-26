@@ -1,0 +1,432 @@
+{
+ "id": "ano-536",
+ "title": "El peor año para estar vivo: 18 meses casi sin sol (año 536)",
+ "description": "Año 536. El sol pierde su fuerza durante unos 18 meses, nieva en verano en China y falta el pan en Irlanda. Un historiador de Harvard lo señala como quizá el peor año para estar vivo. Esta es la historia real del año en que el sol se apagó, y de cómo la ciencia encontró al culpable en el hielo.\n\n{chapters}\n\nFuentes: revista Science (2018), revista Antiquity (2018), History.com, Procopio, Casiodoro, Wikipedia. La ubicación del volcán sigue en debate.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "año 536",
+  "el peor año de la historia",
+  "volcán",
+  "peste de Justiniano",
+  "Edad Media",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "El sol perdió su fuerza durante 18 meses. Hizo frío en pleno verano, las cosechas se perdieron y el hambre se extendió de Irlanda a China. Era el año 536.",
+   "prompt": "Dim bluish sun like a pale disc behind a brown haze over a frozen wheat field, medieval peasants looking up",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "wind"
+   ],
+   "shake": 5,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 18,
+     "label": "meses casi sin sol",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Michael McCormick, historiador de Harvard, cree que quizá fue el peor año de la historia para estar vivo. Esta es la historia real de aquel año, y del culpable que nadie encontró en 1.500 años.",
+   "prompt": "Ancient open manuscript on a stone table lit by one candle, dark window with a faint grey sun",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Año 536",
+     "label": "¿el peor de la historia?",
+     "at": 2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Viajamos a Constantinopla, la actual Estambul, hace casi 1.500 años. En marzo de 536, sus habitantes levantan la vista y algo va mal. El sol ha salido, pero casi no da luz.",
+   "prompt": "Byzantine city with great domes and sea walls under a dark dusty sky at noon, people pointing upward",
+   "chapter": "El sol se apaga",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Marzo de 536",
+     "label": "Constantinopla",
+     "at": 4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El historiador Procopio vive esos días y los deja por escrito. Cuenta que el sol brilla sin fuerza, como la luna, durante todo el año. Dice que se parece a un eclipse, pero no termina.",
+   "prompt": "Robed Byzantine scholar writing at a balcony, seen from behind, weak moonlike sun above marble columns",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "En Italia, un alto funcionario llamado Casiodoro nota algo todavía más raro. A mediodía, las personas no hacen sombra en el suelo. Y el sol se ve de color azulado.",
+   "prompt": "Roman forum at noon with toga-clad people casting no shadows, faint blue sun in a hazy sky",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Sin sombra",
+     "label": "a mediodía",
+     "at": 4.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Casiodoro lo resume así: un invierno sin tormentas, una primavera sin suavidad y un verano sin calor. Las heladas llegan en plena cosecha. Las manzanas se quedan duras y las uvas saben agrias.",
+   "prompt": "Orchard with hard small apples and shriveled grapes covered in frost, abandoned harvest baskets",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "En Europa, el verano se enfría hasta 2 grados y medio. Parece poco, pero basta para que el trigo no madure bien. Y en aquel mundo, sin trigo no hay pan.",
+   "prompt": "Green unripe wheat stalks bent under light snow, a farmer kneeling with empty hands, back view",
+   "chapter": "El hambre",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "-2,5 °C",
+     "label": "en pleno verano",
+     "at": 1.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En Irlanda, los monjes apuntan en sus crónicas una frase muy corta: falta el pan. Y el pan sigue faltando hasta el año 539.",
+   "prompt": "Irish monk in a stone cell copying a chronicle, empty wooden bowl beside the inkwell, rain outside",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Falta el pan",
+     "label": "crónicas de Irlanda",
+     "at": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En China, a miles de kilómetros, nieva en agosto. La cosecha se retrasa y empieza una gran hambruna. Los textos hablan de un polvo amarillo que cae del cielo como ceniza.",
+   "prompt": "Ancient Chinese village with curved roofs under falling snow and yellow dust, rice terraces turned white",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Nieve en agosto",
+     "label": "China",
+     "at": 1.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En una región del norte de China, las crónicas cuentan que muere más de la mitad de la gente. Quizá exageran, pero describen un lugar desesperado.",
+   "prompt": "Long line of refugees with bundles walking along a dusty yellow river plain, dull brown sky",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "En Mesopotamia, el actual Irak, el grano casi desaparece de los mercados. Un libro antiguo cuenta que nadie consigue ni un puñado, aunque lo pague con oro.",
+   "prompt": "Empty Mesopotamian grain market with overturned baskets, a hand offering gold coins to a merchant with bare sacks",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Nadie entiende qué está pasando. En Escandinavia, en el norte de Europa, los ricos entierran tesoros de oro. Quizá eran regalos a los dioses para que devolvieran el sol.",
+   "prompt": "Norse chieftain burying golden collars in dark soil by torchlight, bare trees and a faint sun",
+   "chapter": "Un misterio de 1.500 años",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "¿Qué había tapado el sol? La primera pista aparece en los árboles. Cada año, el tronco forma un anillo: ancho si el año es bueno, y muy fino si es malo.",
+   "prompt": "Cross-section of a giant oak trunk with many growth rings, one ring extremely thin and dark, magnifier above",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "En los robles de Irlanda, el anillo del año 536 es finísimo. Ese año, los árboles casi no crecieron. El frío que contaban los libros había sido real.",
+   "prompt": "Ancient Irish oak forest in cold mist, stunted branches and few leaves, faint light between trunks",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "536",
+     "label": "casi sin crecer",
+     "at": 1,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La segunda pista está en el hielo. En un glaciar, la nieve de cada año queda enterrada bajo la siguiente. El hielo guarda el polvo de cada época, como las páginas de un libro.",
+   "prompt": "Cutaway of a glacier showing hundreds of thin stacked blue and grey layers, tiny scientists on top",
+   "chapter": "La pista del hielo",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "En 2013, un equipo de científicos perfora un glaciar de los Alpes suizos. Saca un cilindro de hielo de 72 metros. En la capa de la primavera de 536 hay trozos diminutos de cristal de volcán.",
+   "prompt": "Scientists in red parkas pulling a long ice core from a drill on an alpine summit, clear blue sky",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 72,
+     "label": "de hielo",
+     "at": 4.4,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "El culpable era un volcán. Una erupción enorme lanzó gas y ceniza a muchos kilómetros de altura. El viento extendió esa nube y tapó el sol en medio mundo.",
+   "prompt": "Colossal volcanic eruption column piercing the clouds and spreading like a dark umbrella over a frozen land",
+   "chapter": "El culpable",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Un volcán",
+     "label": "el culpable",
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Lo más raro es que todavía no sabemos qué volcán fue. Unos científicos señalan a Islandia. Otros creen que estaba en Norteamérica, y que pudieron estallar varios casi a la vez.",
+   "prompt": "Dark globe seen from space with three distant glowing volcanoes in the far north, ash veils drifting",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "¿Cuál fue?",
+     "label": "aún se discute",
+     "at": 1.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Y el año 536 solo fue el principio. Hacia el año 540 llega otra gran erupción, y el frío vuelve. Fue la década más fría de los últimos 2.300 años.",
+   "prompt": "Frozen medieval harbor with ships trapped in ice, second ash cloud rising on the horizon",
+   "chapter": "Y llegó la peste",
+   "sfx": [
+    "rumble",
+    "wind"
+   ],
+   "shake": 4,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 2300,
+     "label": "años sin tanto frío",
+     "at": 6.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En el año 541, una enfermedad aparece en los puertos de Egipto. Es la peste bubónica, que transmiten las pulgas de las ratas. Encuentra a una población débil y cansada de pasar hambre.",
+   "prompt": "Rats leaving a wooden grain ship down a rope onto an Egyptian harbor quay at dusk",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Año 541",
+     "label": "la peste",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La peste llega a Constantinopla, la capital del Imperio bizantino, y se extiende por todo el Mediterráneo. Algunos historiadores calculan que mató al menos a un tercio de los habitantes del imperio.",
+   "prompt": "Empty Byzantine avenue at night with closed doors, a single cart with a lantern, distant dome",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "1 de cada 3",
+     "label": "según algunos cálculos",
+     "at": 6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Europa tardó un siglo en recuperarse, y eso también está escrito en el hielo. Hacia el año 640 vuelve a haber plomo en él. Es la señal de que la gente fundía plata y hacía monedas otra vez.",
+   "prompt": "Medieval silver smelters pouring glowing metal by a furnace, smoke drifting toward white mountains",
+   "chapter": "La recuperación",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Año 640",
+     "label": "vuelve el dinero",
+     "at": 4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Una erupción así puede volver a ocurrir. La diferencia es que hoy vigilamos los volcanes y podemos prepararnos. Si alguien te dice que este es el peor año de la historia, háblale del 536. En el próximo vídeo, la ciudad que desapareció en tres minutos.",
+   "prompt": "Bright golden sunrise over ripe wheat fields and a distant quiet volcano with monitoring antennas",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Pale dying sun over a frozen dark medieval landscape",
+   "text": "18 MESES SIN SOL"
+  },
+  {
+   "prompt": "Terrified crowd staring at a dim blue sun",
+   "text": "Año 536"
+  },
+  {
+   "prompt": "Gigantic volcanic cloud swallowing the sun",
+   "text": "El peor año"
+  },
+  {
+   "prompt": "Snow falling over a summer wheat field",
+   "text": "Nevó en agosto"
+  },
+  {
+   "prompt": "Hooded monk holding an empty bowl in darkness",
+   "text": "Falta el pan"
+  },
+  {
+   "prompt": "People without shadows in a Roman square",
+   "text": "Sin sombra"
+  },
+  {
+   "prompt": "Ice core glowing blue with a black band inside",
+   "text": "La prueba"
+  },
+  {
+   "prompt": "Rats pouring from a ship toward a dark city",
+   "text": "Y luego, la peste"
+  },
+  {
+   "prompt": "Domed Byzantine city under black noon sky",
+   "text": "Noche a mediodía"
+  },
+  {
+   "prompt": "Earth half covered by a dark ash veil from space",
+   "text": "Medio mundo a oscuras"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    3,
+    5
+   ],
+   "title": "El año más oscuro de la historia: a mediodía la gente no tenía sombra #Shorts",
+   "gancho": "A mediodía, nadie tenía sombra",
+   "publish_offset_hours": 19,
+   "description": "Año 536: Procopio y Casiodoro describieron un sol sin fuerza."
+  },
+  {
+   "scenes": [
+    9,
+    11
+   ],
+   "title": "El peor año de la historia: nevó en agosto y el grano no se compraba ni con oro #Shorts",
+   "gancho": "Nevó en agosto",
+   "publish_offset_hours": 26,
+   "description": "Año 536: hambre en China y Mesopotamia."
+  },
+  {
+   "scenes": [
+    15,
+    17
+   ],
+   "title": "El misterio del peor año de la historia se resolvió con un cilindro de hielo de 72 metros #Shorts",
+   "gancho": "72 metros de hielo resolvieron el misterio",
+   "publish_offset_hours": 43,
+   "description": "El hielo de los Alpes guardaba cristal de volcán del año 536."
+  },
+  {
+   "scenes": [
+    19,
+    21
+   ],
+   "title": "A la década más fría en 2.300 años la siguió una de las peores pestes de la historia #Shorts",
+   "gancho": "Primero el frío. Luego, la peste",
+   "publish_offset_hours": 50,
+   "description": "Las erupciones de 536 y 540 y la peste de Justiniano."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  17,
+  9,
+  5,
+  3,
+  20,
+  16,
+  19,
+  10,
+  18
+ ]
+}

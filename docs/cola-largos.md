@@ -1,0 +1,13 @@
+# Cola de vídeos largos: que no vuelva a vaciarse
+
+**Qué pasó (23→26-dic-2026).** El último largo encolado fue tsunami-indico-2004 (mié 23). Nadie tenía el encargo de reponer la cola: los vídeos se añadían a mano, de uno en uno. Con la cola vacía, «Cola de producción» terminaba en verde sin producir nada, así que no saltó ningún aviso. Además, la voz gratuita de Gemini se gastaba a razón de una llamada por escena, y no daba para 4 vídeos por semana.
+
+**Regla fija (cada día, tarea «Mejora continua»).** Leer `cola_largos` al principio de `datos/mejora.json` (lo escribe `cola.py vigilar`). Con `alerta: true` (menos de 4 largos por delante), lo primero del día es escribir y encolar los guiones que falten; va antes que los experimentos.
+
+**Cómo encolar uno.**
+1. Tema: radar de `datos/tendencias/` + lo que rinde (récord o superlativo con cifra). Comprobar que no está ya en `videos/`. Verificar los datos con fuentes.
+2. Guion con Opus (`claude-opus-5-6`) según `docs/claridad.md`: 22-24 escenas, 25-45 palabras cada una, gancho en la primera frase. Pasar `python3 pipeline/claridad.py videos/<id>/video.json`.
+3. `videos/<id>/video.json` (10 miniaturas, 4 `shorts`) y `shorts_extra.json`. Los Shorts numeran las escenas desde 1, sin solaparse. Ningún `prompt` repetido de otro vídeo (`registry.json`).
+4. Entrada `pendiente` en `cola.json` y push a main. Las imágenes y la voz se generan solas; se produce y programa ≤4 días antes.
+
+**Cuota de voz.** `voz_bloques.py` pide 3 escenas por llamada y corta el audio por el silencio entre escenas: unas 8 llamadas por vídeo en vez de 23. Si el corte no es seguro, esas escenas se generan una a una. `GEMINI_BLOQUES=0` lo desactiva. Nunca se usa otra voz.

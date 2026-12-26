@@ -2,6 +2,9 @@
 
 Cada día: un experimento nuevo, evaluación de los anteriores. Datos en `datos/metricas.json`, `datos/mejora.json`, `datos/ab.json`.
 
+## Regla fija: cola de vídeos largos (26-dic)
+Lo primero cada día: `cola_largos` en `datos/mejora.json`. Con `alerta: true` quedan menos de 4 largos por delante: escribir y encolar los que falten antes de cualquier experimento. Cómo: `docs/cola-largos.md`.
+
 ## Regla fija: revisión Gemini (22-dic)
 Cada día, leer `datos/revisiones.json` (lo escribe `pipeline/revision_gemini.py` al producir cada largo y sus Shorts curados; ver `docs/revision-gemini.md`): problemas de gravedad alta/media con confianza ≥0,7, nota y `fidelidad` (<0,93 = palabras mal dichas). Convertir cada hallazgo repetido en una corrección de raíz (guion, pronunciación, prompt, mezcla) y anotarla aquí con su efecto. Primer hallazgo (Valdivia): rótulos deformados de FLUX en mapas/diagramas → `images.py` añade «no text, no letters…» a todo prompt nuevo (las imágenes ya en caché, incluidas las del tsunami, no se regeneran); si siguen saliendo, sustituir esas escenas por infografías de código (`infografias.py`) o poner el rótulo en el montaje.
 

@@ -7,6 +7,8 @@
     python pipeline/cola.py ver            # muestra la cola con las fechas en UTC
     python pipeline/cola.py sueltos        # Shorts sueltos (temas en tendencia) que pueden usar la voz hoy (lista JSON)
 
+    python pipeline/cola.py vigilar        # huecos de los próximos 9 días sin vídeo → datos/cola_estado.json (y aviso)
+
 Prioridad de la cuota diaria gratuita de Gemini TTS (voz Iapetus): primero los vídeos largos programados y sus
 Shorts derivados; los Shorts sueltos de `shorts_sueltos` en cola.json solo se producen con la cuota sobrante, es
 decir, cuando no queda ningún vídeo largo pendiente en los próximos 8 días, y nunca retrasan un estreno.
@@ -106,6 +108,29 @@ def sueltos(now=None, dias=8):
     _out(sueltos=json.dumps(lista))
 
 
+def vigilar(now=None, dias=9, minimo=4):
+    """Avisa ANTES de que la cola se vacíe. El 23-dic se publicó el último largo y nadie se enteró: con la cola vacía, el workflow
+    terminaba en verde sin producir nada. mejora.py copia este estado al principio de datos/mejora.json, que se lee a diario."""
+    now = now or datetime.now(timezone.utc)
+    c = _load()
+    futuros = {v["publicar"]: v for v in c["videos"] if _local(c, v["publicar"]) > now}
+    tz = ZoneInfo(c["huecos"]["zona"])
+    hoy = now.astimezone(tz).date()
+    huecos = [f"{hoy + timedelta(days=k)} {c['huecos']['hora']}" for k in range(dias + 1) if (hoy + timedelta(days=k)).weekday() in c["huecos"]["dias"]]
+    huecos = [h for h in huecos if now < _local(c, h) <= now + timedelta(days=dias)]
+    libres = [h for h in huecos if h not in futuros]
+    est = {"actualizado": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "largos_en_cola": len(futuros),
+           "proximos": [{"publicar": f, "video": v["video"], "estado": v["estado"]} for f, v in sorted(futuros.items())],
+           "huecos_sin_video": libres, "alerta": len(futuros) < minimo}
+    if est["alerta"]:
+        est["accion"] = (f"PRIORIDAD: quedan {len(futuros)} vídeos largos en cola (mínimo {minimo}). Escribir hoy los guiones que falten para "
+                         f"{', '.join(libres) or 'los siguientes huecos'} y encolarlos en cola.json (ver docs/cola-largos.md).")
+        print(f"::warning title=Cola de vídeos largos::{est['accion']}")
+    (ROOT / "datos" / "cola_estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(est, ensure_ascii=False, indent=1))
+    return est
+
+
 def hecho(video):
     c = _load()
     for v in c["videos"]:
@@ -129,6 +154,8 @@ if __name__ == "__main__":
         preparar()
     elif cmd == "sueltos":
         sueltos()
+    elif cmd == "vigilar":
+        vigilar()
     elif cmd == "hecho":
         hecho(sys.argv[2])
     else:

@@ -1,0 +1,452 @@
+{
+ "id": "andes-1972",
+ "title": "72 días en los Andes a 30 bajo cero: así sobrevivieron 16 de 45 (1972)",
+ "description": "13 de octubre de 1972. Un avión con 45 personas se parte contra una montaña de los Andes. La búsqueda se cancela y el mundo los da por muertos. 72 días después, 16 siguen vivos porque dos de ellos salieron andando. Así fue, día a día.\n\n{chapters}\n\nFuentes: National Geographic, History.com, History Hit, Wikipedia.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Andes 1972",
+  "vuelo 571",
+  "La sociedad de la nieve",
+  "milagro de los Andes",
+  "supervivencia",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Un avión se parte en dos en plena montaña. A bordo van 45 personas. Setenta y dos días después, cuando ya nadie las busca, 16 siguen vivas.",
+   "prompt": "White propeller airliner breaking in two against a snowy jagged ridge, tail section tearing away, snow exploding",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "wind"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 72,
+     "label": "días en la nieve",
+     "at": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la historia real del vuelo 571, en 1972. Se estrelló en los Andes, la gran cordillera que separa Chile y Argentina.",
+   "prompt": "Endless chain of white Andean summits under a pale sky, one tiny aircraft shadow crossing the snow",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Vuelo 571",
+     "label": "1972",
+     "at": 1,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El 13 de octubre de 1972, un avión militar uruguayo vuela hacia Santiago, la capital de Chile. Lleva a un equipo de rugby, con sus amigos y familiares. Muchos tienen unos 20 años.",
+   "prompt": "Young rugby players in 1970s clothes boarding a white twin-propeller plane on a sunny airfield, seen from behind",
+   "chapter": "El vuelo",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 45,
+     "label": "personas a bordo",
+     "at": 0.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El avión no puede volar por encima de las cumbres más altas. Por eso las rodea por un paso situado más al sur. Cruzar las montañas por allí lleva unos 11 minutos.",
+   "prompt": "Twin-propeller plane flying low through a wide mountain pass between towering white peaks, long curved route",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 11,
+     "label": "minutos para cruzar",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Solo 3 minutos después, el copiloto cree que ya ha cruzado. Las nubes no le dejan ver el suelo. El avión gira al norte y empieza a bajar, pero sigue en medio de los Andes.",
+   "prompt": "Cockpit interior filled with grey light, pilots from behind, thick cloud covering the whole windshield, old dials",
+   "sfx": [
+    "wind",
+    "siren"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 3,
+     "label": "minutos, y no 11",
+     "at": 0.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "De pronto aparece la roca, a pocos metros de las alas. El avión golpea la cresta de una montaña. Pierde un ala, la cola y después la otra ala.",
+   "prompt": "Aircraft wing shearing off on black rock, metal fragments and snow flying, view through swirling fog",
+   "chapter": "El choque",
+   "sfx": [
+    "impact",
+    "crackle"
+   ],
+   "shake": 10
+  },
+  {
+   "narration": "El fuselaje, el tubo donde van los pasajeros, cae sobre un glaciar, un río de hielo. Se desliza como un trineo a unos 350 kilómetros por hora, hasta que la nieve lo frena.",
+   "prompt": "Wingless plane fuselage sliding down a steep white slope like a sled, long furrow in the snow behind",
+   "sfx": [
+    "whoosh",
+    "rumble"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 350,
+     "label": "cuesta abajo",
+     "at": 5,
+     "dur": 2.8,
+     "suffix": " KM/H"
+    }
+   ]
+  },
+  {
+   "narration": "De las 45 personas, 33 llegan vivas a la primera noche. Están a más de 3.600 metros de altura, y casi nadie lleva ropa de abrigo. De noche, el frío baja a 30 grados bajo cero.",
+   "prompt": "Broken fuselage alone on a vast moonlit snowfield, faint warm light in its round windows, huge dark mountains",
+   "chapter": "La primera noche",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 30,
+     "label": "por la noche",
+     "at": 7.6,
+     "dur": 2.8,
+     "prefix": "-",
+     "suffix": " °C"
+    }
+   ]
+  },
+  {
+   "narration": "Los supervivientes tapan el agujero del avión con maletas y asientos. Duermen pegados unos a otros para no congelarse. Aun así, esa noche mueren cinco personas más.",
+   "prompt": "Wall of suitcases and torn seats blocking the open end of a plane cabin, huddled shapes under coats inside",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Los aviones de rescate pasan por encima, pero no los ven. El fuselaje es blanco y está sobre la nieve blanca. Desde el aire es invisible.",
+   "prompt": "View from high above a glacier, a barely visible white tube lost in the snow, search plane shadow passing",
+   "sfx": [
+    "wind",
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Invisible",
+     "label": "blanco sobre blanco",
+     "at": 4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Casi no hay comida: ocho tabletas de chocolate, tres botes de mermelada, unos pocos frutos secos y algo de vino. Cada persona toma un bocado al día. En una semana no queda nada.",
+   "prompt": "Few chocolate bars, small jam jars and a wine bottle laid out on an upturned suitcase in the snow",
+   "chapter": "Sin comida",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 8,
+     "label": "tabletas de chocolate",
+     "at": 1,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Unos diez días después del choque, los supervivientes escuchan las noticias en una pequeña radio. La búsqueda se ha cancelado. Todo el mundo los da por muertos.",
+   "prompt": "Small transistor radio with a bent antenna on the snow, group of ragged figures gathered around it, back view",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Búsqueda cancelada",
+     "label": "21 oct 1972",
+     "at": 4.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En esa montaña no hay plantas ni animales, solo nieve y roca. Para seguir vivos, toman la decisión más dura de su vida: alimentarse de los cuerpos de sus amigos muertos.",
+   "prompt": "Circle of silhouettes sitting in silence on the snow at dusk, heads bowed, enormous empty mountains around",
+   "chapter": "La decisión",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Lo hablan entre todos, y muchos se hacen la misma promesa: si yo muero, usad mi cuerpo para vivir. Solo piensan en volver con sus familias.",
+   "prompt": "Several gloved hands joined together over a snow-covered plane seat, soft golden evening light",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "El 29 de octubre, cerca de medianoche, llega otro golpe. Un alud, una avalancha de nieve, entra en el avión mientras duermen. Lo llena casi hasta el techo y mata a ocho personas.",
+   "prompt": "Night avalanche of powder snow swallowing a plane fuselage on a slope, moon behind the cloud of snow",
+   "chapter": "El alud",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 8,
+     "label": "muertos por el alud",
+     "at": 7.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Los que siguen vivos pasan unos tres días atrapados dentro, a oscuras y casi sin aire. Abren un agujero para respirar. Después cavan un túnel hasta la superficie.",
+   "prompt": "Cross-section of a plane cabin packed with snow, narrow tunnel rising to a small circle of daylight",
+   "sfx": [
+    "wind",
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 3,
+     "label": "días enterrados",
+     "at": 1,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Los supervivientes entienden que nadie va a venir. Si quieren vivir, alguien tiene que salir andando. Con el material aislante del avión cosen un saco de dormir para soportar el frío.",
+   "prompt": "Hands sewing silver quilted insulation fabric with copper wire inside a dim plane cabin, close on the material",
+   "chapter": "Salir andando",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "El 12 de diciembre, tres de ellos empiezan a subir: Parrado, Canessa y Vizintín. No tienen mapa, ni cuerdas, ni botas de montaña. Escalan hasta unos 4.500 metros de altura.",
+   "prompt": "Three tiny climbers in layered city clothes on an immense vertical snow face, no ropes, blue shadows",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 4500,
+     "label": "sin cuerdas",
+     "at": 8,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Desde la cima esperan ver los valles verdes de Chile. Pero solo ven más montañas nevadas, hasta el horizonte. Vizintín regresa al avión para que los otros dos tengan más comida.",
+   "prompt": "Two figures standing on a sharp summit facing an infinite sea of snowy peaks at sunrise, seen from behind",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Parrado y Canessa siguen solos. Caminan unos diez días en total y recorren cerca de 60 kilómetros. Poco a poco, la nieve desaparece. Ven un río, hierba y, por fin, vacas.",
+   "prompt": "Two exhausted walkers descending into a green valley with a river and grazing cows, snowy mountains behind",
+   "chapter": "Diez días a pie",
+   "sfx": [
+    "water"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 60,
+     "label": "a pie",
+     "at": 4.6,
+     "dur": 2.8,
+     "suffix": " KM"
+    }
+   ]
+  },
+  {
+   "narration": "Al otro lado del río hay un hombre a caballo. Es Sergio Catalán, un arriero, un pastor de ganado chileno. El agua hace tanto ruido que no se oyen. Entonces les lanza papel y lápiz atados a una piedra.",
+   "prompt": "Horseman in a poncho on the far bank of a roaring mountain river, two ragged men waving on the near side",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "Parrado escribe: «Vengo de un avión que cayó en las montañas. Hace diez días que estamos caminando». El arriero lee la nota y cabalga durante horas para avisar a la policía.",
+   "prompt": "Crumpled handwritten note wrapped around a stone held in a rough hand, blurred river and horse behind",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "El 22 de diciembre, los helicópteros llegan por fin al avión. Al día siguiente sacan a los últimos. De las 45 personas que subieron al vuelo, 16 vuelven a casa.",
+   "prompt": "Rescue helicopter hovering over a wrecked fuselage on a glacier, survivors raising their arms, snow blowing",
+   "chapter": "El rescate",
+   "sfx": [
+    "whoosh",
+    "wind"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 16,
+     "label": "vuelven a casa",
+     "at": 7,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Hoy, una cruz recuerda en ese glaciar a los que no volvieron. A los 16 no los salvó solo la suerte: los salvó cuidarse unos a otros y no rendirse. En el próximo vídeo, el año en que el sol se apagó.",
+   "prompt": "Simple iron cross on a mound of stones on a glacier, flowers and flags, bright clear morning, high peaks",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Broken white fuselage lost on a gigantic snowy mountain",
+   "text": "72 DÍAS"
+  },
+  {
+   "prompt": "Plane splitting in two against a black ridge",
+   "text": "16 de 45"
+  },
+  {
+   "prompt": "Two tiny men walking through endless snowy mountains",
+   "text": "Nadie los buscaba"
+  },
+  {
+   "prompt": "Lonely radio on the snow with silhouettes around",
+   "text": "Los dieron por muertos"
+  },
+  {
+   "prompt": "Avalanche rushing toward a wrecked plane at night",
+   "text": "Y llegó el alud"
+  },
+  {
+   "prompt": "Climbers on a vertical white wall without ropes",
+   "text": "Sin cuerdas"
+  },
+  {
+   "prompt": "Frozen plane window with a faint light inside at night",
+   "text": "30 bajo cero"
+  },
+  {
+   "prompt": "Cowboy across a river from two ragged men",
+   "text": "La nota"
+  },
+  {
+   "prompt": "Helicopter over a wreck on a glacier, arms raised",
+   "text": "¡Vivos!"
+  },
+  {
+   "prompt": "Plane cockpit swallowed by thick grey fog",
+   "text": "3 minutos de error"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    5,
+    7
+   ],
+   "title": "Un error de 3 minutos estrelló este avión en los Andes con 45 personas #Shorts",
+   "gancho": "Un error de 3 minutos",
+   "publish_offset_hours": 19,
+   "description": "Vuelo 571, 13 de octubre de 1972."
+  },
+  {
+   "scenes": [
+    10,
+    12
+   ],
+   "title": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts",
+   "gancho": "Pasaban por encima y no los veían",
+   "publish_offset_hours": 26,
+   "description": "La búsqueda del vuelo 571 se canceló con supervivientes en la montaña."
+  },
+  {
+   "scenes": [
+    15,
+    16
+   ],
+   "title": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts",
+   "gancho": "Sobrevivieron al avión. Luego llegó el alud",
+   "publish_offset_hours": 43,
+   "description": "Andes, 29 de octubre de 1972."
+  },
+  {
+   "scenes": [
+    20,
+    22
+   ],
+   "title": "Caminaron 60 km por los Andes sin mapa y una piedra les salvó la vida #Shorts",
+   "gancho": "Una piedra les salvó la vida",
+   "publish_offset_hours": 50,
+   "description": "Parrado y Canessa encontraron al arriero Sergio Catalán."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  7,
+  20,
+  12,
+  15,
+  18,
+  8,
+  21,
+  23,
+  5
+ ]
+}

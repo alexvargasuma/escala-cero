@@ -1,0 +1,478 @@
+{
+ "id": "yungay-1970",
+ "title": "Una ciudad sepultada en 3 minutos: la avalancha más mortal de la historia (Yungay, 1970)",
+ "description": "31 de mayo de 1970, 15:23. Un terremoto rompe la cima del Huascarán, la montaña más alta de Perú, y una avalancha de hielo, roca y barro entierra la ciudad de Yungay. Se salvan unas 400 personas: las que subieron al cementerio y los niños que estaban en el circo. Dos escaladores habían avisado ocho años antes.\n\n{chapters}\n\nFuentes: El Peruano, El Comercio, USGS, Wikipedia. Las cifras de víctimas de Yungay varían según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Yungay 1970",
+  "Huascarán",
+  "terremoto de Áncash",
+  "avalancha",
+  "Perú",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Una ciudad entera desapareció en tres minutos. Una montaña se rompió y la enterró bajo el barro. De miles de vecinos, solo se salvaron unos 400.",
+   "prompt": "Gigantic avalanche of ice, rock and mud descending on a small Andean town with a church and palm trees",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 3,
+     "label": "minutos",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Esta es la historia real de Yungay, una ciudad de los Andes, en Perú. El 31 de mayo de 1970 sufrió la avalancha más mortal de la historia.",
+   "prompt": "Pretty Andean town with red tile roofs and a flower-filled square, snowy double-peaked mountain behind, calm morning",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "31 may 1970",
+     "label": "Yungay, Perú",
+     "at": 3.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Yungay está al pie del Huascarán, la montaña más alta de Perú. Mide más de 6.700 metros. Cerca de su cima hay enormes paredes de hielo y roca.",
+   "prompt": "Immense double-summited snowy mountain with sheer ice cliffs towering over a green valley with tiny fields",
+   "chapter": "La montaña",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 6700,
+     "label": "mide el Huascarán",
+     "at": 4,
+     "dur": 2.8,
+     "prefix": "+",
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "La montaña ya había avisado. En enero de 1962, otra avalancha del Huascarán mató a unas 4.000 personas en los pueblos vecinos. Yungay se libró por poco.",
+   "prompt": "Valley with several villages buried under grey debris, one untouched town on the far side of a ridge",
+   "sfx": [
+    "rumble"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 4000,
+     "label": "muertos en 1962",
+     "at": 4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Ese mismo año, dos escaladores estadounidenses estudian el Huascarán. Ven una pared de roca que puede caer en cualquier momento. Avisan de que Yungay está en peligro, y un periódico lo publica.",
+   "prompt": "Two mountaineers with ice axes on a glacier studying a cracked rock wall through binoculars, back view",
+   "chapter": "El aviso",
+   "sfx": [
+    "crackle"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Aviso: 1962",
+     "label": "8 años antes",
+     "at": 2,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Las autoridades locales no los creen y desmienten la noticia. Según se contó después, amenazan con detener a los dos escaladores. Ellos se marchan, y nadie vuelve a hablar del peligro.",
+   "prompt": "Stern official behind a desk pushing away a folded newspaper, two men with backpacks leaving through a door",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Pasan ocho años. El domingo 31 de mayo de 1970 es día de mercado en Yungay, y las calles están llenas. Ese mismo día empieza el Mundial de fútbol de México.",
+   "prompt": "Lively Andean street market with colorful blankets, fruit piles and women in wide hats, sunny afternoon",
+   "chapter": "31 de mayo de 1970",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "type",
+     "text": "Domingo",
+     "label": "31 may 1970",
+     "at": 1.4,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En el estadio, un poco apartado del centro, hay un circo. Unos 300 niños esperan a que empiece la función. Esa entrada de circo les va a salvar la vida.",
+   "prompt": "Red and white striped circus tent in a small football field, children queueing with balloons, mountains behind",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 300,
+     "label": "niños en el circo",
+     "at": 3.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "A las 15:23, la tierra empieza a temblar. Es un terremoto de magnitud 7,9, en la escala que mide su energía. Dura unos 45 segundos y derriba casas en toda la región.",
+   "prompt": "Adobe houses collapsing in clouds of dust along a cobbled Andean street, bell tower swaying",
+   "sfx": [
+    "rumble",
+    "crackle"
+   ],
+   "shake": 10,
+   "captions": [
+    {
+     "kind": "type",
+     "text": "15:23",
+     "label": "magnitud 7,9",
+     "at": 0.3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "El temblor se detiene, y muchos creen que lo peor ya ha pasado. Entonces se oye un ruido enorme, que viene de lo alto de la montaña.",
+   "prompt": "Townspeople standing among rubble turning their heads toward a distant mountain covered by a white cloud",
+   "sfx": [
+    "wind",
+    "rumble"
+   ],
+   "shake": 3
+  },
+  {
+   "narration": "Cerca de la cima del Huascarán se ha soltado un bloque de hielo y roca de unos 800 metros de ancho. Cae sobre un glaciar, un río de hielo, y baja a toda velocidad.",
+   "prompt": "Colossal slab of ice and granite detaching from a mountain summit, blue fracture line, falling fragments",
+   "chapter": "La avalancha",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 9,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 800,
+     "label": "de ancho",
+     "at": 4,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Mientras baja, la masa recoge nieve, barro y piedras, y no para de crecer. Llega a tener unos 80 millones de metros cúbicos. Con eso se llenarían más de 30.000 piscinas olímpicas.",
+   "prompt": "Churning brown torrent of mud and boulders filling a deep gorge, swallowing trees, dust plume above",
+   "sfx": [
+    "rumble",
+    "water"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 30000,
+     "label": "piscinas olímpicas",
+     "at": 7,
+     "dur": 2.8,
+     "prefix": "+"
+    }
+   ]
+  },
+  {
+   "narration": "La avalancha corre a unos 300 kilómetros por hora, como un tren de alta velocidad. Una de las rocas que arrastra pesa 14.000 toneladas, más que la torre Eiffel.",
+   "prompt": "House-sized boulder tumbling within a fast wall of mud, fields being torn away, motion streaks",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "shake": 8,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 300,
+     "label": "de velocidad media",
+     "at": 1.4,
+     "dur": 2.8,
+     "suffix": " KM/H"
+    }
+   ]
+  },
+  {
+   "narration": "Entre la montaña y Yungay hay una colina de unos 200 metros de alto. Parecía una protección perfecta. La avalancha le pasa por encima y cae sobre la ciudad.",
+   "prompt": "Wall of mud leaping over a long green ridge, rooftops of a town in the shadow just below",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "shake": 10,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 200,
+     "label": "de colina",
+     "at": 2.4,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "En Yungay está Mateo Casaverde, un geofísico, un científico que estudia los terremotos. Oye el ruido y entiende lo que viene. Solo hay un lugar alto cerca: el cementerio.",
+   "prompt": "Man in a 1970s jacket and his wife by a parked car, looking at a terraced cemetery hill, seen from behind",
+   "chapter": "La carrera",
+   "sfx": [
+    "rumble"
+   ],
+   "shake": 3
+  },
+  {
+   "narration": "El cementerio está sobre una colina con forma de escalera. Casaverde corre hacia arriba con todas sus fuerzas. El barro pasa a unos cinco metros de sus pies.",
+   "prompt": "People scrambling up circular cemetery terraces with white niches as dark mud surges around the base",
+   "sfx": [
+    "rumble",
+    "whoosh"
+   ],
+   "shake": 7,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 5,
+     "label": "de sus pies",
+     "at": 7,
+     "dur": 2.8,
+     "suffix": " M"
+    }
+   ]
+  },
+  {
+   "narration": "Cuando Casaverde se da la vuelta, la ciudad ya no está. El polvo ha oscurecido el cielo. En esa colina se salvan solo 92 personas.",
+   "prompt": "Small group on top of a cemetery mound with a white Christ statue, surrounded by an endless grey mud plain",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 92,
+     "label": "vivos en la colina",
+     "at": 5.6,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En el estadio, los niños del circo suben corriendo a una zona alta. Allí se salvan unos 300. Muchos se quedan huérfanos en un solo minuto.",
+   "prompt": "Children running up a grassy slope away from a torn circus tent, dust cloud behind, seen from behind",
+   "sfx": [
+    "whoosh",
+    "wind"
+   ],
+   "shake": 3,
+   "captions": [
+    {
+     "kind": "count",
+     "value": 300,
+     "label": "niños se salvan",
+     "at": 3,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "La plaza de Yungay queda enterrada bajo unos 5 metros de barro. Solo asoman las copas de cuatro palmeras. Es lo único que señala dónde estaba la ciudad.",
+   "prompt": "Four palm tree crowns sticking out of a vast flat expanse of dried grey mud, silent snowy mountain behind",
+   "chapter": "Lo que quedó",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 4,
+     "label": "palmeras",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Las carreteras están cortadas y nadie sabe lo que ha pasado allí arriba. Las personas de la colina esperan tres días, hasta que llegan los helicópteros.",
+   "prompt": "Military helicopter approaching a lonely hilltop crowded with waving survivors, dusty haze over the valley",
+   "sfx": [
+    "whoosh"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 3,
+     "label": "días de espera",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "En Yungay y sus alrededores mueren cerca de 20.000 personas. Entre el terremoto y la avalancha hay unos 70.000 muertos en toda la región. Es el peor desastre natural de la historia de Perú.",
+   "prompt": "Hundreds of candles and simple wooden crosses across a wide field at dusk, mountains in shadow",
+   "sfx": [
+    "wind"
+   ],
+   "captions": [
+    {
+     "kind": "count",
+     "value": 70000,
+     "label": "muertos en la región",
+     "at": 5,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "narration": "Hoy está prohibido excavar en la antigua Yungay, porque toda la ciudad es un cementerio. Donde estaba la plaza hay jardines con flores. La colina de los 92 sigue en pie.",
+   "prompt": "Peaceful memorial garden with rose beds and gravel paths over an old buried town, ruined church facade",
+   "chapter": "Hoy",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "La nueva Yungay se levantó a un kilómetro y medio. Y cada 31 de mayo, Perú ensaya qué hacer en un terremoto. A Yungay la avisaron ocho años antes, y nadie quiso escuchar. En el próximo vídeo, otro desastre que se pudo evitar.",
+   "prompt": "Schoolchildren practicing an evacuation drill in a sunny Andean schoolyard, orderly lines, snowy peak behind",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Mountain collapsing onto a small town with palm trees",
+   "text": "3 MINUTOS"
+  },
+  {
+   "prompt": "Four palm crowns emerging from an ocean of mud",
+   "text": "Aquí había una ciudad"
+  },
+  {
+   "prompt": "Circus tent with a monstrous avalanche behind it",
+   "text": "El circo los salvó"
+  },
+  {
+   "prompt": "People on a cemetery hill surrounded by mud",
+   "text": "92 vivos"
+  },
+  {
+   "prompt": "Two climbers pointing at a cracked ice cliff",
+   "text": "Lo avisaron"
+  },
+  {
+   "prompt": "Massive boulder rolling toward tile roofs",
+   "text": "14.000 toneladas"
+  },
+  {
+   "prompt": "Wall of mud leaping a ridge over a church",
+   "text": "300 km/h"
+  },
+  {
+   "prompt": "Snowy giant mountain with a red fracture line",
+   "text": "La montaña se rompió"
+  },
+  {
+   "prompt": "White statue rising over a grey wasteland",
+   "text": "Yungay 1970"
+  },
+  {
+   "prompt": "Town square clock stopped amid dust clouds",
+   "text": "15:23"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    11,
+    14
+   ],
+   "title": "La avalancha más mortal de la historia: 300 km/h y una ciudad entera debajo #Shorts",
+   "gancho": "Bajó a 300 km/h sobre una ciudad",
+   "publish_offset_hours": 19,
+   "description": "Yungay, Perú, 31 de mayo de 1970."
+  },
+  {
+   "scenes": [
+    15,
+    17
+   ],
+   "title": "El peor alud de la historia enterró su ciudad: 92 se salvaron en el cementerio #Shorts",
+   "gancho": "El único lugar seguro era el cementerio",
+   "publish_offset_hours": 26,
+   "description": "El geofísico Mateo Casaverde corrió a la colina del cementerio de Yungay."
+  },
+  {
+   "scenes": [
+    4,
+    6
+   ],
+   "title": "Avisaron de la avalancha más mortal de la historia 8 años antes y nadie los creyó #Shorts",
+   "gancho": "Avisaron 8 años antes. Nadie los creyó",
+   "publish_offset_hours": 43,
+   "description": "En 1962 dos escaladores advirtieron del peligro del Huascarán."
+  },
+  {
+   "scenes": [
+    19,
+    21
+   ],
+   "title": "El peor desastre de Perú: 70.000 muertos y solo quedaron 4 palmeras #Shorts",
+   "gancho": "Solo quedaron 4 palmeras",
+   "publish_offset_hours": 50,
+   "description": "Yungay quedó enterrada bajo unos 5 metros de barro."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  19,
+  8,
+  17,
+  5,
+  13,
+  14,
+  11,
+  2,
+  9
+ ]
+}

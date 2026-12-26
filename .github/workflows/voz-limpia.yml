@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       video: {description: "Carpeta del vídeo dentro de videos/", default: "tsunami-indico-2004"}
+      probar_bloques: {description: "Probar también el corte por bloques con las voces en caché", type: boolean, default: false}
 permissions:
   contents: read
 jobs:
@@ -23,4 +24,7 @@ jobs:
           restore-keys: voz-todos-
       - env:
           VIDEO: ${{ inputs.video }}
-        run: python pipeline/voz_limpia.py "videos/$VIDEO/video.json"
+          BLOQUES: ${{ inputs.probar_bloques }}
+        run: |
+          python pipeline/voz_limpia.py "videos/$VIDEO/video.json"
+          if [ "$BLOQUES" = "true" ]; then python pipeline/voz_bloques.py "videos/$VIDEO/video.json"; fi

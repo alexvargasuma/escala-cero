@@ -46,6 +46,26 @@
    "publicar": "2026-12-23 18:00",
    "estado": "subido",
    "subido_el": "2026-12-23 12:30 UTC"
+  },
+  {
+   "video": "tsunami-japon-2011",
+   "publicar": "2026-12-28 18:00",
+   "estado": "pendiente"
+  },
+  {
+   "video": "andes-1972",
+   "publicar": "2026-12-30 18:00",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ano-536",
+   "publicar": "2027-01-01 18:00",
+   "estado": "pendiente"
+  },
+  {
+   "video": "yungay-1970",
+   "publicar": "2027-01-02 18:00",
+   "estado": "pendiente"
   }
  ],
  "shorts_sueltos": [],

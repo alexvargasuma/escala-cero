@@ -1,13 +1,13 @@
 {
- "dia": 11,
+ "dia": 12,
  "semana": 2,
  "shorts_publicados_desde_inicio": 41,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 10,
- "shorts_programados": 2,
- "vistas_shorts_total": 10876,
- "media_vistas_short": 265.3,
- "mediana_vistas_short": 61,
+ "shorts_en_cola": 6,
+ "shorts_programados": 3,
+ "vistas_shorts_total": 9588,
+ "media_vistas_short": 233.9,
+ "mediana_vistas_short": 53,
  "suscriptores": 18,
  "meta_semana": {
   "n": 2,
@@ -29,11 +29,6 @@
    "vistas": 1180
   },
   {
-   "id": "Z6KSwUgrgZw",
-   "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
-   "vistas": 926
-  },
-  {
    "id": "pj96Lvs-eHI",
    "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
    "vistas": 914
@@ -42,12 +37,17 @@
    "id": "xiNG50oAOAU",
    "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
    "vistas": 794
+  },
+  {
+   "id": "NZZUHf_2-FM",
+   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
+   "vistas": 790
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
    "shorts": 41,
-   "media": 265.3
+   "media": 233.9
   }
  }
 }

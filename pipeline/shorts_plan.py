@@ -59,7 +59,10 @@ def plan(narraciones, durs, manuales):
     usadas = {k for sh in manuales for k in range(sh["scenes"][0], sh["scenes"][1] + 1)}
     res = []
     for a, b in ventanas(durs, usadas):
-        g, v = mejor_gancho(narraciones[a - 1:b])
+        textos = [re.sub(r"[^.!?…]*próximo vídeo[^.!?…]*[.!?…]*", "", t) for t in narraciones[a - 1:b]]  # el avance del siguiente vídeo no es un gancho
+        if b == len(narraciones) and a == b:  # la despedida sola no es un Short
+            continue
+        g, v = mejor_gancho(textos)
         res.append({"scenes": [a, b], "title": titulo_de(g), "gancho": g, "score": v,
                     "description": f"{g}\n\nUn desastre real, contado en menos de un minuto."})
     return res

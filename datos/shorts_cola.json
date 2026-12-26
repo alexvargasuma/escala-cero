@@ -1250,7 +1250,7 @@
    "id": "tsunami-japon-2011_06-07",
    "video": "tsunami-japon-2011",
    "asset": "tsunami-japon-2011_06-07.mp4",
-   "titulo": "Anuncian olas de 3 a 6 metros, y las de verdad serán mucho más altas #Shorts",
+   "titulo": "Anunciaron olas de 6 metros y el agua subió hasta 40 #Shorts",
    "descripcion": "Anuncian olas de 3 a 6 metros, y las de verdad serán mucho más altas.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami Japón 2011",
@@ -1264,13 +1264,14 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "Anuncian olas de 3 a 6 metros, y las de verdad serán mucho más altas #Shorts"
   },
   {
    "id": "tsunami-japon-2011_19-20",
    "video": "tsunami-japon-2011",
    "asset": "tsunami-japon-2011_19-20.mp4",
-   "titulo": "La ola se detuvo a unos 100 metros de la piedra #Shorts",
+   "titulo": "Una piedra avisó del peor tsunami de Japón: «no construyáis por debajo de este punto» #Shorts",
    "descripcion": "La ola se detuvo a unos 100 metros de la piedra.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami Japón 2011",
@@ -1284,7 +1285,8 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "La ola se detuvo a unos 100 metros de la piedra #Shorts"
   },
   {
    "id": "tsunami-japon-2011_23-23",
@@ -1304,7 +1306,7 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "descartado"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "dia": 12,
  "semana": 2,
- "shorts_publicados_desde_inicio": 41,
+ "shorts_publicados_desde_inicio": 40,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 6,
+ "shorts_en_cola": 15,
  "shorts_programados": 3,
- "vistas_shorts_total": 9588,
- "media_vistas_short": 233.9,
+ "vistas_shorts_total": 8309,
+ "media_vistas_short": 207.7,
  "mediana_vistas_short": 53,
  "suscriptores": 18,
  "meta_semana": {
@@ -18,11 +18,6 @@
   "suscriptores": 100
  },
  "top_shorts": [
-  {
-   "id": "fmYpUEAfxfc",
-   "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "vistas": 1309
-  },
   {
    "id": "abHqTO3L2Ao",
    "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
@@ -42,12 +37,17 @@
    "id": "NZZUHf_2-FM",
    "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
    "vistas": 790
+  },
+  {
+   "id": "anG8iYi_62g",
+   "titulo": "Al amanecer, Armero ya no existía #Shorts",
+   "vistas": 784
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 41,
-   "media": 233.9
+   "shorts": 40,
+   "media": 207.7
   }
  }
 }

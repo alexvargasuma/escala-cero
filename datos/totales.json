@@ -1,8 +1,13 @@
 {
- "actualizado": "2026-12-26T09:53:00.348241+00:00",
+ "actualizado": "2026-12-26T14:20:48.791830+00:00",
  "videos": {
+  "F8om1N_ViCI": {
+   "vistas": 0,
+   "dur": "PT4M32S",
+   "privacidad": "private"
+  },
   "r3fDyU1lapc": {
-   "vistas": 4,
+   "vistas": 26,
    "dur": "PT22S",
    "privacidad": "public"
   },
@@ -77,7 +82,7 @@
    "privacidad": "public"
   },
   "rEjV7cRlTwQ": {
-   "vistas": 27,
+   "vistas": 29,
    "dur": "PT5M5S",
    "privacidad": "public"
   },
@@ -142,7 +147,7 @@
    "privacidad": "public"
   },
   "ssgT3U5ML7A": {
-   "vistas": 18,
+   "vistas": 20,
    "dur": "PT4M8S",
    "privacidad": "public"
   },
@@ -246,11 +251,6 @@
    "dur": "PT28S",
    "privacidad": "public"
   },
-  "fmYpUEAfxfc": {
-   "vistas": 1309,
-   "dur": "PT29S",
-   "privacidad": "public"
-  },
   "f7zdLYEoK34": {
    "vistas": 10,
    "dur": "PT3M39S",
@@ -259,6 +259,11 @@
   "hLfKNn0UmOY": {
    "vistas": 61,
    "dur": "PT38S",
+   "privacidad": "public"
+  },
+  "3hRGztx58Rw": {
+   "vistas": 1196,
+   "dur": "PT26S",
    "privacidad": "public"
   },
   "L1IVXmVmnpQ": {

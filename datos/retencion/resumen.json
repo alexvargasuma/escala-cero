@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-25T14:24:09.546771Z",
+ "actualizado": "2026-12-26T13:52:56.979017Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "r3fDyU1lapc",
+   "titulo": "Un padre puso proa a la ola de 524 metros con su hijo de 7 años #Shorts",
+   "publicado": "2026-12-26",
+   "duracion_s": 22,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "DvPxp4bNZwI",
+   "titulo": "Una niña de 10 años salvó a 100 personas de un tsunami gracias a una clase de geografía #Shorts",
+   "publicado": "2026-12-25",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "mO-IUkWr02Y",
+   "titulo": "230.000 muertos en 14 países y nadie los avisó #Shorts",
+   "publicado": "2026-12-25",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "JuYCv1U_H_M",
    "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
@@ -87,8 +111,11 @@
    "titulo": "El cielo rojo de «El grito» podría ser de Krakatoa #Shorts",
    "publicado": "2026-12-23",
    "duracion_s": 22,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 80,
+   "estado": "ok",
+   "perdida_s3": 40.0,
+   "alerta_s3": true,
+   "final_pct": 10.0
   },
   {
    "id": "9GUUjAGruGs",
@@ -172,9 +199,9 @@
    "duracion_s": 248,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 3.2,
+   "perdida_s3": 2.8,
    "alerta_s3": false,
-   "final_pct": 23.1
+   "final_pct": 20.0
   },
   {
    "id": "D1igwaHtoAk",
@@ -391,56 +418,48 @@
    "final_pct": 22.5
   },
   {
-   "id": "fmYpUEAfxfc",
-   "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
-   "publicado": "2026-12-16",
-   "duracion_s": 29,
+   "id": "aC-XyNB__tI",
+   "titulo": "Le faltaron metros para despegar: 583 muertos #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 31,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -24.4,
+   "perdida_s3": -17.0,
    "alerta_s3": false,
-   "final_pct": 31.5
+   "final_pct": 26.5
   },
   {
-   "id": "f7zdLYEoK34",
-   "titulo": "¿Por qué chocaron dos Boeing 747 en Tenerife? El peor accidente aéreo de la historia",
-   "publicado": "2026-12-16",
-   "duracion_s": 219,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "id": "A4TwFf3TVz0",
+   "titulo": "9 segundos para apartar un Boeing 747 #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 39,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -24.2,
+   "alerta_s3": false,
+   "final_pct": 37.9
   },
   {
-   "id": "Z6KSwUgrgZw",
-   "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
-   "publicado": "2026-12-16",
+   "id": "aPKU_luj36w",
+   "titulo": "Tú tienes 9 segundos para apartar tu 747 #Shorts",
+   "publicado": "2026-12-17",
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -66.7,
+   "perdida_s3": -19.1,
    "alerta_s3": false,
-   "final_pct": 69.6
+   "final_pct": 29.4
   },
   {
-   "id": "hLfKNn0UmOY",
-   "titulo": "Un niño de 7 años sobrevivió a la ola más alta de la historia #Shorts",
-   "publicado": "2026-12-16",
+   "id": "ZCj5rsBLG9Q",
+   "titulo": "La frase de radio que causó el peor accidente aéreo #Shorts",
+   "publicado": "2026-12-17",
    "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -5.3,
+   "perdida_s3": -25.6,
    "alerta_s3": false,
-   "final_pct": 15.8
-  },
-  {
-   "id": "H_-dDk__wjA",
-   "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
-   "publicado": "2026-12-16",
-   "duracion_s": 21,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -27.5,
-   "alerta_s3": false,
-   "final_pct": 19.6
+   "final_pct": 30.5
   },
   {
    "id": "f7zdLYEoK34",
@@ -460,6 +479,17 @@
    "perdida_s3": -5.3,
    "alerta_s3": false,
    "final_pct": 15.8
+  },
+  {
+   "id": "3hRGztx58Rw",
+   "titulo": "Una bomba desvió cinco aviones a un aeropuerto donde no cabían #Shorts",
+   "publicado": "2026-12-15",
+   "duracion_s": 26,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -17.1,
+   "alerta_s3": false,
+   "final_pct": 25.3
   },
   {
    "id": "L1IVXmVmnpQ",

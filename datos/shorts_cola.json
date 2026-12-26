@@ -946,7 +946,7 @@
    "id": "tsunami-indico-2004_18-19",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_18-19.mp4",
-   "titulo": "El tsunami más mortal de la historia se detectó a tiempo y nadie sabía a quién llamar #Shorts",
+   "titulo": "El tsunami más mortal de la historia se detectó a tiempo y nadie avisó a 230.000 personas #Shorts",
    "descripcion": "En 2004 no había ningún sistema de alerta en el océano Índico.",
    "tags": [
     "tsunami 2004",
@@ -958,7 +958,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:05:00Z",
+   "no_antes": "2026-12-26T10:00:00Z",
    "estado": "pendiente",
    "titulo_original": "Detectaron el tsunami y no sabían a quién llamar #Shorts"
   },
@@ -966,7 +966,7 @@
    "id": "tsunami-indico-2004_01-02",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_01-02.mp4",
-   "titulo": "El mar se retiró de golpe y miles fueron a mirar: 230.000 murieron #Shorts",
+   "titulo": "El peor tsunami de la historia: el mar se retiró y 230.000 fueron a mirar #Shorts",
    "descripcion": "El mar se retiró y la gente fue a mirar",
    "tags": [
     "tsunami 2004",
@@ -978,7 +978,7 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:06:00Z",
+   "no_antes": "2026-12-26T10:01:00Z",
    "estado": "pendiente",
    "titulo_original": "El mar se retiró y la gente fue a mirar #Shorts"
   },
@@ -986,7 +986,7 @@
    "id": "tsunami-indico-2004_03-05",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_03-05.mp4",
-   "titulo": "1.300 kilómetros de fondo marino se rompieron en 10 minutos #Shorts",
+   "titulo": "La falla más larga jamás registrada: 1.300 km de fondo marino se rompieron en 10 minutos #Shorts",
    "descripcion": "El terremoto de 2004 en Sumatra duró unos diez minutos",
    "tags": [
     "tsunami 2004",
@@ -998,8 +998,9 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:04:00Z",
-   "estado": "pendiente"
+   "no_antes": "2026-12-26T10:02:00Z",
+   "estado": "pendiente",
+   "titulo_original": "1.300 kilómetros de fondo marino se rompieron en 10 minutos #Shorts"
   },
   {
    "id": "tsunami-indico-2004_20-21",
@@ -1039,14 +1040,14 @@
    ],
    "manual": true,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:09:00Z",
+   "no_antes": "2026-12-26T10:05:00Z",
    "estado": "pendiente"
   },
   {
    "id": "tsunami-indico-2004_06-07",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_06-07.mp4",
-   "titulo": "La ola viaja a 800 km/h, como un avión de pasajeros #Shorts",
+   "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
    "descripcion": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami 2004",
@@ -1058,7 +1059,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:07:00Z",
+   "no_antes": "2026-12-26T10:04:00Z",
    "estado": "pendiente",
    "titulo_original": "Pero avanza a la velocidad de un avión, unos 800 kilómetros por hora #Shorts"
   },
@@ -1089,7 +1090,7 @@
    "id": "tsunami-indico-2004_15-15",
    "video": "tsunami-indico-2004",
    "asset": "tsunami-indico-2004_15-15.mp4",
-   "titulo": "A 1.500 km del terremoto, miles murieron sin haber sentido nada #Shorts",
+   "titulo": "El peor desastre sin aviso de la historia: murieron a 1.500 km sin sentir nada #Shorts",
    "descripcion": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "tsunami 2004",
@@ -1101,7 +1102,7 @@
    ],
    "manual": false,
    "voz": "Iapetus",
-   "no_antes": "2026-12-25T10:08:00Z",
+   "no_antes": "2026-12-26T10:03:00Z",
    "estado": "pendiente",
    "titulo_original": "Está a más de 1.500 kilómetros del epicentro, el punto donde empezó el temblor #Shorts"
   }

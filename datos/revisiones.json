@@ -66,5 +66,73 @@
   "resumen": "Documental animado detallando la cronología y el impacto devastador del tsunami del océano Índico de 2004, destacando datos científicos, historias humanas y los sistemas de alerta posteriores.",
   "fidelidad": 0.999,
   "problemas": []
+ },
+ {
+  "nombre": "tsunami-japon-2011_08-09",
+  "fecha": "2026-12-26",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El video cuenta con una narración clara y una animación coherente con el texto sobre la llegada del tsunami en Taro. Sin embargo, la locución es mediante voz sintética (TTS), lo que le resta expresividad y emotividad al relato.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Muchos vecinos se quedan tranquilos porque viven detrás de un muro...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Utilizar una locución humana o un modelo de voz IA con mayor modulación emocional dada la temática del desastre."
+   }
+  ]
+ },
+ {
+  "nombre": "tsunami-japon-2011_13-16",
+  "fecha": "2026-12-26",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.5,
+  "resumen": "El relato se entiende a la perfección y la mezcla sonora con la música y efectos está bien equilibrada. Sin embargo, la locución sintética carece de la tensión dramática que exige una evacuación ante un tsunami, y alguna ilustración no representa con exactitud a los estudiantes mayores ayudando a los pequeños.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "En la ciudad de Kamaishi, un instituto está muy cerca del mar...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "La narración por IA tiene una cadencia uniforme y algo plana; convendría usar una locución humana o modular el ritmo e intensidad para transmitir la urgencia del suceso."
+   }
+  ]
+ },
+ {
+  "nombre": "tsunami-japon-2011_17-18",
+  "fecha": "2026-12-26",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El relato es claro, conciso y visualmente coherente con los gráficos y animaciones de apoyo. La locución presenta rasgos de voz sintética con entonación algo plana, aunque la inteligibilidad y la mezcla de sonido son correctas.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "tsunami-japon-2011_21-22",
+  "fecha": "2026-12-26",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.0,
+  "resumen": "La narración es clara y la mezcla de audio con los efectos de fondo está bien equilibrada. Sin embargo, la locución presenta la cadencia monótona típica de una voz sintética generada por IA.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "tsunami-japon-2011",
+  "fecha": "2026-12-26",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El documental ofrece una explicación sintética y visualmente atrayente sobre los sucesos del tsunami de Japón de 2011. No obstante, la narración recurre a una voz sintética de IA con entonación ligeramente plana que resta emoción a la narración histórica.",
+  "fidelidad": 1.0,
+  "problemas": []
  }
 ]

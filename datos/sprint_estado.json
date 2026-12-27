@@ -1,13 +1,13 @@
 {
- "dia": 12,
+ "dia": 13,
  "semana": 2,
- "shorts_publicados_desde_inicio": 40,
+ "shorts_publicados_desde_inicio": 38,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 15,
- "shorts_programados": 3,
- "vistas_shorts_total": 8309,
- "media_vistas_short": 207.7,
- "mediana_vistas_short": 53,
+ "shorts_en_cola": 20,
+ "shorts_programados": 4,
+ "vistas_shorts_total": 5468,
+ "media_vistas_short": 143.9,
+ "mediana_vistas_short": 31,
  "suscriptores": 18,
  "meta_semana": {
   "n": 2,
@@ -18,16 +18,6 @@
   "suscriptores": 100
  },
  "top_shorts": [
-  {
-   "id": "abHqTO3L2Ao",
-   "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
-   "vistas": 1180
-  },
-  {
-   "id": "pj96Lvs-eHI",
-   "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
-   "vistas": 914
-  },
   {
    "id": "xiNG50oAOAU",
    "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
@@ -42,12 +32,22 @@
    "id": "anG8iYi_62g",
    "titulo": "Al amanecer, Armero ya no existía #Shorts",
    "vistas": 784
+  },
+  {
+   "id": "0S8IOXi6Y7k",
+   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
+   "vistas": 726
+  },
+  {
+   "id": "gYSAgRt-P18",
+   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
+   "vistas": 582
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 40,
-   "media": 207.7
+   "shorts": 38,
+   "media": 143.9
   }
  }
 }

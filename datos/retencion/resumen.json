@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-26T13:52:56.979017Z",
+ "actualizado": "2026-12-27T14:06:17.726268Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "ewC0vPZmQdA",
+   "titulo": "Una ola de 30 metros llegó a Sumatra en menos de 30 minutos #Shorts",
+   "publicado": "2026-12-27",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "p1-LWpO64pk",
+   "titulo": "El tsunami más mortal de la historia cruzó un océano entero: 14 países #Shorts",
+   "publicado": "2026-12-26",
+   "duracion_s": 36,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "Vh6CGpW46h0",
+   "titulo": "La ola más alta de la historia hundió un barco y se llevó a dos personas #Shorts",
+   "publicado": "2026-12-26",
+   "duracion_s": 23,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "r3fDyU1lapc",
    "titulo": "Un padre puso proa a la ola de 524 metros con su hijo de 7 años #Shorts",
@@ -103,19 +127,22 @@
    "titulo": "El mar se retiró y la gente fue a mirar: el tsunami que mató a 230.000 (2004)",
    "publicado": "2026-12-23",
    "duracion_s": 305,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 0.0,
+   "alerta_s3": false,
+   "final_pct": 40.0
   },
   {
    "id": "5dWQzgo1rAY",
    "titulo": "El cielo rojo de «El grito» podría ser de Krakatoa #Shorts",
    "publicado": "2026-12-23",
    "duracion_s": 22,
-   "puntos": 80,
+   "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 40.0,
+   "perdida_s3": 15.0,
    "alerta_s3": true,
-   "final_pct": 10.0
+   "final_pct": 15.0
   },
   {
    "id": "9GUUjAGruGs",
@@ -363,61 +390,6 @@
    "final_pct": 37.9
   },
   {
-   "id": "aPKU_luj36w",
-   "titulo": "Tú tienes 9 segundos para apartar tu 747 #Shorts",
-   "publicado": "2026-12-17",
-   "duracion_s": 26,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -19.1,
-   "alerta_s3": false,
-   "final_pct": 29.4
-  },
-  {
-   "id": "ZCj5rsBLG9Q",
-   "titulo": "La frase de radio que causó el peor accidente aéreo #Shorts",
-   "publicado": "2026-12-17",
-   "duracion_s": 38,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -25.6,
-   "alerta_s3": false,
-   "final_pct": 30.5
-  },
-  {
-   "id": "erzm2znJEjc",
-   "titulo": "Del Sunmore no quedó nada: la bahía que borró un barco entero #Shorts",
-   "publicado": "2026-12-17",
-   "duracion_s": 27,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -21.3,
-   "alerta_s3": false,
-   "final_pct": 31.8
-  },
-  {
-   "id": "abHqTO3L2Ao",
-   "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
-   "publicado": "2026-12-17",
-   "duracion_s": 27,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -35.4,
-   "alerta_s3": false,
-   "final_pct": 48.6
-  },
-  {
-   "id": "pj96Lvs-eHI",
-   "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
-   "publicado": "2026-12-16",
-   "duracion_s": 28,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -18.0,
-   "alerta_s3": false,
-   "final_pct": 22.5
-  },
-  {
    "id": "aC-XyNB__tI",
    "titulo": "Le faltaron metros para despegar: 583 muertos #Shorts",
    "publicado": "2026-12-18",
@@ -457,9 +429,31 @@
    "duracion_s": 38,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -25.6,
+   "perdida_s3": -30.5,
    "alerta_s3": false,
-   "final_pct": 30.5
+   "final_pct": 35.4
+  },
+  {
+   "id": "pj96Lvs-eHI",
+   "titulo": "El bosque de Alaska que alguien arrancó 3 veces en 100 años #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 28,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -18.0,
+   "alerta_s3": false,
+   "final_pct": 22.5
+  },
+  {
+   "id": "fmYpUEAfxfc",
+   "titulo": "El agua subió 524 metros y había tres barcos dentro #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 29,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -24.4,
+   "alerta_s3": false,
+   "final_pct": 31.5
   },
   {
    "id": "f7zdLYEoK34",
@@ -468,6 +462,17 @@
    "duracion_s": 219,
    "puntos": 0,
    "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "Z6KSwUgrgZw",
+   "titulo": "583 muertos en Tenerife porque nadie se atrevió a contradecir al capitán #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 26,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -66.7,
+   "alerta_s3": false,
+   "final_pct": 69.6
   },
   {
    "id": "hLfKNn0UmOY",
@@ -479,6 +484,28 @@
    "perdida_s3": -5.3,
    "alerta_s3": false,
    "final_pct": 15.8
+  },
+  {
+   "id": "H_-dDk__wjA",
+   "titulo": "¿Puede un 747 girar 148 grados en una pista de niebla? #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 21,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -27.5,
+   "alerta_s3": false,
+   "final_pct": 19.6
+  },
+  {
+   "id": "oiX-4zhGyCU",
+   "titulo": "El combustible que bloqueó a un 747 en Tenerife #Shorts",
+   "publicado": "2026-12-16",
+   "duracion_s": 29,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -63.5,
+   "alerta_s3": false,
+   "final_pct": 73.1
   },
   {
    "id": "3hRGztx58Rw",

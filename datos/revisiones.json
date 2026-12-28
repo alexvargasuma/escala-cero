@@ -261,5 +261,90 @@
     "propuesta": "Reemplazar la textura de la nota con el texto real en español escrito por Roberto Canessa y Fernando Parrado ('Vengo de un avión que cayó en las montañas...'), en lugar de texto simulado e incoherente en inglés deformado generado por IA."
    }
   ]
+ },
+ {
+  "nombre": "ano-536_03-05",
+  "fecha": "2026-12-28",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "Relato corto e ilustrado sobre la niebla volcánica/oscurecimiento del sol en el año 536 según los cronistas de la época. La narración utiliza voz sintética clara pero carente de dinamismo emocional.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Marzo de 536. Constantinopla, la actual Estambul...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Utilizar locución humana o ajustar parámetros del modelo TTS para dar mayor dramatismo y entonación natural al relato."
+   }
+  ]
+ },
+ {
+  "nombre": "ano-536_09-11",
+  "fecha": "2026-12-28",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El vídeo presenta una calidad de audio limpia y una narración bien articulada, acompañada de ilustraciones conceptuales generadas por IA que encajan bien con el guion histórico. Sin embargo, la voz locutada es sintética y carece de la expresividad natural de un narrador humano.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Agosto de 536. China. Nieva en pleno verano.",
+    "gravedad": "media",
+    "confianza": 0.85,
+    "propuesta": "Utilizar una locución humana o modular el modelo de voz sintética para aportar mayor emotividad y variaciones de ritmo."
+   }
+  ]
+ },
+ {
+  "nombre": "ano-536_15-17",
+  "fecha": "2026-12-28",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "La narración es clara y la mezcla sonora con los efectos ambientales acompaña adecuadamente el ritmo del relato. No obstante, la locución presenta cierta monotonía propia de voces sintéticas y el clip de la perforación muestra artefactos típicos de generación por IA en las manos y herramientas.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "ano-536_19-21",
+  "fecha": "2026-12-28",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "El video presenta una narración histórica clara y bien ilustrada sobre los eventos climáticos y epidémicos del siglo VI. La locución es generada por voz sintética, pero el ritmo y la mezcla de audio son adecuados.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "ano-536",
+  "fecha": "2026-12-28",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 4.5,
+  "resumen": "El documental tiene una narración clara y una ambientación visual atractiva acorde al guion histórico. Sin embargo, contiene errores críticos de generación donde la voz sintética lee comandos o indicaciones fuera de contexto ('Contención contenida') en dos ocasiones.",
+  "fidelidad": 1.0,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "03:28",
+    "cita": "Contención contenida.",
+    "gravedad": "alta",
+    "confianza": 1.0,
+    "propuesta": "Eliminar la frase 'Contención contenida', ya que es un fallo evidente de lectura de prompt o instrucción técnica por parte de la voz sintética."
+   },
+   {
+    "tipo": "voz_robotica",
+    "t": "04:05",
+    "cita": "Contención contenida.",
+    "gravedad": "alta",
+    "confianza": 1.0,
+    "propuesta": "Cortar y suprimir la locución espuria 'Contención contenida' al inicio de la escena."
+   }
+  ]
  }
 ]

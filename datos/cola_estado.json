@@ -1,12 +1,7 @@
 {
- "actualizado": "2026-12-27T14:43:16Z",
- "largos_en_cola": 4,
+ "actualizado": "2026-12-28T17:59:45Z",
+ "largos_en_cola": 3,
  "proximos": [
-  {
-   "publicar": "2026-12-28 18:00",
-   "video": "tsunami-japon-2011",
-   "estado": "subido"
-  },
   {
    "publicar": "2026-12-30 18:00",
    "video": "andes-1972",
@@ -15,7 +10,7 @@
   {
    "publicar": "2027-01-01 18:00",
    "video": "ano-536",
-   "estado": "pendiente"
+   "estado": "subido"
   },
   {
    "publicar": "2027-01-02 18:00",
@@ -24,7 +19,9 @@
   }
  ],
  "huecos_sin_video": [
-  "2027-01-04 18:00"
+  "2027-01-04 18:00",
+  "2027-01-06 18:00"
  ],
- "alerta": false
+ "alerta": true,
+ "accion": "PRIORIDAD: quedan 3 vídeos largos en cola (mínimo 4). Escribir hoy los guiones que falten para 2027-01-04 18:00, 2027-01-06 18:00 y encolarlos en cola.json (ver docs/cola-largos.md)."
 }

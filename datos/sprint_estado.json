@@ -1,14 +1,14 @@
 {
- "dia": 13,
+ "dia": 14,
  "semana": 2,
  "shorts_publicados_desde_inicio": 38,
  "meta_acumulada_shorts": 42,
- "shorts_en_cola": 20,
+ "shorts_en_cola": 24,
  "shorts_programados": 4,
- "vistas_shorts_total": 5468,
- "media_vistas_short": 143.9,
- "mediana_vistas_short": 31,
- "suscriptores": 18,
+ "vistas_shorts_total": 5282,
+ "media_vistas_short": 139.0,
+ "mediana_vistas_short": 38,
+ "suscriptores": 21,
  "meta_semana": {
   "n": 2,
   "hasta": "2026-12-28",
@@ -19,14 +19,14 @@
  },
  "top_shorts": [
   {
+   "id": "H3qi6jYpxZg",
+   "titulo": "El peor tsunami de la historia: el mar se retiró y 230.000 fueron a mirar #Shorts",
+   "vistas": 857
+  },
+  {
    "id": "xiNG50oAOAU",
    "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
    "vistas": 794
-  },
-  {
-   "id": "NZZUHf_2-FM",
-   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
-   "vistas": 790
   },
   {
    "id": "anG8iYi_62g",
@@ -41,13 +41,13 @@
   {
    "id": "gYSAgRt-P18",
    "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
-   "vistas": 582
+   "vistas": 583
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
    "shorts": 38,
-   "media": 143.9
+   "media": 139.0
   }
  }
 }

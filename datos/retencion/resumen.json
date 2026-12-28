@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-27T14:06:17.726268Z",
+ "actualizado": "2026-12-28T17:22:31.334203Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "F8om1N_ViCI",
+   "titulo": "El agua subió 40 metros: el tsunami que superó los muros de Japón (2011)",
+   "publicado": "2026-12-28",
+   "duracion_s": 272,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "qw6iOPJ-Rzc",
+   "titulo": "El peor desastre sin aviso de la historia: murieron a 1.500 km sin sentir nada #Shorts",
+   "publicado": "2026-12-28",
+   "duracion_s": 14,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "BKwIqL5RHxs",
+   "titulo": "La falla más larga jamás registrada: 1.300 km de fondo marino se rompieron en 10 minutos #Shorts",
+   "publicado": "2026-12-28",
+   "duracion_s": 44,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "H3qi6jYpxZg",
+   "titulo": "El peor tsunami de la historia: el mar se retiró y 230.000 fueron a mirar #Shorts",
+   "publicado": "2026-12-27",
+   "duracion_s": 26,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "PLuQUt0j9CI",
+   "titulo": "El tsunami más mortal de la historia se detectó a tiempo y nadie avisó a 230.000 personas #Shorts",
+   "publicado": "2026-12-27",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "ewC0vPZmQdA",
    "titulo": "Una ola de 30 metros llegó a Sumatra en menos de 30 minutos #Shorts",
@@ -63,16 +103,22 @@
    "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
    "publicado": "2026-12-25",
    "duracion_s": 25,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -193.1,
+   "alerta_s3": false,
+   "final_pct": 202.7
   },
   {
    "id": "7oddNTCzEBY",
    "titulo": "El mapa que señalaba Armero 1 mes antes de borrarla #Shorts",
    "publicado": "2026-12-24",
    "duracion_s": 16,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 0.0,
+   "alerta_s3": false,
+   "final_pct": 27.3
   },
   {
    "id": "F4m0tSZKGrg",
@@ -131,7 +177,7 @@
    "estado": "ok",
    "perdida_s3": 0.0,
    "alerta_s3": false,
-   "final_pct": 40.0
+   "final_pct": 52.4
   },
   {
    "id": "5dWQzgo1rAY",
@@ -349,15 +395,12 @@
    "final_pct": 61.5
   },
   {
-   "id": "NZZUHf_2-FM",
-   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
-   "publicado": "2026-12-18",
-   "duracion_s": 44,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -13.6,
-   "alerta_s3": false,
-   "final_pct": 20.6
+   "id": "ozZGQwS7z14",
+   "titulo": "Krakatoa minuto a minuto: el ruido más fuerte de la historia",
+   "publicado": "2026-12-19",
+   "duracion_s": 159,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
   },
   {
    "id": "aC-XyNB__tI",
@@ -377,28 +420,6 @@
    "duracion_s": 187,
    "puntos": 0,
    "estado": "sin datos suficientes (poca audiencia todavía)"
-  },
-  {
-   "id": "A4TwFf3TVz0",
-   "titulo": "9 segundos para apartar un Boeing 747 #Shorts",
-   "publicado": "2026-12-18",
-   "duracion_s": 39,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -24.2,
-   "alerta_s3": false,
-   "final_pct": 37.9
-  },
-  {
-   "id": "aC-XyNB__tI",
-   "titulo": "Le faltaron metros para despegar: 583 muertos #Shorts",
-   "publicado": "2026-12-18",
-   "duracion_s": 31,
-   "puntos": 100,
-   "estado": "ok",
-   "perdida_s3": -17.0,
-   "alerta_s3": false,
-   "final_pct": 26.5
   },
   {
    "id": "A4TwFf3TVz0",
@@ -432,6 +453,28 @@
    "perdida_s3": -30.5,
    "alerta_s3": false,
    "final_pct": 35.4
+  },
+  {
+   "id": "erzm2znJEjc",
+   "titulo": "Del Sunmore no quedó nada: la bahía que borró un barco entero #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 27,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -21.3,
+   "alerta_s3": false,
+   "final_pct": 31.8
+  },
+  {
+   "id": "abHqTO3L2Ao",
+   "titulo": "Tres barcos de pesca, una bahía y un terremoto de 7,8 #Shorts",
+   "publicado": "2026-12-17",
+   "duracion_s": 27,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -35.4,
+   "alerta_s3": false,
+   "final_pct": 48.6
   },
   {
    "id": "pj96Lvs-eHI",

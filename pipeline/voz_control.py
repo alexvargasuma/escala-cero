@@ -28,6 +28,7 @@ _enc = None
 def huella(wav: Path) -> np.ndarray:
     """Vector que identifica al hablante (resemblyzer, 256 valores)."""
     global _enc
+    os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")  # los pesos vienen dentro del paquete de PyPI, en formato antiguo de torch
     from resemblyzer import VoiceEncoder, preprocess_wav
     if _enc is None:
         _enc = VoiceEncoder("cpu", verbose=False)

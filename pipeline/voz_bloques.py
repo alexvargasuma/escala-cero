@@ -81,8 +81,14 @@ def cortes(x: np.ndarray, sr: int, palabras: list[tuple[str, float, float]], tex
         mios = [(g - base, o) for g, o in pares if guion[g][1] == k]
         if len(mios) < 0.7 * n:
             raise CorteDudoso(f"escena {k + 1} del bloque: solo se reconocen {len(mios)} de {n} palabras")
+        # Una frase leída dos veces casa una sola vez: se nota en que entre la primera y la última palabra se oyen muchas más
+        if (mios[-1][1] - mios[0][1] + 1) > 1.25 * (mios[-1][0] - mios[0][0] + 1) + 3:
+            raise CorteDudoso(f"escena {k + 1} del bloque: se oyen palabras de más (¿frase repetida?)")
         por_escena.append((n, mios))
         base += n
+    n, mios = por_escena[-1]
+    if (len(oido) - 1 - mios[-1][1]) - (n - 1 - mios[-1][0]) > 2:  # andes-1972, escena 6: Gemini la leyó dos veces y se coló en el último trozo
+        raise CorteDudoso("sobran palabras al final del bloque: " + " ".join(o[0] for o in oido[mios[-1][1] + 1:])[:120])
     out = []
     for k in range(len(textos) - 1):
         n, mios = por_escena[k]

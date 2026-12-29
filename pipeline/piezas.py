@@ -288,9 +288,9 @@ def muro(c, t, d, p, q):
     fx = lerp(-330, 420, sm(g - 1.2, a, t) * .55 + .45 * sm(g - 1.2, g + 1.6, t)) + 26 * max(0, t - a) + (1700 * max(0, t - fin) ** 1.6 if t > fin else 0); h = 600 * lerp(.5, 1, sm(g - 1.2, g + 2, t)); o = sm(0, a, t)
     c.save(); camara(c, lerp(1.14, 1.0, sm(g, a, t)), 1000, 600, 2 + 4 * sm(g, a, t) + 9 * sm(fin, d, t), t)
     fondo(c, 0, 900, mix(0x8FB9B4, 0x35555F, o), mix(0xF4CF8E, 0xD9A666, o)); nubes(c, t, 150, mix(FOAM, 0x51707A, o), .8, 51, 7, 1.9, 26); nubes(c, t, 330, mix(FOAM, 0x7F9393, o), .5, 52, 6, 1.0, 14)
-    c.drawPath(smooth([(-300, 960), (200, 780), (640, 700), (1100, 640), (1500, 560), (1900, 640), (2300, 600), (2300, 960)], True), P(mix(0x6F8F58, 0x35544B, o)))
-    c.drawRect(skia.Rect.MakeLTRB(-400, S, W + 400, H + 300), P(shader=vgrad(S, H + 40, 0xE3B468, 0x9A6B3C)))
-    for x, al, i in ((760, 13, .1), (880, 10, -.12), (1010, 14, .08), (1130, 11, -.06), (1610, 12, .1), (1850, 14, -.1)): palmera(c, x, S + 6, al * px, t * (1 + 2 * o), i - .05 * o, 0, 0x4F6B3C)
+    c.drawPath(smooth([(-300, 960), (200, 780), (640, 700), (1100, 640), (1500, 560), (1900, 640), (2300, 600), (2300, 960)], True), P(mix(*((0xC7D3D6, 0x7E949C) if p.get("nieve") else (0x6F8F58, 0x35544B)), o)))
+    c.drawRect(skia.Rect.MakeLTRB(-400, S, W + 400, H + 300), P(shader=vgrad(S, H + 40, *((0xE8EEF0, 0xAEBDC2) if p.get("nieve") else (0xE3B468, 0x9A6B3C)))))
+    for x, al, i in ((760, 13, .1), (880, 10, -.12), (1010, 14, .08), (1130, 11, -.06), (1610, 12, .1), (1850, 14, -.1)): piezas_ciudad._pino(c, x, S + 6, al * px * 1.1) if p.get("nieve") else palmera(c, x, S + 6, al * px, t * (1 + 2 * o), i - .05 * o, 0, 0x4F6B3C)
     r = random.Random(3)
     for x, col in ((930, RED), (1070, 0x3F7C88), (1190, 0xE3B468), (1690, CREAM)): w, hh = 6 * px, 4 * px; c.drawRect(skia.Rect.MakeXYWH(x, S - hh, w, hh), P(col)); c.drawPath(poly([(x - 9, S - hh), (x + w / 2, S - hh - 2.4 * px), (x + w + 9, S - hh)]), P(0x7A3324)); c.drawRect(skia.Rect.MakeXYWH(x + w * .4, S - 2.2 * px, w * .22, 2.2 * px), P(DARK, .7))
     k = back((t - b) / .5) if t > b else 0
@@ -479,6 +479,9 @@ def a_lo_alto(c, t, d, p, q):
 
 
 PIEZAS = {f.__name__: f for f in (placas, retirada, levantamiento, mar_abierto, muro, arrasada, calendario, tren, sismografo, boya, a_lo_alto, globo, fractura_mapa, mapa_ondas, mapa_paises)}
+
+import piezas_ciudad  # noqa: E402  (usa las funciones de arriba)
+PIEZAS.update(piezas_ciudad.PIEZAS_CIUDAD)
 
 
 # ---------- rótulos y render ----------

@@ -22,14 +22,59 @@
    "sfx": [
     "impact",
     "rumble"
-   ]
+   ],
+   "anima": {
+    "tipo": "derrumbe",
+    "empieza": "En 23 segundos",
+    "termina": "Murieron más",
+    "contador": 23,
+    "golpes": [
+     [
+      "En 23 segundos",
+      "impact",
+      1.0
+     ],
+     [
+      "casi todo cayó",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "Esta es la historia real de Tangshan, una ciudad industrial del norte de China. El 28 de julio de 1976 sufrió un terremoto de magnitud entre 7,6 y 7,8 según la fuente, y casi nadie fue avisado a tiempo.",
    "prompt": "Aerial view of an industrial Chinese city at dusk with coal mines, chimneys and rows of low brick houses",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "lugar",
+    "vista": [
+     [
+      108,
+      34,
+      17
+     ],
+     [
+      116.6,
+      39.3,
+      110
+     ]
+    ],
+    "en": [
+     118.18,
+     39.63
+    ],
+    "nombre": "TANGSHAN",
+    "pais": "China",
+    "marca": "una ciudad industrial",
+    "sub": "28 DE JULIO DE 1976",
+    "sub_en": "El 28 de julio",
+    "ciudades": [],
+    "termina": "una ciudad industrial",
+    "tono": "mar"
+   }
   },
   {
    "narration": "Tangshan vivía del carbón y del acero. Tenía un millón de habitantes y fábricas por todas partes. Pero estaba construida con ladrillo sin reforzar, un material que se rompe fácilmente si el suelo tiembla.",
@@ -37,7 +82,19 @@
    "chapter": "La ciudad",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "ladrillo",
+    "muro": "ladrillo sin",
+    "rompe": "se rompe",
+    "golpes": [
+     [
+      "se rompe",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "Nadie pensaba en terremotos. Aquel año China pasaba por tiempos muy difíciles, y el país estaba pendiente de la salud de su líder, Mao Zedong, que tenía ya 82 años.",
@@ -52,7 +109,11 @@
    "chapter": "Las señales",
    "sfx": [
     "water"
-   ]
+   ],
+   "anima": {
+    "tipo": "pozo",
+    "empieza": "el agua de los pozos"
+   }
   },
   {
    "narration": "Los animales también se comportaban de forma extraña. Las gallinas se negaban a comer, y las ratas corrían en grupo, asustadas, a plena luz del día.",
@@ -66,14 +127,24 @@
    "prompt": "Night sky over a city with strange bluish-white glowing streaks above rooftops, a man looking up from a courtyard",
    "sfx": [
     "rumble"
-   ]
+   ],
+   "anima": {
+    "tipo": "luces",
+    "destellos": "destellos",
+    "zumbido": "un zumbido"
+   }
   },
   {
    "narration": "Los científicos chinos vigilaban señales como estas, pero no sabían predecir cuándo ni dónde ocurriría un terremoto. Ninguna alarma llegó a la población de Tangshan.",
    "prompt": "Scientists in an office around a seismograph paper drum with wavering lines, maps pinned to the wall",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "sismografo",
+    "detecta": 1.0,
+    "llamar": "no sabían"
+   }
   },
   {
    "narration": "Son las 3:42 de la madrugada. Un sonido como un trueno sube desde el subsuelo. Entonces el suelo empieza a sacudirse con tanta fuerza que la gente no puede ni ponerse de pie.",
@@ -82,7 +153,24 @@
    "sfx": [
     "rumble",
     "impact"
-   ]
+   ],
+   "anima": {
+    "tipo": "hipocentro",
+    "rompe": "Un sonido",
+    "llega": "el suelo empieza",
+    "golpes": [
+     [
+      "Un sonido",
+      "impact",
+      0.6
+     ],
+     [
+      "el suelo empieza",
+      "impact",
+      1.0
+     ]
+    ]
+   }
   },
   {
    "narration": "Durante unos 23 segundos, los edificios se doblaron, se partieron y se vinieron abajo. Casi el 85 por ciento de las construcciones de la ciudad se derrumbó. Tangshan quedó reducida a escombros.",
@@ -90,7 +178,38 @@
    "sfx": [
     "crumble",
     "rumble"
-   ]
+   ],
+   "anima": {
+    "tipo": "rejilla",
+    "icono": "casa",
+    "total": 100,
+    "cols": 13,
+    "grupos": [
+     {
+      "n": 85,
+      "en": "los edificios",
+      "hasta": 85,
+      "texto": " % DERRUMBADO",
+      "dura": 7
+     }
+    ],
+    "fondo": [
+     "9A6B3C",
+     "3E2418"
+    ],
+    "golpes": [
+     [
+      "se partieron",
+      "impact",
+      0.6
+     ],
+     [
+      "Casi el 85",
+      "impact",
+      0.7
+     ]
+    ]
+   }
   },
   {
    "narration": "La mayoría de la gente dormía en sus casas de ladrillo, y no tuvo tiempo de salir. Los muros caían sobre las camas. Solo en esos segundos murieron decenas de miles de personas.",
@@ -105,14 +224,58 @@
    "chapter": "Los supervivientes",
    "sfx": [
     "rumble"
-   ]
+   ],
+   "anima": {
+    "tipo": "mina",
+    "tiembla": "Pensaron",
+    "salen": "casi todos los mineros",
+    "texto_en": "unos 10.000",
+    "golpes": [
+     [
+      "Pensaron",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   },
   {
    "narration": "Al amanecer, los supervivientes salieron a la calle cubiertos de polvo. Tangshan ya no tenía luz, agua ni teléfonos. No había ni una carretera libre. Nadie fuera de la ciudad sabía lo que había pasado.",
    "prompt": "Dawn over a flattened city with survivors in pajamas covered in dust walking across rubble, grey smoke",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "servicios",
+    "en": [
+     "luz,",
+     "agua ni",
+     "teléfonos",
+     "ni una carretera"
+    ],
+    "golpes": [
+     [
+      "luz,",
+      "impact",
+      0.4
+     ],
+     [
+      "agua ni",
+      "impact",
+      0.4
+     ],
+     [
+      "teléfonos",
+      "impact",
+      0.4
+     ],
+     [
+      "ni una carretera",
+      "impact",
+      0.5
+     ]
+    ]
+   }
   },
   {
    "narration": "Los vecinos empezaron a rescatarse unos a otros con las manos. Cavaban entre los escombros con cucharas, palas y trozos de madera. Muchos salvaron a desconocidos antes que a su propia familia.",
@@ -127,6 +290,88 @@
    "chapter": "La ayuda",
    "sfx": [
     "wind"
+   ],
+   "anima": {
+    "tipo": "ruta",
+    "vista": [
+     [
+      128,
+      33,
+      17
+     ],
+     [
+      122,
+      37,
+      24
+     ]
+    ],
+    "pais": "China",
+    "icono": "caja",
+    "n": 4,
+    "tarda": 5,
+    "empieza": "Pero China",
+    "rebota": "pero China no",
+    "rebota_texto": "AYUDA RECHAZADA",
+    "rutas": [
+     {
+      "de": [
+       139.7,
+       35.7
+      ],
+      "a": [
+       118.18,
+       39.63
+      ],
+      "curva": 0.18
+     },
+     {
+      "de": [
+       172,
+       36
+      ],
+      "a": [
+       118.18,
+       39.63
+      ],
+      "curva": 0.1
+     },
+     {
+      "de": [
+       68,
+       52
+      ],
+      "a": [
+       118.18,
+       39.63
+      ],
+      "curva": -0.12
+     }
+    ],
+    "destino": {
+     "en": [
+      118.18,
+      39.63
+     ],
+     "nombre": "TANGSHAN",
+     "lado": "r",
+     "dx": -28
+    },
+    "golpes": [
+     [
+      "pero China no",
+      "impact",
+      0.9
+     ]
+    ]
+   },
+   "captions": [
+    {
+     "kind": "type",
+     "text": "100.000",
+     "label": "SOLDADOS",
+     "en": "unos 100.000",
+     "dur": 3
+    }
    ]
   },
   {
@@ -136,7 +381,18 @@
    "sfx": [
     "rumble",
     "impact"
-   ]
+   ],
+   "anima": {
+    "tipo": "replica",
+    "segundo": "Una nueva",
+    "golpes": [
+     [
+      "Una nueva",
+      "impact",
+      1.0
+     ]
+    ]
+   }
   },
   {
    "narration": "La nueva sacudida derrumbó muros dañados y asustó a rescatadores y heridos. Costaba llegar hasta las víctimas, porque las carreteras y las vías del tren estaban destruidas.",
@@ -150,6 +406,19 @@
    "prompt": "Freight train cars crowded with wounded people on stretchers at a railway station, nurses on the platform",
    "sfx": [
     "train"
+   ],
+   "anima": {
+    "tipo": "paracaidas",
+    "empieza": "aviones"
+   },
+   "captions": [
+    {
+     "kind": "type",
+     "text": "160.000",
+     "label": "HERIDOS GRAVES",
+     "en": "unas 160.000",
+     "dur": 3
+    }
    ]
   },
   {
@@ -158,7 +427,27 @@
    "chapter": "El balance",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "rejilla",
+    "icono": "vela",
+    "cols": 22,
+    "grupos": [
+     {
+      "n": 242,
+      "en": 0.6,
+      "hasta": 242000,
+      "texto": " MUERTOS",
+      "dura": 4.5,
+      "color": "E98234"
+     }
+    ],
+    "clave": "CADA VELA = 1.000 PERSONAS",
+    "fondo": [
+     "101A24",
+     "05090D"
+    ]
+   }
   },
   {
    "narration": "Casi ninguna familia de Tangshan salió intacta. Muchos niños quedaron huérfanos. Los adultos solos tuvieron que seguir adelante sin sus casas, sin sus trabajos y sin saber dónde estaban sus seres queridos.",
@@ -173,14 +462,35 @@
    "chapter": "Después",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "derrumbe",
+    "noche": false,
+    "reconstruye": true,
+    "empieza": "China levantó",
+    "termina": "esta vez",
+    "monumento": "un parque",
+    "semilla": 11
+   }
   },
   {
    "narration": "Tangshan enseñó una lección dura: una ciudad con edificios frágiles, sin avisos ni preparación, puede perderlo casi todo en 23 segundos. En el próximo vídeo, otro desastre en el que el miedo llegó demasiado tarde.",
    "prompt": "Schoolchildren and teachers practicing an earthquake drill under desks in a bright classroom, reinforced concrete walls",
    "sfx": [
     "wind"
-   ]
+   ],
+   "anima": {
+    "tipo": "dos_edificios",
+    "tiembla": "una ciudad con",
+    "cae": "puede perderlo",
+    "golpes": [
+     [
+      "puede perderlo",
+      "impact",
+      0.8
+     ]
+    ]
+   }
   }
  ],
  "thumbnails": [

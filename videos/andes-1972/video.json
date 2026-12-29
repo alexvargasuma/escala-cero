@@ -113,7 +113,7 @@
   },
   {
    "narration": "El fuselaje, el tubo donde van los pasajeros, cae sobre un glaciar, un río de hielo. Se desliza como un trineo a unos 350 kilómetros por hora, hasta que la nieve lo frena.",
-   "prompt": "Wingless plane fuselage sliding down a steep white slope like a sled, long furrow in the snow behind",
+   "prompt": "Broken cylindrical metal cabin with round windows, no wings and no tail, open torn ends, sliding like a sled down a steep white glacier, long straight furrow in the snow behind",
    "sfx": [
     "whoosh",
     "rumble"
@@ -128,7 +128,8 @@
      "dur": 2.8,
      "suffix": " KM/H"
     }
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "De las 45 personas, 33 llegan vivas a la primera noche. Están a más de 3.600 metros de altura, y casi nadie lleva ropa de abrigo. De noche, el frío baja a 30 grados bajo cero.",

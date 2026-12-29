@@ -1,14 +1,14 @@
 {
  "dia": 15,
  "semana": 3,
- "shorts_publicados_desde_inicio": 37,
+ "shorts_publicados_desde_inicio": 38,
  "meta_acumulada_shorts": 70,
  "shorts_en_cola": 20,
- "shorts_programados": 6,
- "vistas_shorts_total": 4702,
- "media_vistas_short": 127.1,
- "mediana_vistas_short": 31,
- "suscriptores": 24,
+ "shorts_programados": 5,
+ "vistas_shorts_total": 5057,
+ "media_vistas_short": 133.1,
+ "mediana_vistas_short": 35,
+ "suscriptores": 26,
  "meta_semana": {
   "n": 3,
   "hasta": "2027-01-04",
@@ -21,7 +21,7 @@
   {
    "id": "H3qi6jYpxZg",
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
-   "vistas": 1028
+   "vistas": 1030
   },
   {
    "id": "xiNG50oAOAU",
@@ -34,20 +34,20 @@
    "vistas": 726
   },
   {
-   "id": "JhzRBTeGJ9k",
-   "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
-   "vistas": 478
+   "id": "qw6iOPJ-Rzc",
+   "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
+   "vistas": 500
   },
   {
-   "id": "Dr8NXGb0OlA",
-   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
-   "vistas": 348
+   "id": "JhzRBTeGJ9k",
+   "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
+   "vistas": 482
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 37,
-   "media": 127.1
+   "shorts": 38,
+   "media": 133.1
   }
  }
 }

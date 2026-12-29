@@ -1,0 +1,278 @@
+{
+ "id": "halifax-1917",
+ "title": "La mayor explosión antes de la bomba atómica: 2.500 toneladas en un puerto (Halifax, 1917)",
+ "description": "6 de diciembre de 1917, 9:04. Un carguero lleno de explosivos choca con otro barco en el puerto de Halifax, Canadá, y estalla en plena Primera Guerra Mundial. Murieron unas 1.780 personas y más de 9.000 resultaron heridas. Un telegrafista dio la vida por avisar a los trenes.\n\n{chapters}\n\nFuentes: Maritime Museum of the Atlantic, Canadian Encyclopedia, Parks Canada, Wikipedia. Las cifras varían ligeramente según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Halifax 1917",
+  "explosión de Halifax",
+  "Mont-Blanc",
+  "Vince Coleman",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "Un barco cargado con 2.500 toneladas de explosivos chocó con otro barco en pleno puerto. Veinte minutos después, la ciudad de Halifax sufrió la mayor explosión provocada por el ser humano antes de la bomba atómica.",
+   "prompt": "Cargo ship on fire in a crowded harbor with a huge black smoke column, small houses on the hillside behind",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ]
+  },
+  {
+   "narration": "Esta es la historia real de la explosión de Halifax, en Canadá. Ocurrió el 6 de diciembre de 1917, en plena Primera Guerra Mundial, y se llevó por delante a casi 2.000 personas.",
+   "prompt": "Snowy winter harbor town of Halifax with wooden houses, church spires and warships at anchor, calm morning",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "En aquella época Halifax era uno de los puertos más importantes de Canadá. Desde allí salían los convoyes de barcos que llevaban soldados, comida y munición a Europa. Por eso el puerto estaba siempre lleno.",
+   "prompt": "Busy wartime harbor with convoy ships, cranes, cargo crates and tugboats under a grey sky",
+   "chapter": "El puerto",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Entre esos barcos estaba el Mont-Blanc, un carguero francés. Llevaba ácido pícrico, TNT y otros materiales para fabricar bombas, en total unas 2.500 toneladas. Era una carga tan peligrosa que cualquier chispa podía hacerla estallar.",
+   "prompt": "French steam cargo ship loaded with wooden barrels and drums on deck, a thin red warning flag on the mast",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Ese día de diciembre, otro barco, el Imo, un vapor noruego, salía del puerto hacia Nueva York. Iba a recoger ayuda para los civiles de Bélgica. Iba con prisa y vacío de carga.",
+   "prompt": "Large steamship with tall black funnel leaving a harbor early in the morning, white wake behind it",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "A las 8:45 de la mañana, los dos barcos se cruzaron en un paso estrecho del puerto. Se confundieron con las señales del silbato, y ninguno cedió el paso a tiempo. El Imo chocó contra el Mont-Blanc.",
+   "prompt": "Two ships in a narrow strait nearly colliding, bow pointing toward the other's side, ropes and smoke",
+   "chapter": "El choque",
+   "sfx": [
+    "impact"
+   ]
+  },
+  {
+   "narration": "El choque no provocó la explosión, pero volcó los barriles de benzol, un combustible muy inflamable, que cayeron sobre cubierta. Se formó un charco de líquido y saltaron chispas. Empezó un incendio.",
+   "prompt": "Overturned drums spilling liquid over a ship deck and sparks igniting a fire, sailors stunned",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "El capitán y los marineros del Mont-Blanc sabían muy bien lo que llevaban. Subieron a los botes salvavidas y remaron hacia la orilla gritando que el barco iba a explotar. Pero casi nadie los entendió.",
+   "prompt": "Sailors in lifeboats rowing away from a burning ship, shouting with hands cupped, shore ahead",
+   "sfx": [
+    "water"
+   ]
+  },
+  {
+   "narration": "En Halifax, la gente se acercó a mirar el humo. Los niños salieron del colegio, los trabajadores pararon y muchos vecinos se asomaron a las ventanas. Nadie imaginaba que estaban mirando una bomba gigante.",
+   "prompt": "Crowd of townspeople and children at windows and on the pier watching a burning ship with curiosity",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Mientras tanto, el Mont-Blanc, sin timón y en llamas, derivó hasta chocar con un muelle de la ciudad. Los bomberos llegaron con una bomba de agua. Eran las 9 de la mañana, y quedaban cuatro minutos.",
+   "prompt": "Burning ship drifting into a wooden pier, firefighters rolling a hose cart toward it, gathering crowd",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "Dentro de la estación de tren, Vince Coleman, un telegrafista, se enteró del peligro por un marinero. Corrió a su despacho y, en lugar de huir, envió un mensaje urgente para detener los trenes que llegaban a la ciudad.",
+   "prompt": "Railway telegraph operator at a desk tapping a telegraph key urgently, a clock showing nine, a sailor in the doorway",
+   "chapter": "Vince Coleman",
+   "sfx": [
+    "telegraph"
+   ]
+  },
+  {
+   "narration": "Su mensaje decía que un barco cargado de explosivos ardía en el puerto y que se alejaran de allí. Un tren de pasajeros con unas 300 personas recibió el aviso y se detuvo a tiempo, a las afueras de Halifax.",
+   "prompt": "Passenger train stopping on a snowy track outside the city, a conductor reading a telegram, passengers at windows",
+   "sfx": [
+    "train"
+   ]
+  },
+  {
+   "narration": "A las 9:04 de la mañana, el Mont-Blanc explotó. Una columna de fuego y humo subió varios kilómetros. La onda de choque salió en todas direcciones, y aplastó la ciudad en un instante.",
+   "prompt": "Enormous fireball and white shockwave rising from a harbor, a column of smoke and debris climbing into the sky",
+   "chapter": "La explosión",
+   "sfx": [
+    "impact",
+    "rumble"
+   ]
+  },
+  {
+   "narration": "La explosión destruyó más de 1.600 casas y dejó 12.000 dañadas. Un barrio entero, Richmond, quedó arrasado. Los cristales de las ventanas se hicieron añicos y hirieron a las personas que miraban desde dentro.",
+   "prompt": "Flattened wooden neighborhood on a hillside with burning ruins and shattered window frames, smoke drifting",
+   "sfx": [
+    "crumble"
+   ]
+  },
+  {
+   "narration": "Una pieza del ancla del Mont-Blanc, que pesaba más de 500 kilos, salió despedida y cayó a unos 3 kilómetros de distancia. Un trozo del cañón del barco aterrizó a más de 5 kilómetros.",
+   "prompt": "Giant steel anchor shaft flying through the sky above a harbor, falling toward a distant hillside",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "narration": "Después de la explosión, el mar se retiró del puerto y volvió como una ola de unos 18 metros. Arrastró lo que quedaba en la orilla y a cientos de personas. Era un pequeño tsunami provocado por la explosión.",
+   "prompt": "Harbor waterfront hit by a towering wave, wooden docks and fishing boats swept inland, people running uphill",
+   "chapter": "La ola",
+   "sfx": [
+    "water",
+    "rumble"
+   ]
+  },
+  {
+   "narration": "El sonido se oyó a más de 200 kilómetros de distancia. Hubo quien pensó que era un ataque alemán, o un terremoto. En cuestión de minutos, Halifax pasó de ser una ciudad activa a un campo de ruinas en llamas.",
+   "prompt": "Distant town on another island hearing a boom, people at doors looking toward a dark smoke column on the horizon",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "narration": "Los supervivientes empezaron a buscar a sus familiares entre los escombros. Muchos edificios ardían, y los incendios se extendían por las casas de madera. Los heridos llenaban las calles, los hospitales y las escuelas.",
+   "prompt": "Survivors carrying wounded through snow-covered ruins with fires burning, a child holding a coat",
+   "chapter": "Los heridos",
+   "sfx": [
+    "crackle"
+   ]
+  },
+  {
+   "narration": "Al día siguiente, una tormenta de nieve cubrió la ciudad y dificultó los rescates. Aun así, llegaron trenes de ayuda desde Boston y otras ciudades, cargados con médicos, enfermeras, comida y mantas.",
+   "prompt": "Heavy snowstorm over a ruined city with a relief train arriving, doctors carrying medical bags toward rescuers",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Al final se contaron unos 1.780 muertos y unos 9.000 heridos. Cerca de 600 personas sufrieron daños graves en los ojos por los cristales rotos. Y más de 6.000 se quedaron sin casa en pleno invierno.",
+   "prompt": "Long rows of simple wooden coffins in a snowy hall, a nurse bandaging a patient's eyes, solemn mood",
+   "chapter": "El balance",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Cada diciembre, Halifax envía un gran árbol de Navidad a Boston, en agradecimiento por la ayuda que recibió. En el próximo vídeo, otro desastre en el que una decisión de unos pocos minutos lo cambió todo.",
+   "prompt": "Huge decorated Christmas tree being lifted in a snowy city square at dusk with a crowd watching, warm lights",
+   "sfx": [
+    "wind"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Cargo ship exploding in a harbor fireball",
+   "text": "20 MINUTOS"
+  },
+  {
+   "prompt": "Shockwave flattening a hillside town",
+   "text": "1.780 muertos"
+  },
+  {
+   "prompt": "Telegraph operator at his key as a clock shows 9:04",
+   "text": "Vince Coleman"
+  },
+  {
+   "prompt": "Anchor shaft flying through the sky",
+   "text": "5 km"
+  },
+  {
+   "prompt": "Crowd watching a burning ship from windows",
+   "text": "Nadie corrió"
+  },
+  {
+   "prompt": "Lifeboat of sailors rowing away from a ship on fire",
+   "text": "Ellos sí sabían"
+  },
+  {
+   "prompt": "Giant wave over a harbor",
+   "text": "18 metros"
+  },
+  {
+   "prompt": "Christmas tree on a snowy square",
+   "text": "Gracias, Boston"
+  },
+  {
+   "prompt": "Burning ship with a black smoke column",
+   "text": "2.500 toneladas"
+  },
+  {
+   "prompt": "Ruined city under a snowstorm",
+   "text": "Halifax 1917"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    13,
+    15
+   ],
+   "title": "La mayor explosión provocada por el hombre antes de la bomba atómica: Halifax, 1917 #Shorts",
+   "gancho": "Un barco explotó. Antes de la bomba atómica, la mayor",
+   "publish_offset_hours": 19,
+   "description": "Halifax, Canadá, 6 de diciembre de 1917."
+  },
+  {
+   "scenes": [
+    11,
+    12
+   ],
+   "title": "Un telegrafista se quedó a avisar y salvó a 300 personas antes de la mayor explosión de su época #Shorts",
+   "gancho": "Se quedó a avisar. Murió, y 300 se salvaron",
+   "publish_offset_hours": 26,
+   "description": "Vince Coleman, telegrafista de Halifax."
+  },
+  {
+   "scenes": [
+    8,
+    9
+   ],
+   "title": "2.500 toneladas de explosivos ardían en el puerto y la gente se asomó a mirar #Shorts",
+   "gancho": "Todos miraban el barco en llamas",
+   "publish_offset_hours": 43,
+   "description": "El incendio previo a la explosión de Halifax."
+  },
+  {
+   "scenes": [
+    16,
+    17
+   ],
+   "title": "Una ola de 18 metros tras la mayor explosión antes de la era atómica #Shorts",
+   "gancho": "Tras la explosión llegó una ola de 18 metros",
+   "publish_offset_hours": 50,
+   "description": "La ola de Halifax, 1917."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  19,
+  8,
+  17,
+  5,
+  13,
+  14,
+  11,
+  2,
+  9
+ ]
+}

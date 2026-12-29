@@ -74,12 +74,54 @@ def texto(wav: Path, narracion: str, estilo: str) -> list[str]:
     return mal
 
 
+def reparar(wav: Path, narracion: str) -> bool:
+    """Si el guion se oye entero pero hay algo de más antes o después (instrucción leída, frase repetida), deja solo el guion.
+    Corta en los silencios. Devuelve True si ha cambiado el archivo. No gasta cuota."""
+    import wave
+    import voz_bloques
+    guion = voz_bloques._fichas(narracion)
+    oido = [(f, a, b) for p, a, b in voz_limpia._palabras(wav) for f in voz_bloques._fichas(p)]
+    n, mejor = len(guion), (0.0, 0, 0)
+    for i in range(len(oido)):
+        for j in range(i + max(1, int(0.85 * n)), min(len(oido), i + int(1.2 * n) + 1) + 1):
+            r = difflib.SequenceMatcher(None, "".join(guion), "".join(o[0] for o in oido[i:j]), autojunk=False).ratio()
+            if r > mejor[0] + 1e-9:
+                mejor = (r, i, j)
+    r, i, j = mejor
+    if r < 0.85 or (i == 0 and j == len(oido)):
+        return False
+    with wave.open(str(wav), "rb") as w:
+        sr, x = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+    ini, fin = 0.0, len(x) / sr
+    if i:
+        a, b = voz_bloques.silencio(x, sr, oido[i - 1][2] - 0.25, oido[i][1] + 0.25)
+        if b - a < 0.1:
+            return False
+        ini = max(a, b - 0.06)
+    if j < len(oido):
+        a, b = voz_bloques.silencio(x, sr, oido[j - 1][2] - 0.25, oido[j][1] + 0.25)
+        if b - a < 0.1:
+            return False
+        fin = min(b, a + 0.15)
+    tmp = wav.with_suffix(".tmp")
+    with wave.open(str(tmp), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(x[int(ini * sr):int(fin * sr)].tobytes())
+    tmp.rename(wav)
+    print(f"[control voz] recortado {wav.name}: queda de {ini:.2f} a {fin:.2f} s de {len(x) / sr:.2f}")
+    return True
+
+
 def revisar(wavs: list[Path], textos: list[str], estilo: str, medir: bool = False) -> dict[int, list[str]]:
     """{índice de escena: problemas}. Con `medir` imprime además las medidas de todas."""
     malas = {}
     ref = np.array(json.loads(REFERENCIA.read_text())["huella"]) if REFERENCIA.exists() else None
     for i, (w, t) in enumerate(zip(wavs, textos)):
         mal = texto(w, t, estilo)
+        if mal and reparar(w, t):
+            mal = texto(w, t, estilo)
         s = float(huella(w) @ ref) if ref is not None else 1.0
         if s < PARECIDO_MIN:
             mal.append(f"no suena a la voz de siempre (parecido {s:.2f}, mínimo {PARECIDO_MIN})")

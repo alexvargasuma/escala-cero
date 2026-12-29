@@ -136,133 +136,6 @@
   "problemas": []
  },
  {
-  "nombre": "andes-1972_05-07",
-  "fecha": "2026-12-26",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 3,
-  "resumen": "El vídeo contiene un grave error de edición al repetir exactamente la misma secuencia de audio y vídeo de choque entre el segundo 12 y el 26. Además, en el segundo 27 cambia repentinamente la voz del narrador, pasando de un tono y acento a otro completamente distinto.",
-  "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:19",
-    "cita": "De pronto aparece la roca... (repetición)",
-    "gravedad": "alta",
-    "confianza": 0.99,
-    "propuesta": "Eliminar el fragmento duplicado de 00:19 a 00:26, que repite idénticamente el corte visual y la locución de 00:12 a 00:19."
-   },
-   {
-    "tipo": "voz_robotica",
-    "t": "00:27",
-    "cita": "El fuselaje, el tubo donde van los pasajeros...",
-    "gravedad": "alta",
-    "confianza": 0.95,
-    "propuesta": "Regrabar con una voz uniforme para toda la narración; en 00:27 cambia bruscamente tanto el timbre como la variante de acento (de neutro latinoamericano a español peninsular)."
-   }
-  ]
- },
- {
-  "nombre": "andes-1972_10-12",
-  "fecha": "2026-12-26",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 6.8,
-  "resumen": "La narración visual y la mezcla de audio están bien sincronizadas y claras. Sin embargo, la voz en off presenta la típica cadencia sintética y plana propia de un sintetizador TTS, restando dramatismo a la historia.",
-  "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "voz_robotica",
-    "t": "00:10",
-    "cita": "Casi no hay comida: ocho tabletas de chocolate, tres botes de mermelada",
-    "gravedad": "media",
-    "confianza": 0.85,
-    "propuesta": "Modular la entonación para transmitir mayor gravedad y dramatismo, o utilizar una locución humana profesional en lugar de TTS."
-   }
-  ]
- },
- {
-  "nombre": "andes-1972_15-16",
-  "fecha": "2026-12-26",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 6.8,
-  "resumen": "El relato del alud en el accidente de los Andes es claro y directo, con efectos sonoros bien ajustados. No obstante, la locución es sintética y carece de tensión dramática, y la ilustración del interior del fuselaje contradice el relato al mostrar un espacio iluminado, despejado y sin ocupantes.",
-  "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "voz_robotica",
-    "t": "00:00",
-    "cita": "El 29 de octubre, cerca de medianoche, llega otro golpe.",
-    "gravedad": "media",
-    "confianza": 0.85,
-    "propuesta": "Utilizar una entonación más dramática y con mayor variación de ritmo para transmitir la angustia del momento, o recurrir a un locutor humano."
-   },
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:11",
-    "cita": "a oscuras y casi sin aire",
-    "gravedad": "media",
-    "confianza": 0.85,
-    "propuesta": "Representar el interior a oscuras y sepultado de nieve en lugar de una cabina brillante, ordenada y sin personas."
-   }
-  ]
- },
- {
-  "nombre": "andes-1972_20-22",
-  "fecha": "2026-12-26",
-  "modelo": "gemini-3.5-flash",
-  "error": null,
-  "nota": 7,
-  "resumen": "El vídeo relata el momento en que Parrado y Canessa logran contactar con el arriero Sergio Catalán tras cruzar los Andes. La narración en voz sintética es clara, aunque la imagen del papel manuscrito muestra un texto ininteligible generado por IA en inglés que no concuerda con lo narrado.",
-  "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:26",
-    "cita": "Parrado escribe: Vengo de un avión que cayó en las montañas...",
-    "gravedad": "media",
-    "confianza": 0.95,
-    "propuesta": "Reemplazar la imagen del papel manuscrito por una ilustración o recreación realista que contenga el texto auténtico en español escrito por Nando Parrado."
-   }
-  ]
- },
- {
-  "nombre": "andes-1972",
-  "fecha": "2026-12-26",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 4.5,
-  "resumen": "El documental tiene una animación visual atractiva y cuenta con buen ritmo la tragedia de los Andes. Sin embargo, sufre errores graves de edición como la repetición íntegra de una escena con su narración, el cambio arbitrario entre dos voces sintéticas distintas y texto ficticio generado por IA en una carta histórica clave.",
-  "fidelidad": 0.995,
-  "problemas": [
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "01:04",
-    "cita": "De pronto aparece la roca... Pierde un ala, la cola, y después la otra ala.",
-    "gravedad": "alta",
-    "confianza": 1.0,
-    "propuesta": "Eliminar la toma y el fragmento de audio duplicados entre 01:04 y 01:11, ya que repiten exactamente la animación y la locución previa (00:57-01:03)."
-   },
-   {
-    "tipo": "voz_robotica",
-    "t": "01:12",
-    "cita": "El fuselaje, el tubo donde van los pasajeros...",
-    "gravedad": "alta",
-    "confianza": 0.98,
-    "propuesta": "Unificar la locución con una sola voz. A lo largo del vídeo se alterna sin justificación entre dos voces sintéticas totalmente distintas (por ejemplo en 01:12-01:48, 02:41-03:02 y 03:50-04:14 entra una voz más grave y distinta a la principal)."
-   },
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "04:03",
-    "cita": "Texto en la carta sostenida por la mano: 'Thic. Piasse in the iave...'",
-    "gravedad": "media",
-    "confianza": 0.99,
-    "propuesta": "Reemplazar la textura de la nota con el texto real en español escrito por Roberto Canessa y Fernando Parrado ('Vengo de un avión que cayó en las montañas...'), en lugar de texto simulado e incoherente en inglés deformado generado por IA."
-   }
-  ]
- },
- {
   "nombre": "ano-536_03-05",
   "fecha": "2026-12-28",
   "modelo": "gemini-3.5-flash",
@@ -344,6 +217,91 @@
     "gravedad": "alta",
     "confianza": 1.0,
     "propuesta": "Cortar y suprimir la locución espuria 'Contención contenida' al inicio de la escena."
+   }
+  ]
+ },
+ {
+  "nombre": "andes-1972_05-07",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.5,
+  "resumen": "La narración es clara y se entiende perfectamente, pero recurre a una voz sintética que carece de la tensión dramática que requiere el momento del impacto. Además, existe una incoherencia visual notable entre el texto y la animación del fuselaje deslizándose por la nieve.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:14",
+    "cita": "pierde un ala, la cola, y después la otra ala.",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Ajustar la inflexión y el ritmo de la locución para transmitir mayor urgencia y dramatismo durante la descripción del impacto."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "00:20",
+    "cita": "El fuselaje, el tubo donde van los pasajeros, cae sobre un glaciar",
+    "gravedad": "alta",
+    "confianza": 0.95,
+    "propuesta": "Modificar el modelo 3D del avión en la escena de descenso por la nieve: se describe que perdió ambas alas y la cola, pero en la animación el avión aparece deslizándose con las alas y el empenaje intactos."
+   }
+  ]
+ },
+ {
+  "nombre": "andes-1972_10-12",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "La pieza cuenta con una narración clara y una sincronización visual cuidada con la animación y grafismos. Sin embargo, el tono de la voz sintética resulta plano y carece de la carga dramática que exige el relato del accidente de los Andes.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "andes-1972_15-16",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.0,
+  "resumen": "La narración es clara, coherente y está perfectamente sincronizada con los gráficos informativos en pantalla. Sin embargo, la voz presenta la típica cadencia sintética con poca emoción para la gravedad del suceso narrado.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "andes-1972_20-22",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.5,
+  "resumen": "El relato resume de forma concisa y clara el rescate milagroso de los supervivientes de los Andes mediante la nota en la piedra. Sin embargo, la locución es completamente sintética y carece del dramatismo necesario, además de concluir con una imagen estática que no ilustra el viaje a caballo del arriero.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Parrado y Canessa siguen solos. Caminan unos 10 días en total...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Grabar con un locutor humano o ajustar las curvas de entonación y pausas de la voz generada por IA para transmitir mayor tensión narrativa y emoción."
+   }
+  ]
+ },
+ {
+  "nombre": "andes-1972",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.5-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "Vídeo didáctico y expresivo bien sincronizado con la locución y los efectos sonoros. Cuenta con una narración clara aunque sintética, pero presenta algunos pequeños artefactos visuales generados por IA en un par de planos.",
+  "fidelidad": 0.995,
+  "problemas": [
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "01:31",
+    "cita": "El interior del fuselaje destrozado se representa como la cabina de un avión comercial moderno con filas intactas de asientos azules.",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Utilizar una ilustración del interior improvisado del fuselaje del Fairchild destruido con maletas y aislamiento, no una cabina comercial moderna."
    }
   ]
  }

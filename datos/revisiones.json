@@ -304,5 +304,89 @@
     "propuesta": "Utilizar una ilustración del interior improvisado del fuselaje del Fairchild destruido con maletas y aislamiento, no una cabina comercial moderna."
    }
   ]
+ },
+ {
+  "nombre": "yungay-1970_11-14",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "El relato explica de forma clara y visualmente impactante la magnitud del alud de Yungay de 1970. No obstante, la locución es claramente sintética con poca modulación dramática y se aprecia un salto brusco de animación repetida en el tramo final.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Cerca de la cima del Huascarán, se ha soltado un bloque...",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Utilizar un locutor humano o ajustar la entonación y expresividad de la voz sintética para transmitir la gravedad del evento catastrófico."
+   }
+  ]
+ },
+ {
+  "nombre": "yungay-1970_15-17",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El vídeo relata con precisión y buena ambientación visual la tragedia del aluvión de Yungay desde la perspectiva del geofísico Mateo Casaverde. La locución es sintética pero clara y bien sincronizada con los elementos en pantalla.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "yungay-1970_04-06",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "El relato mantiene un buen ritmo narrativo y la calidad de audio e imagen es nítida y consistente. La locución presenta ligeras cadencias sintéticas y pausas algo mecánicas propias de una voz generada por IA.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "yungay-1970_19-21",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El vídeo presenta una síntesis visualmente cuidada e impactante del aluvión de Yungay de 1970. Aunque la información y la sincronización con los gráficos son acertadas, la locución sintética presenta una cadencia algo plana.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "yungay-1970",
+  "fecha": "2026-12-29",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "El vídeo presenta una narración clara y bien estructurada apoyada en infografías dinámicas que acompañan los datos numéricos. Sin embargo, la locución es completamente sintética y carece de la expresividad dramática requerida para una tragedia de esta magnitud, además de mostrar varias ilustraciones generadas por IA que desentonan con la arquitectura andina real.",
+  "fidelidad": 1.0,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Toda la narración del vídeo",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Utilizar un locutor humano o un modelo de síntesis con mayor modulación emocional y dramatismo, evitando la cadencia plana y uniforme durante momentos de catástrofe."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "03:26",
+    "cita": "Cuatro palmeras sobre un suelo blanco e inmaculado",
+    "gravedad": "media",
+    "confianza": 0.88,
+    "propuesta": "El suelo parece un salar o desierto blanco liso en lugar del lodazal grisáceo de aluvión que sepultó la plaza de armas de Yungay."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "03:57",
+    "cita": "Iglesia neogótica centroeuropea rodeada de rosales",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Sustituir por una ilustración que refleje el camposanto actual de Yungay con los restos de la fachada de la iglesia colonial sepultada y el Cristo Redentor en la colina, en vez de un templo protestante europeo genérico."
+   }
+  ]
  }
 ]

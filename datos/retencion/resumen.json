@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-28T17:22:31.334203Z",
+ "actualizado": "2026-12-29T15:30:35.853623Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "7J9XA12u9O0",
+   "titulo": "El terremoto más fuerte de la historia de Japón: 6 minutos y el país se movió 2,4 metros #Shorts",
+   "publicado": "2026-12-29",
+   "duracion_s": 37,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "p-cf7pRIFSc",
+   "titulo": "Si el mar se retira de golpe, no vayas a mirar #Shorts",
+   "publicado": "2026-12-29",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "JhzRBTeGJ9k",
+   "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
+   "publicado": "2026-12-28",
+   "duracion_s": 25,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "F8om1N_ViCI",
    "titulo": "El agua subió 40 metros: el tsunami que superó los muros de Japón (2011)",
@@ -12,7 +36,7 @@
   },
   {
    "id": "qw6iOPJ-Rzc",
-   "titulo": "El peor desastre sin aviso de la historia: murieron a 1.500 km sin sentir nada #Shorts",
+   "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
    "publicado": "2026-12-28",
    "duracion_s": 14,
    "puntos": 0,
@@ -28,7 +52,7 @@
   },
   {
    "id": "H3qi6jYpxZg",
-   "titulo": "El peor tsunami de la historia: el mar se retiró y 230.000 fueron a mirar #Shorts",
+   "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
    "publicado": "2026-12-27",
    "duracion_s": 26,
    "puntos": 0,
@@ -87,16 +111,22 @@
    "titulo": "230.000 muertos en 14 países y nadie los avisó #Shorts",
    "publicado": "2026-12-25",
    "duracion_s": 27,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -9.1,
+   "alerta_s3": false,
+   "final_pct": 27.3
   },
   {
    "id": "JuYCv1U_H_M",
    "titulo": "La ola más alta jamás medida superó a la Torre Eiffel #Shorts",
    "publicado": "2026-12-25",
    "duracion_s": 30,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -38.5,
+   "alerta_s3": false,
+   "final_pct": 38.5
   },
   {
    "id": "Dr8NXGb0OlA",
@@ -105,9 +135,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -193.1,
+   "perdida_s3": -169.1,
    "alerta_s3": false,
-   "final_pct": 202.7
+   "final_pct": 181.5
   },
   {
    "id": "7oddNTCzEBY",
@@ -118,15 +148,7 @@
    "estado": "ok",
    "perdida_s3": 0.0,
    "alerta_s3": false,
-   "final_pct": 27.3
-  },
-  {
-   "id": "F4m0tSZKGrg",
-   "titulo": "La bahía de Boston se quedó marrón hasta el verano #Shorts",
-   "publicado": "2026-12-24",
-   "duracion_s": 28,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "final_pct": 23.1
   },
   {
    "id": "p1xDJefjEJc",
@@ -177,7 +199,7 @@
    "estado": "ok",
    "perdida_s3": 0.0,
    "alerta_s3": false,
-   "final_pct": 52.4
+   "final_pct": 47.8
   },
   {
    "id": "5dWQzgo1rAY",
@@ -272,9 +294,9 @@
    "duracion_s": 248,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 2.8,
+   "perdida_s3": 2.3,
    "alerta_s3": false,
-   "final_pct": 20.0
+   "final_pct": 16.7
   },
   {
    "id": "D1igwaHtoAk",
@@ -343,15 +365,15 @@
    "final_pct": 30.0
   },
   {
-   "id": "gYSAgRt-P18",
-   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
-   "publicado": "2026-12-19",
-   "duracion_s": 21,
+   "id": "ssgT3U5ML7A",
+   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
+   "publicado": "2026-12-21",
+   "duracion_s": 248,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -29.8,
+   "perdida_s3": 2.3,
    "alerta_s3": false,
-   "final_pct": 38.6
+   "final_pct": 16.7
   },
   {
    "id": "ozZGQwS7z14",
@@ -395,12 +417,15 @@
    "final_pct": 61.5
   },
   {
-   "id": "ozZGQwS7z14",
-   "titulo": "Krakatoa minuto a minuto: el ruido más fuerte de la historia",
-   "publicado": "2026-12-19",
-   "duracion_s": 159,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "id": "NZZUHf_2-FM",
+   "titulo": "21:09 a 23:30: así desapareció Armero #Shorts",
+   "publicado": "2026-12-18",
+   "duracion_s": 44,
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -13.6,
+   "alerta_s3": false,
+   "final_pct": 20.6
   },
   {
    "id": "aC-XyNB__tI",
@@ -609,9 +634,9 @@
    "duracion_s": 218,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 8.3,
+   "perdida_s3": 7.7,
    "alerta_s3": false,
-   "final_pct": 8.3
+   "final_pct": 7.7
   }
  ]
 }

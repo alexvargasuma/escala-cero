@@ -1,0 +1,35 @@
+name: Control de voz
+# Mide la voz en caché de uno o varios vídeos: texto de más, instrucción leída y cambios de timbre. No gasta cuota de Gemini.
+on:
+  workflow_dispatch:
+    inputs:
+      videos: {description: "Lista JSON de carpetas de videos/", default: '["tsunami-indico-2004"]'}
+      opciones: {description: "Vacío o --referencia", required: false, default: ""}
+permissions:
+  contents: read
+jobs:
+  control:
+    strategy:
+      fail-fast: false
+      matrix:
+        video: ${{ fromJSON(inputs.videos) }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: (sudo apt-get update || sudo apt-get update) >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - run: |
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -q numpy requests faster-whisper==1.1.1 librosa scipy webrtcvad-wheels "setuptools<81"
+          pip install -q --no-deps resemblyzer
+      - uses: actions/cache/restore@v4
+        with:
+          path: .voices/gemini/*.wav
+          key: voz-todos-${{ github.run_id }}
+          restore-keys: voz-todos-
+      - env:
+          VIDEO: ${{ matrix.video }}
+          OPCIONES: ${{ inputs.opciones }}
+        run: python pipeline/voz_control.py "videos/$VIDEO/video.json" $OPCIONES

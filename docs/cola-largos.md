@@ -11,3 +11,5 @@
 4. Entrada `pendiente` en `cola.json` y push a main. Las imágenes y la voz se generan solas; se produce y programa ≤4 días antes.
 
 **Cuota de voz.** `voz_bloques.py` pide 3 escenas por llamada y corta el audio por el silencio entre escenas: unas 8 llamadas por vídeo en vez de 23. Si el corte no es seguro, esas escenas se generan una a una. `GEMINI_BLOQUES=0` lo desactiva. Nunca se usa otra voz.
+
+**Paso fijo (29-dic): contrastar cifras.** Antes de encolar, contrastar cada cifra, fecha y nombre del guion, los títulos de Shorts y las miniaturas con al menos dos fuentes abiertas (Wikipedia + otra: museo, enciclopedia, USGS). Si difieren, rango o «según la fuente»; si no hay fuente, quitar la cifra. Prohibido en títulos: superlativos sin fuente y atribuir la cifra total de víctimas a un grupo (p. ej. «230.000 fueron a mirar»). Anotar las fuentes en docs/mejoras.md.

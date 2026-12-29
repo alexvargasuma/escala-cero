@@ -1,7 +1,7 @@
 {
  "id": "yungay-1970",
  "title": "Una ciudad sepultada en 3 minutos: la avalancha más mortal de la historia (Yungay, 1970)",
- "description": "31 de mayo de 1970, 15:23. Un terremoto rompe la cima del Huascarán, la montaña más alta de Perú, y una avalancha de hielo, roca y barro entierra la ciudad de Yungay. Se salvan unas 400 personas: las que subieron al cementerio y los niños que estaban en el circo. Dos escaladores habían avisado ocho años antes.\n\n{chapters}\n\nFuentes: El Peruano, El Comercio, USGS, Wikipedia. Las cifras de víctimas de Yungay varían según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "description": "31 de mayo de 1970, 15:23. Un terremoto rompe la cima del Huascarán, la montaña más alta de Perú, y una avalancha de hielo, roca y barro entierra la ciudad de Yungay. Se salvan unas 400 personas: las que subieron al cementerio y los niños que estaban en el circo. Según algunos relatos, dos escaladores habían avisado ocho años antes.\n\n{chapters}\n\nFuentes: El Peruano, El Comercio, USGS, Wikipedia. Las cifras de víctimas y el volumen de la avalancha varían según la fuente (Wikipedia en español e inglés).\nNarración e ilustraciones generadas con inteligencia artificial.",
  "tags": [
   "Yungay 1970",
   "Huascarán",
@@ -87,7 +87,7 @@
    ]
   },
   {
-   "narration": "Ese mismo año, dos escaladores estadounidenses estudian el Huascarán. Ven una pared de roca que puede caer en cualquier momento. Avisan de que Yungay está en peligro, y un periódico lo publica.",
+   "narration": "Según algunos relatos, ese mismo año dos escaladores estadounidenses estudian el Huascarán. Ven una pared de roca que puede caer en cualquier momento. Avisan de que Yungay está en peligro, y un periódico lo publica.",
    "prompt": "Two mountaineers with ice axes on a glacier studying a cracked rock wall through binoculars, back view",
    "chapter": "El aviso",
    "sfx": [
@@ -171,7 +171,7 @@
    "shake": 3
   },
   {
-   "narration": "Cerca de la cima del Huascarán se ha soltado un bloque de hielo y roca de unos 800 metros de ancho. Cae sobre un glaciar, un río de hielo, y baja a toda velocidad.",
+   "narration": "Cerca de la cima del Huascarán se ha soltado un bloque de hielo y roca de casi un kilómetro de ancho. Cae sobre un glaciar, un río de hielo, y baja a toda velocidad.",
    "prompt": "Colossal slab of ice and granite detaching from a mountain summit, blue fracture line, falling fragments",
    "chapter": "La avalancha",
    "sfx": [
@@ -191,7 +191,7 @@
    ]
   },
   {
-   "narration": "Mientras baja, la masa recoge nieve, barro y piedras, y no para de crecer. Llega a tener unos 80 millones de metros cúbicos. Con eso se llenarían más de 30.000 piscinas olímpicas.",
+   "narration": "Mientras baja, la masa recoge nieve, barro y piedras, y no para de crecer. Llega a tener entre 40 y 80 millones de metros cúbicos, según la fuente. Con eso se llenarían entre 16.000 y 32.000 piscinas olímpicas.",
    "prompt": "Churning brown torrent of mud and boulders filling a deep gorge, swallowing trees, dust plume above",
    "sfx": [
     "rumble",
@@ -343,7 +343,7 @@
    ]
   },
   {
-   "narration": "En Yungay y sus alrededores mueren cerca de 20.000 personas. Entre el terremoto y la avalancha hay unos 70.000 muertos en toda la región. Es el peor desastre natural de la historia de Perú.",
+   "narration": "En Yungay y sus alrededores mueren más de 20.000 personas. Entre el terremoto y la avalancha hay unos 70.000 muertos en toda la región. Es el peor desastre natural de la historia de Perú.",
    "prompt": "Hundreds of candles and simple wooden crosses across a wide field at dusk, mountains in shadow",
    "sfx": [
     "wind"
@@ -442,7 +442,7 @@
     4,
     6
    ],
-   "title": "Avisaron de la avalancha más mortal de la historia 8 años antes y nadie los creyó #Shorts",
+   "title": "Según algunos relatos, avisaron de la avalancha más mortal 8 años antes y nadie los creyó #Shorts",
    "gancho": "Avisaron 8 años antes. Nadie los creyó",
    "publish_offset_hours": 43,
    "description": "En 1962 dos escaladores advirtieron del peligro del Huascarán."

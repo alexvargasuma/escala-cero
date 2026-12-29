@@ -242,7 +242,7 @@
   },
   {
    "narration": "Los que siguen vivos pasan unos tres días atrapados dentro, a oscuras y casi sin aire. Abren un agujero para respirar. Después cavan un túnel hasta la superficie.",
-   "prompt": "Cross-section of a plane cabin packed with snow, narrow tunnel rising to a small circle of daylight",
+   "prompt": "Pitch dark cramped plane cabin buried in snow up to the ceiling, huddled silhouettes, one thin shaft of light from a small hole above",
    "sfx": [
     "wind",
     "crackle"
@@ -255,7 +255,8 @@
      "at": 1,
      "dur": 2.8
     }
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "Los supervivientes entienden que nadie va a venir. Si quieren vivir, alguien tiene que salir andando. Con el material aislante del avión cosen un saco de dormir para soportar el frío.",
@@ -316,10 +317,11 @@
   },
   {
    "narration": "Parrado escribe: «Vengo de un avión que cayó en las montañas. Hace diez días que estamos caminando». El arriero lee la nota y cabalga durante horas para avisar a la policía.",
-   "prompt": "Crumpled handwritten note wrapped around a stone held in a rough hand, blurred river and horse behind",
+   "prompt": "Small folded blank scrap of paper tied with string around a river stone, resting on a weathered open palm, blurred river and horse behind",
    "sfx": [
     "whoosh"
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "El 22 de diciembre, los helicópteros llegan por fin al avión. Al día siguiente sacan a los últimos. De las 45 personas que subieron al vuelo, 16 vuelven a casa.",

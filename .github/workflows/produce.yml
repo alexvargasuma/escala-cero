@@ -26,6 +26,10 @@ on:
         description: "Opcional: id de un vídeo ya subido que este sustituye (se borra tras subir el nuevo; no se re-suben Shorts)"
         required: false
         default: ""
+      rehacer_shorts:
+        description: "Con «reemplaza»: cambia también los MP4 de sus Shorts que aún no se han subido"
+        type: boolean
+        default: false
       publish_at:
         description: "Programar publicación (UTC, ej. 2026-12-14T17:00:00Z). Vacío = queda privado"
         required: false
@@ -57,6 +61,8 @@ jobs:
         run: |
           pip install --index-url https://download.pytorch.org/whl/cpu torch
           pip install transformers pillow numpy opencv-python-headless piper-tts kokoro-onnx soundfile edge-tts skia-python faster-whisper==1.1.1 requests
+          pip install -q librosa scipy webrtcvad-wheels "setuptools<81"
+          pip install -q --no-deps resemblyzer
       - name: Recuperar imágenes ya generadas (no gastan cuota de Cloudflare)
         uses: actions/cache/restore@v4
         with:
@@ -108,6 +114,7 @@ jobs:
           UPLOAD: ${{ inputs.upload }}
           PUBLISH_AT: ${{ inputs.publish_at }}
           REEMPLAZA: ${{ inputs.reemplaza }}
+          REHACER_SHORTS: ${{ inputs.rehacer_shorts }}
         run: |
           args=""
           if [ "$UPLOAD" = "true" ]; then args="--upload"; fi
@@ -118,6 +125,7 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
+          REHACER_SHORTS: ${{ inputs.rehacer_shorts }}
         run: |
           git config user.name "escala-cero-bot"
           git config user.email "bot@users.noreply.github.com"

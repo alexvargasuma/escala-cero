@@ -21,7 +21,7 @@ import numpy as np
 import voz_limpia
 
 REFERENCIA = Path(__file__).with_name("voz_referencia.json")
-PARECIDO_MIN = float(os.environ.get("VOZ_PARECIDO_MIN", "0.80"))
+PARECIDO_MIN = float(os.environ.get("VOZ_PARECIDO_MIN", "0.87"))  # medido el 29-dic en 5 vídeos: siempre entre 0,905 y 0,967
 _enc = None
 
 

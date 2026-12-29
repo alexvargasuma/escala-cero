@@ -13,3 +13,7 @@
 **Cuota de voz.** `voz_bloques.py` pide 3 escenas por llamada y corta el audio por el silencio entre escenas: unas 8 llamadas por vídeo en vez de 23. Si el corte no es seguro, esas escenas se generan una a una. `GEMINI_BLOQUES=0` lo desactiva. Nunca se usa otra voz.
 
 **Paso fijo (29-dic): contrastar cifras.** Antes de encolar, contrastar cada cifra, fecha y nombre del guion, los títulos de Shorts y las miniaturas con al menos dos fuentes abiertas (Wikipedia + otra: museo, enciclopedia, USGS). Si difieren, rango o «según la fuente»; si no hay fuente, quitar la cifra. Prohibido en títulos: superlativos sin fuente y atribuir la cifra total de víctimas a un grupo (p. ej. «230.000 fueron a mirar»). Anotar las fuentes en docs/mejoras.md.
+
+**Control de voz (29-dic).** Antes de montar, `voz_control.py` escucha cada escena. Si sobra algo (frase leída dos veces, instrucción de estilo en alto) lo recorta sin gastar cuota; si falta guion o la voz no es la de siempre, repite la escena, y si sigue mal el vídeo no se sube. Nació porque andes-1972 y ano-536 se subieron con esos fallos y la revisión de Gemini es solo informativa. Medir a mano: workflow «Control de voz».
+
+**Rehacer un vídeo ya subido y aún sin publicar.** Workflow «Producir vídeo» con `upload`, `reemplaza` (id anterior), `publish_at` y `rehacer_shorts` (cambia los MP4 de los Shorts pendientes). Para cambiar la imagen de una escena no basta con otro `prompt` (la caché va por número de escena): añadir `"version": "b"`.

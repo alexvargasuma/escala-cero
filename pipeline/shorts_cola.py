@@ -9,6 +9,7 @@ cuesta 1.600) y programa cada Short en el siguiente hueco libre de un calendario
 Estado en datos/shorts_cola.json. Los MP4 viven como assets de la release `shorts-cola` hasta que se suben.
 """
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -65,6 +66,10 @@ def encolar(carpeta):
     for sh in m["shorts"]:
         iid = sh["archivo"].removesuffix(".mp4")
         if iid in ya:
+            viejo = next(i for i in est["items"] if i["id"] == iid)
+            if os.environ.get("REHACER_SHORTS") == "true" and viejo["estado"] == "pendiente":  # vídeo rehecho: cambia el MP4, no el título ni el turno
+                _gh("release", "upload", RELEASE, str(carpeta / sh["archivo"]), "--clobber")
+                print(f"rehecho {iid}")
             continue
         _gh("release", "upload", RELEASE, str(carpeta / sh["archivo"]), "--clobber")
         est["items"].append({"id": iid, "video": m["video"], "asset": sh["archivo"], "titulo": sh["titulo"],

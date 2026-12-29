@@ -28,7 +28,7 @@ def _solo_imagenes(meta, scenes, style, out) -> None:
     for i, s in enumerate(scenes, 1):
         if s.get("draw"):
             continue
-        dst = out / f"scene_{i:02d}.jpg"
+        dst = out / f"scene_{i:02d}{s.get('version', '')}.jpg"
         if not dst.exists():
             pendientes.append((f"{s['prompt']}. {style}", dst, f"escena {i}"))
     (out / "thumbs").mkdir(parents=True, exist_ok=True)
@@ -139,15 +139,15 @@ def main(force_classic: bool = False) -> None:
         try:
             if s.get("draw"):  # ilustración dibujada por código: dato exacto y sin cuota
                 import infografias
-                img = infografias.DIBUJOS[s["draw"]](out / f"scene_{i:02d}.jpg")
+                img = infografias.DIBUJOS[s["draw"]](out / f"scene_{i:02d}{s.get('version', '')}.jpg")
             else:
-                img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}.jpg")
+                img = images.generate(f"{s['prompt']}. {style}", out / f"scene_{i:02d}{s.get('version', '')}.jpg")
         except images.QuotaError:
             fb = out / f"fallback_{i:02d}.jpg"
             if not fb.exists():
                 raise
             print(f"AVISO: sin cuota de Cloudflare; escena {i} usa la imagen de la producción anterior")
-            img = out / f"scene_{i:02d}.jpg"
+            img = out / f"scene_{i:02d}{s.get('version', '')}.jpg"
             img.write_bytes(fb.read_bytes())
         clip = out / "clips" / f"clip_{i:02d}.mp4"
         if use_new:
@@ -264,7 +264,7 @@ def main(force_classic: bool = False) -> None:
             upload.delete_video(reemplaza)
             print(f"vídeo anterior {reemplaza} borrado; lo sustituye {vid}")
         (out / "largo_id.txt").write_text(vid)
-        if reemplaza:
+        if reemplaza and os.environ.get("REHACER_SHORTS") != "true":
             (cola_dir / "manifest.json").unlink(missing_ok=True)  # rehacer solo el largo: no se vuelven a encolar Shorts
         for k in keys:
             registry[k] = {"video": meta["id"]}

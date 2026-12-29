@@ -215,16 +215,46 @@ def _gemini_fit(wav: Path, text: str) -> Path:
 
 
 
+def _olvidar(text: str, cache: Path) -> None:
+    """Quita de la caché una escena mala (y sus derivados) para que se genere de nuevo."""
+    for k in (_key(text, False), _key(text, False, ""), _key(text, True)):
+        for f in cache.glob(f"{k}*"):
+            f.unlink()
+
+
+def _controlar(texts: list[str], cache: Path, solo: list[int] | None = None) -> list[int]:
+    """Pasa voz_control por las escenas y olvida las malas. Devuelve sus índices. Sin las librerías del control, avisa y no comprueba."""
+    if os.environ.get("VOZ_CONTROL") == "0":
+        return []
+    try:
+        import faster_whisper  # noqa: F401
+        import resemblyzer  # noqa: F401
+        import voz_control
+    except ImportError as e:
+        print(f"AVISO: control de voz no disponible ({e})")
+        return []
+    idx = [i for i in (range(len(texts)) if solo is None else solo) if _en_cache(texts[i], cache)]
+    malas = voz_control.revisar([_gemini_fit(_gemini_scene(texts[i], cache), texts[i]) for i in idx], [texts[i] for i in idx], GEMINI_STYLE)
+    for k in malas:
+        _olvidar(texts[idx[k]], cache)
+    return [idx[k] for k in malas]
+
+
 def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
     """Genera (y deja en caché) las escenas que falten. Devuelve (hechas hoy, total). Para sin error si se agota la cuota."""
     cache = _gemini_cache_dir(outdir)
-    antes = sum(_en_cache(t, cache) for t in texts)
+    faltaban = [i for i, t in enumerate(texts) if not _en_cache(t, cache)]
+    antes = len(texts) - len(faltaban)
     try:
         _gemini_bloques(texts, cache)
         for t in texts:
             _gemini_scene(t, cache)
     except GeminiQuota as e:
         print(f"Gemini: cuota diaria agotada ({e}); el resto, otro día")
+    if faltaban:  # las malas se borran aquí, con días de margen: se generan otra vez en la próxima pasada
+        malas = _controlar(texts, cache, faltaban)
+        if malas:
+            print(f"control de voz: escenas {[i + 1 for i in malas]} descartadas; se repetirán")
     ahora = sum(_en_cache(t, cache) for t in texts)
     print(f"voz en caché: {ahora} de {len(texts)} escenas")
     return ahora - antes, len(texts)
@@ -233,6 +263,19 @@ def pregenerate_gemini(texts: list[str], outdir: Path) -> tuple[int, int]:
 def _gemini(texts: list[str], outdir: Path) -> list[Path]:
     cache = _gemini_cache_dir(outdir)
     _gemini_bloques(texts, cache)
+    for t in texts:
+        _gemini_scene(t, cache)
+    if os.environ.get("GEMINI_SOLO_CACHE") != "1":  # el reciclaje de Shorts usa voces de vídeos ya publicados
+        malas = _controlar(texts, cache)
+        for _ in range(2):
+            if not malas:
+                break
+            print(f"control de voz: se repiten las escenas {[i + 1 for i in malas]}")
+            for i in malas:
+                _gemini_scene(texts[i], cache)
+            malas = _controlar(texts, cache, malas)
+        if malas:  # mejor retrasar el vídeo que publicarlo con la voz mal
+            raise RuntimeError(f"control de voz: siguen mal las escenas {[i + 1 for i in malas]}")
     outs = []
     for i, t in enumerate(texts, 1):
         wav = outdir / f"voice_{i:02d}.wav"

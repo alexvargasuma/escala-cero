@@ -39,6 +39,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow numpy faster-whisper==1.1.1 requests  # whisper: corta la voz generada por bloques
+      - name: Librerías del control de voz
+        run: |
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -q librosa scipy webrtcvad-wheels "setuptools<81"
+          pip install -q --no-deps resemblyzer
       - uses: actions/cache/restore@v4
         with:
           path: build/*/**/*.jpg

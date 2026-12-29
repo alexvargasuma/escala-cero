@@ -1,7 +1,7 @@
 {
  "id": "halifax-1917",
  "title": "La mayor explosión antes de la bomba atómica: 2.500 toneladas en un puerto (Halifax, 1917)",
- "description": "6 de diciembre de 1917, 9:04. Un carguero lleno de explosivos choca con otro barco en el puerto de Halifax, Canadá, y estalla en plena Primera Guerra Mundial. Murieron unas 1.780 personas y más de 9.000 resultaron heridas. Un telegrafista dio la vida por avisar a los trenes.\n\n{chapters}\n\nFuentes: Maritime Museum of the Atlantic, Canadian Encyclopedia, Parks Canada, Wikipedia. Las cifras varían ligeramente según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "description": "6 de diciembre de 1917, 9:04. Un carguero lleno de explosivos choca con otro barco en el puerto de Halifax, Canadá, y estalla en plena Primera Guerra Mundial. Murieron entre 1.780 y 1.900 personas y unas 9.000 resultaron heridas. Un telegrafista murió tras intentar avisar a los trenes.\n\n{chapters}\n\nFuentes: Maritime Museum of the Atlantic, Canadian Encyclopedia, Parks Canada, Wikipedia. Las cifras de víctimas varían según la fuente; no está claro que el aviso del telegrafista detuviera el tren.\nNarración e ilustraciones generadas con inteligencia artificial.",
  "tags": [
   "Halifax 1917",
   "explosión de Halifax",
@@ -25,7 +25,7 @@
    ]
   },
   {
-   "narration": "Esta es la historia real de la explosión de Halifax, en Canadá. Ocurrió el 6 de diciembre de 1917, en plena Primera Guerra Mundial, y se llevó por delante a casi 2.000 personas.",
+   "narration": "Esta es la historia real de la explosión de Halifax, en Canadá. Ocurrió el 6 de diciembre de 1917, en plena Primera Guerra Mundial, y se llevó por delante a unas 1.800 personas.",
    "prompt": "Snowy winter harbor town of Halifax with wooden houses, church spires and warships at anchor, calm morning",
    "sfx": [
     "wind"
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "narration": "Ese día de diciembre, otro barco, el Imo, un vapor noruego, salía del puerto hacia Nueva York. Iba a recoger ayuda para los civiles de Bélgica. Iba con prisa y vacío de carga.",
+   "narration": "Ese día de diciembre, otro barco, el Imo, un vapor noruego, salía del puerto hacia Nueva York. Iba a recoger ayuda para los civiles de Bélgica. Iba vacío, sin carga.",
    "prompt": "Large steamship with tall black funnel leaving a harbor early in the morning, white wake behind it",
    "sfx": [
     "water"
@@ -69,14 +69,14 @@
    ]
   },
   {
-   "narration": "El capitán y los marineros del Mont-Blanc sabían muy bien lo que llevaban. Subieron a los botes salvavidas y remaron hacia la orilla gritando que el barco iba a explotar. Pero casi nadie los entendió.",
+   "narration": "El capitán y los marineros del Mont-Blanc sabían muy bien lo que llevaban. Subieron a los botes salvavidas y remaron hacia la orilla gritando que el barco iba a explotar. Pero casi nadie en tierra se enteró.",
    "prompt": "Sailors in lifeboats rowing away from a burning ship, shouting with hands cupped, shore ahead",
    "sfx": [
     "water"
    ]
   },
   {
-   "narration": "En Halifax, la gente se acercó a mirar el humo. Los niños salieron del colegio, los trabajadores pararon y muchos vecinos se asomaron a las ventanas. Nadie imaginaba que estaban mirando una bomba gigante.",
+   "narration": "En Halifax, la gente se acercó a mirar el humo. Los trabajadores pararon, y muchos vecinos se asomaron a las ventanas. Nadie imaginaba que estaban mirando una bomba gigante.",
    "prompt": "Crowd of townspeople and children at windows and on the pier watching a burning ship with curiosity",
    "sfx": [
     "wind"
@@ -98,14 +98,14 @@
    ]
   },
   {
-   "narration": "Su mensaje decía que un barco cargado de explosivos ardía en el puerto y que se alejaran de allí. Un tren de pasajeros con unas 300 personas recibió el aviso y se detuvo a tiempo, a las afueras de Halifax.",
+   "narration": "Su mensaje decía que un barco cargado de explosivos ardía en el puerto y que se alejaran de allí. Un tren con unas 300 personas se detuvo a las afueras de Halifax. Según la historia más contada, fue gracias a su aviso, aunque hoy se duda.",
    "prompt": "Passenger train stopping on a snowy track outside the city, a conductor reading a telegram, passengers at windows",
    "sfx": [
     "train"
    ]
   },
   {
-   "narration": "A las 9:04 de la mañana, el Mont-Blanc explotó. Una columna de fuego y humo subió varios kilómetros. La onda de choque salió en todas direcciones, y aplastó la ciudad en un instante.",
+   "narration": "A las 9:04 de la mañana, el Mont-Blanc explotó. Una columna de fuego y humo subió más de tres kilómetros. La onda de choque salió en todas direcciones, y aplastó la ciudad en un instante.",
    "prompt": "Enormous fireball and white shockwave rising from a harbor, a column of smoke and debris climbing into the sky",
    "chapter": "La explosión",
    "sfx": [
@@ -121,14 +121,14 @@
    ]
   },
   {
-   "narration": "Una pieza del ancla del Mont-Blanc, que pesaba más de 500 kilos, salió despedida y cayó a unos 3 kilómetros de distancia. Un trozo del cañón del barco aterrizó a más de 5 kilómetros.",
+   "narration": "Una pieza enorme del ancla del Mont-Blanc salió despedida y cayó a varios kilómetros de distancia. También salieron volando trozos del casco y de un cañón del barco.",
    "prompt": "Giant steel anchor shaft flying through the sky above a harbor, falling toward a distant hillside",
    "sfx": [
     "whoosh"
    ]
   },
   {
-   "narration": "Después de la explosión, el mar se retiró del puerto y volvió como una ola de unos 18 metros. Arrastró lo que quedaba en la orilla y a cientos de personas. Era un pequeño tsunami provocado por la explosión.",
+   "narration": "Después de la explosión, el agua del puerto se retiró y volvió como una ola de hasta 18 metros. Arrastró lo que quedaba en la orilla y a muchas personas. Era un pequeño tsunami provocado por la explosión.",
    "prompt": "Harbor waterfront hit by a towering wave, wooden docks and fishing boats swept inland, people running uphill",
    "chapter": "La ola",
    "sfx": [
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "narration": "Al final se contaron unos 1.780 muertos y unos 9.000 heridos. Cerca de 600 personas sufrieron daños graves en los ojos por los cristales rotos. Y más de 6.000 se quedaron sin casa en pleno invierno.",
+   "narration": "Al final se contaron entre 1.780 y 1.900 muertos, según la fuente, y unos 9.000 heridos. Más de 250 personas perdieron un ojo por los cristales rotos. Y unas 6.000 se quedaron sin casa en pleno invierno.",
    "prompt": "Long rows of simple wooden coffins in a snowy hall, a nurse bandaging a patient's eyes, solemn mood",
    "chapter": "El balance",
    "sfx": [
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "narration": "Cada diciembre, Halifax envía un gran árbol de Navidad a Boston, en agradecimiento por la ayuda que recibió. En el próximo vídeo, otro desastre en el que una decisión de unos pocos minutos lo cambió todo.",
+   "narration": "Desde 1918, cada diciembre, Halifax envía un gran árbol de Navidad a Boston, en agradecimiento por la ayuda que recibió. En el próximo vídeo, otro desastre en el que una decisión de unos pocos minutos lo cambió todo.",
    "prompt": "Huge decorated Christmas tree being lifted in a snowy city square at dusk with a crowd watching, warm lights",
    "sfx": [
     "wind"
@@ -181,15 +181,15 @@
   },
   {
    "prompt": "Shockwave flattening a hillside town",
-   "text": "1.780 muertos"
+   "text": "Unos 1.800 muertos"
   },
   {
    "prompt": "Telegraph operator at his key as a clock shows 9:04",
    "text": "Vince Coleman"
   },
   {
-   "prompt": "Anchor shaft flying through the sky",
-   "text": "5 km"
+   "prompt": "Anchor shaft flying through the sky above a harbor",
+   "text": "Un ancla voló kilómetros"
   },
   {
    "prompt": "Crowd watching a burning ship from windows",
@@ -222,8 +222,8 @@
     13,
     15
    ],
-   "title": "La mayor explosión provocada por el hombre antes de la bomba atómica: Halifax, 1917 #Shorts",
-   "gancho": "Un barco explotó. Antes de la bomba atómica, la mayor",
+   "title": "La mayor explosión provocada por el hombre hasta entonces: Halifax, 1917 #Shorts",
+   "gancho": "Un barco explotó. La mayor explosión hasta entonces",
    "publish_offset_hours": 19,
    "description": "Halifax, Canadá, 6 de diciembre de 1917."
   },
@@ -232,8 +232,8 @@
     11,
     12
    ],
-   "title": "Un telegrafista se quedó a avisar y salvó a 300 personas antes de la mayor explosión de su época #Shorts",
-   "gancho": "Se quedó a avisar. Murió, y 300 se salvaron",
+   "title": "Un telegrafista avisó a los trenes antes de la mayor explosión de su época y murió #Shorts",
+   "gancho": "Avisó a los trenes. No salió con vida",
    "publish_offset_hours": 26,
    "description": "Vince Coleman, telegrafista de Halifax."
   },
@@ -252,8 +252,8 @@
     16,
     17
    ],
-   "title": "Una ola de 18 metros tras la mayor explosión antes de la era atómica #Shorts",
-   "gancho": "Tras la explosión llegó una ola de 18 metros",
+   "title": "Una ola de hasta 18 metros tras la mayor explosión de su época #Shorts",
+   "gancho": "Tras la explosión llegó una ola de hasta 18 metros",
    "publish_offset_hours": 50,
    "description": "La ola de Halifax, 1917."
   }

@@ -1,7 +1,7 @@
 {
  "id": "tangshan-1976",
  "title": "El terremoto más mortal del siglo XX: 23 segundos que destruyeron una ciudad (Tangshan, 1976)",
- "description": "28 de julio de 1976, 3:42 de la madrugada. Un terremoto de magnitud 7,6 destruye Tangshan, una ciudad china de un millón de habitantes, en 23 segundos. Murieron más de 240.000 personas, casi nadie fue avisado y China rechazó la ayuda internacional.\n\n{chapters}\n\nFuentes: USGS, Wikipedia, History.com, Enciclopedia Británica. Las cifras de víctimas de Tangshan varían según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "description": "28 de julio de 1976, 3:42 de la madrugada. Un terremoto de magnitud entre 7,6 y 7,8 destruye Tangshan, una ciudad china de un millón de habitantes, en 23 segundos. Murieron más de 240.000 personas, casi nadie fue avisado y China rechazó la ayuda internacional.\n\n{chapters}\n\nFuentes: Wikipedia, History.com, EBSCO Research Starters. La magnitud (7,6-7,8) y las víctimas (cifra oficial: unas 242.000) varían según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
  "tags": [
   "Tangshan 1976",
   "terremoto de Tangshan",
@@ -25,7 +25,7 @@
    ]
   },
   {
-   "narration": "Esta es la historia real de Tangshan, una ciudad industrial del norte de China. El 28 de julio de 1976 sufrió un terremoto de magnitud 7,6, y casi nadie fue avisado a tiempo.",
+   "narration": "Esta es la historia real de Tangshan, una ciudad industrial del norte de China. El 28 de julio de 1976 sufrió un terremoto de magnitud entre 7,6 y 7,8 según la fuente, y casi nadie fue avisado a tiempo.",
    "prompt": "Aerial view of an industrial Chinese city at dusk with coal mines, chimneys and rows of low brick houses",
    "sfx": [
     "wind"
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "narration": "Sin embargo, la naturaleza había dado señales. Durante semanas, el agua de los pozos subió y bajó sin explicación. En algunos pozos burbujeaba, y los vecinos notaron que olía raro.",
+   "narration": "Sin embargo, la naturaleza había dado señales. Durante semanas, el agua de los pozos subió y bajó sin explicación. Los vecinos no entendían qué le pasaba al agua.",
    "prompt": "Village well with water bubbling and rising, peasants leaning over it puzzled",
    "chapter": "Las señales",
    "sfx": [
@@ -55,21 +55,21 @@
    ]
   },
   {
-   "narration": "Los animales también se comportaban de forma extraña. Las gallinas se negaban a entrar en el gallinero, y las ratas salían en grupo de sus madrigueras a plena luz del día.",
+   "narration": "Los animales también se comportaban de forma extraña. Las gallinas se negaban a comer, y las ratas corrían en grupo, asustadas, a plena luz del día.",
    "prompt": "Chickens refusing to enter a coop and rats streaming across a dirt road, anxious dog barking",
    "sfx": [
     "wind"
    ]
   },
   {
-   "narration": "La noche del terremoto, varias personas vieron luces blancas y azules en el cielo, y oyeron un zumbido grave que venía de la tierra. Pocos le dieron importancia. Era verano y hacía mucho calor.",
+   "narration": "La noche del terremoto, varias personas vieron destellos de colores en el cielo, y oyeron un zumbido grave que venía de la tierra. Pocos le dieron importancia. Era verano y hacía mucho calor.",
    "prompt": "Night sky over a city with strange bluish-white glowing streaks above rooftops, a man looking up from a courtyard",
    "sfx": [
     "rumble"
    ]
   },
   {
-   "narration": "Los científicos chinos sí habían detectado anomalías, pero no tenían datos suficientes para decir cuándo ni dónde ocurriría. Ninguna alarma llegó a la población de Tangshan.",
+   "narration": "Los científicos chinos vigilaban señales como estas, pero no sabían predecir cuándo ni dónde ocurriría un terremoto. Ninguna alarma llegó a la población de Tangshan.",
    "prompt": "Scientists in an office around a seismograph paper drum with wavering lines, maps pinned to the wall",
    "sfx": [
     "wind"
@@ -100,7 +100,7 @@
    ]
   },
   {
-   "narration": "Bajo tierra, unos 10.000 mineros hacían el turno de noche. Pensaron que se hundía la mina. Casi todos lograron salir con vida, porque los túneles resistieron mejor que los edificios de la superficie.",
+   "narration": "Bajo tierra, unos 10.000 mineros hacían el turno de noche. Pensaron que se hundía la mina. Los túneles resistieron mejor que los edificios de la superficie, y casi todos los mineros lograron salir con vida.",
    "prompt": "Miners with helmet lamps climbing a vertical shaft ladder in a dark tunnel with dust falling",
    "chapter": "Los supervivientes",
    "sfx": [
@@ -122,7 +122,7 @@
    ]
   },
   {
-   "narration": "El gobierno envió soldados, y llegaron más de 100.000 en pocos días. Pero China hizo algo muy poco habitual: rechazó la ayuda internacional. Dijo que el país se bastaba solo, y los equipos extranjeros no entraron.",
+   "narration": "El gobierno envió a unos 100.000 soldados, y muchos llegaron a pie. Pero China hizo algo muy poco habitual: rechazó la ayuda internacional. Varios países ofrecieron tiendas, medicinas y maquinaria, pero China no las aceptó.",
    "prompt": "Long column of soldiers with shovels marching along a ruined road, a diplomat's envelope being pushed back across a table",
    "chapter": "La ayuda",
    "sfx": [
@@ -130,7 +130,7 @@
    ]
   },
   {
-   "narration": "Al caer la tarde, el 28 de julio, ocurrió algo aún peor. Una réplica de magnitud 7,1 sacudió la zona. Una réplica es un temblor que llega después del principal y que hunde lo que había quedado en pie.",
+   "narration": "Al caer la tarde, el 28 de julio, ocurrió algo aún peor. Una nueva sacudida, de magnitud superior a 7, golpeó la zona. Llegó después de la principal y hundió lo que había quedado en pie.",
    "prompt": "Dusk scene of a shaken ruined city with half-standing walls collapsing again, rescuers running away",
    "chapter": "La réplica",
    "sfx": [
@@ -139,21 +139,21 @@
    ]
   },
   {
-   "narration": "La réplica mató a más personas y derribó los hospitales de campaña improvisados. Muchos de los heridos que esperaban ayuda murieron bajo nuevos derrumbes, o por falta de agua y medicinas.",
+   "narration": "La nueva sacudida derrumbó muros dañados y asustó a rescatadores y heridos. Costaba llegar hasta las víctimas, porque las carreteras y las vías del tren estaban destruidas.",
    "prompt": "Improvised field hospital tents collapsing amid dust, nurses carrying a stretcher across rubble",
    "sfx": [
     "crumble"
    ]
   },
   {
-   "narration": "Durante días, enormes trenes de heridos salieron de Tangshan hacia hospitales de otras provincias. Unos 160.000 personas con heridas graves fueron evacuadas, a veces en vagones de carga.",
+   "narration": "En total, unas 160.000 personas resultaron gravemente heridas. Al día siguiente, aviones y helicópteros lanzaron comida y medicinas sobre la ciudad, porque no se podía llegar por tierra.",
    "prompt": "Freight train cars crowded with wounded people on stretchers at a railway station, nurses on the platform",
    "sfx": [
     "train"
    ]
   },
   {
-   "narration": "Las cifras oficiales hablan de más de 240.000 muertos. Algunos investigadores creen que pudieron ser muchos más, aunque la cifra real nunca se ha confirmado. Fue el terremoto más mortal del siglo veinte.",
+   "narration": "La cifra oficial habla de unos 242.000 muertos. Algunos historiadores creen que pudieron ser bastantes más, y la cifra real nunca se ha confirmado. Fue el terremoto más mortal del siglo veinte.",
    "prompt": "Endless rows of white cloths and wooden coffins on an open field, a lone figure standing in front",
    "chapter": "El balance",
    "sfx": [
@@ -161,14 +161,14 @@
    ]
   },
   {
-   "narration": "Casi ninguna familia de Tangshan salió intacta. Miles de niños quedaron huérfanos. Los adultos solos tuvieron que seguir adelante sin sus casas, sin sus trabajos y sin saber dónde estaban sus seres queridos.",
+   "narration": "Casi ninguna familia de Tangshan salió intacta. Muchos niños quedaron huérfanos. Los adultos solos tuvieron que seguir adelante sin sus casas, sin sus trabajos y sin saber dónde estaban sus seres queridos.",
    "prompt": "Group of orphaned children sitting in a tent camp with blankets, an elderly woman holding a child's hand",
    "sfx": [
     "wind"
    ]
   },
   {
-   "narration": "Con el tiempo, China levantó una ciudad nueva sobre las ruinas, esta vez con normas de construcción para resistir terremotos. Hoy Tangshan tiene un parque y un monumento con los nombres de las víctimas.",
+   "narration": "Con el tiempo, China levantó una ciudad nueva sobre las ruinas, esta vez con refuerzos para resistir mejor los terremotos. Hoy Tangshan tiene un parque y un monumento en memoria de las víctimas.",
    "prompt": "Modern reconstructed city with tall reinforced buildings and a memorial wall beside a quiet park at sunrise",
    "chapter": "Después",
    "sfx": [
@@ -213,12 +213,12 @@
    "text": "3:42 AM"
   },
   {
-   "prompt": "Freight train full of wounded",
-   "text": "160.000 heridos"
+   "prompt": "Soldiers marching on foot toward a flattened city",
+   "text": "100.000 soldados"
   },
   {
-   "prompt": "Aftershock ruining a field hospital",
-   "text": "La segunda ola"
+   "prompt": "New shock cracking a ruined street at dusk",
+   "text": "La segunda sacudida"
   },
   {
    "prompt": "A flattened city from above",
@@ -231,8 +231,8 @@
     9,
     11
    ],
-   "title": "El terremoto más mortal del siglo XX: 23 segundos y 240.000 muertos #Shorts",
-   "gancho": "Fueron 23 segundos. Murieron 240.000",
+   "title": "El terremoto más mortal del siglo XX: 23 segundos y unos 242.000 muertos #Shorts",
+   "gancho": "Fueron 23 segundos. Murieron unos 242.000",
    "publish_offset_hours": 19,
    "description": "Tangshan, China, 28 de julio de 1976."
   },
@@ -241,8 +241,8 @@
     5,
     7
    ],
-   "title": "Avisos ignorados: pozos burbujeantes y gallinas que no entraban antes del peor terremoto del siglo #Shorts",
-   "gancho": "El agua burbujeaba en los pozos. Nadie hizo caso",
+   "title": "Avisos ignorados: el agua de los pozos subía y bajaba antes del peor terremoto del siglo XX #Shorts",
+   "gancho": "El agua de los pozos subía y bajaba. Nadie lo entendió",
    "publish_offset_hours": 26,
    "description": "Las señales previas al terremoto de Tangshan."
   },
@@ -251,8 +251,8 @@
     12,
     13
    ],
-   "title": "10.000 mineros bajo tierra sobrevivieron al peor terremoto del siglo XX #Shorts",
-   "gancho": "10.000 mineros bajo tierra. Casi todos sobrevivieron",
+   "title": "10.000 mineros estaban bajo tierra durante el peor terremoto del siglo XX #Shorts",
+   "gancho": "10.000 mineros bajo tierra durante el terremoto",
    "publish_offset_hours": 43,
    "description": "El turno de noche en las minas de Tangshan."
   },
@@ -261,10 +261,10 @@
     15,
     17
    ],
-   "title": "China rechazó la ayuda internacional tras el peor terremoto del siglo #Shorts",
+   "title": "China rechazó la ayuda internacional tras el peor terremoto del siglo XX #Shorts",
    "gancho": "China dijo no a la ayuda del mundo",
    "publish_offset_hours": 50,
-   "description": "Tangshan 1976: ayuda y réplica."
+   "description": "Tangshan 1976: China no aceptó la ayuda de otros países."
   }
  ],
  "animation": {

@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-28T17:59:45Z",
- "largos_en_cola": 3,
+ "actualizado": "2026-12-29T10:04:47Z",
+ "largos_en_cola": 5,
  "proximos": [
   {
    "publicar": "2026-12-30 18:00",
@@ -16,12 +16,18 @@
    "publicar": "2027-01-02 18:00",
    "video": "yungay-1970",
    "estado": "pendiente"
+  },
+  {
+   "publicar": "2027-01-04 18:00",
+   "video": "tangshan-1976",
+   "estado": "pendiente"
+  },
+  {
+   "publicar": "2027-01-06 18:00",
+   "video": "halifax-1917",
+   "estado": "pendiente"
   }
  ],
- "huecos_sin_video": [
-  "2027-01-04 18:00",
-  "2027-01-06 18:00"
- ],
- "alerta": true,
- "accion": "PRIORIDAD: quedan 3 vídeos largos en cola (mínimo 4). Escribir hoy los guiones que falten para 2027-01-04 18:00, 2027-01-06 18:00 y encolarlos en cola.json (ver docs/cola-largos.md)."
+ "huecos_sin_video": [],
+ "alerta": false
 }

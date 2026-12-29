@@ -1,27 +1,27 @@
 {
- "dia": 14,
- "semana": 2,
- "shorts_publicados_desde_inicio": 38,
- "meta_acumulada_shorts": 42,
- "shorts_en_cola": 24,
- "shorts_programados": 4,
- "vistas_shorts_total": 5282,
- "media_vistas_short": 139.0,
- "mediana_vistas_short": 38,
- "suscriptores": 21,
+ "dia": 15,
+ "semana": 3,
+ "shorts_publicados_desde_inicio": 37,
+ "meta_acumulada_shorts": 70,
+ "shorts_en_cola": 20,
+ "shorts_programados": 6,
+ "vistas_shorts_total": 4702,
+ "media_vistas_short": 127.1,
+ "mediana_vistas_short": 31,
+ "suscriptores": 24,
  "meta_semana": {
-  "n": 2,
-  "hasta": "2026-12-28",
+  "n": 3,
+  "hasta": "2027-01-04",
   "shorts_publicados": 28,
-  "vistas_shorts_semana": 60000,
-  "media_vistas_short": 1500,
-  "suscriptores": 100
+  "vistas_shorts_semana": 250000,
+  "media_vistas_short": 5000,
+  "suscriptores": 350
  },
  "top_shorts": [
   {
    "id": "H3qi6jYpxZg",
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
-   "vistas": 857
+   "vistas": 1028
   },
   {
    "id": "xiNG50oAOAU",
@@ -29,25 +29,25 @@
    "vistas": 794
   },
   {
-   "id": "anG8iYi_62g",
-   "titulo": "Al amanecer, Armero ya no existía #Shorts",
-   "vistas": 784
-  },
-  {
    "id": "0S8IOXi6Y7k",
    "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
    "vistas": 726
   },
   {
-   "id": "gYSAgRt-P18",
-   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
-   "vistas": 583
+   "id": "JhzRBTeGJ9k",
+   "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
+   "vistas": 478
+  },
+  {
+   "id": "Dr8NXGb0OlA",
+   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
+   "vistas": 348
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 38,
-   "media": 139.0
+   "shorts": 37,
+   "media": 127.1
   }
  }
 }

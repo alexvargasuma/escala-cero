@@ -1683,6 +1683,166 @@
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
    "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_11-14",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_11-14.mp4",
+   "titulo": "La avalancha más mortal de la historia: 300 km/h y una ciudad entera debajo #Shorts",
+   "descripcion": "Yungay, Perú, 31 de mayo de 1970.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_15-17",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_15-17.mp4",
+   "titulo": "El peor alud de la historia enterró su ciudad: 92 se salvaron en el cementerio #Shorts",
+   "descripcion": "El geofísico Mateo Casaverde corrió a la colina del cementerio de Yungay.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_04-06",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_04-06.mp4",
+   "titulo": "Según algunos relatos, avisaron de la avalancha más mortal 8 años antes y nadie los creyó #Shorts",
+   "descripcion": "En 1962 dos escaladores advirtieron del peligro del Huascarán.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_19-21",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_19-21.mp4",
+   "titulo": "El peor desastre de Perú: 70.000 muertos y solo quedaron 4 palmeras #Shorts",
+   "descripcion": "Yungay quedó enterrada bajo unos 5 metros de barro.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_07-08",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_07-08.mp4",
+   "titulo": "Una entrada de circo salvó a 300 niños de la peor avalancha de la historia #Shorts",
+   "descripcion": "Yungay, 31 de mayo de 1970.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_09-10",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_09-10.mp4",
+   "titulo": "El terremoto duró 45 segundos. Lo peor venía de la montaña #Shorts",
+   "descripcion": "Terremoto de Áncash, magnitud 7,9.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": true,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_01-03",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_01-03.mp4",
+   "titulo": "De miles de vecinos, solo se salvaron unos 400 #Shorts",
+   "descripcion": "De miles de vecinos, solo se salvaron unos 400.\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": false,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "id": "yungay-1970_22-23",
+   "video": "yungay-1970",
+   "asset": "yungay-1970_22-23.mp4",
+   "titulo": "A Yungay la avisaron ocho años antes, y nadie quiso escuchar #Shorts",
+   "descripcion": "A Yungay la avisaron ocho años antes, y nadie quiso escuchar.\n\nUn desastre real, contado en menos de un minuto.",
+   "tags": [
+    "Yungay 1970",
+    "Huascarán",
+    "terremoto de Áncash",
+    "avalancha",
+    "Perú",
+    "desastres históricos",
+    "documental animado"
+   ],
+   "manual": false,
+   "voz": "Iapetus",
+   "no_antes": "2027-01-02T19:00:00Z",
+   "estado": "pendiente"
   }
  ]
 }

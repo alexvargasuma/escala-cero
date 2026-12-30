@@ -1,7 +1,23 @@
 {
- "actualizado": "2026-12-29T15:30:35.853623Z",
+ "actualizado": "2026-12-30T14:47:49.056998Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "rX7AtqJsgNg",
+   "titulo": "Anunciaron olas de 6 metros y el agua subió hasta 40 #Shorts",
+   "publicado": "2026-12-30",
+   "duracion_s": 23,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "bz-sd8l-02Q",
+   "titulo": "El muro antitsunamis más famoso de Japón medía 10 metros. La ola lo superó #Shorts",
+   "publicado": "2026-12-29",
+   "duracion_s": 24,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "7J9XA12u9O0",
    "titulo": "El terremoto más fuerte de la historia de Japón: 6 minutos y el país se movió 2,4 metros #Shorts",
@@ -55,16 +71,22 @@
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
    "publicado": "2026-12-27",
    "duracion_s": 26,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -37.6,
+   "alerta_s3": false,
+   "final_pct": 48.4
   },
   {
    "id": "PLuQUt0j9CI",
    "titulo": "El tsunami más mortal de la historia se detectó a tiempo y nadie avisó a 230.000 personas #Shorts",
    "publicado": "2026-12-27",
    "duracion_s": 28,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -36.4,
+   "alerta_s3": false,
+   "final_pct": 63.6
   },
   {
    "id": "ewC0vPZmQdA",
@@ -135,9 +157,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -169.1,
+   "perdida_s3": -165.1,
    "alerta_s3": false,
-   "final_pct": 181.5
+   "final_pct": 179.5
   },
   {
    "id": "7oddNTCzEBY",
@@ -149,6 +171,14 @@
    "perdida_s3": 0.0,
    "alerta_s3": false,
    "final_pct": 23.1
+  },
+  {
+   "id": "F4m0tSZKGrg",
+   "titulo": "La bahía de Boston se quedó marrón hasta el verano #Shorts",
+   "publicado": "2026-12-24",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
   },
   {
    "id": "p1xDJefjEJc",
@@ -208,9 +238,9 @@
    "duracion_s": 22,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 15.0,
-   "alerta_s3": true,
-   "final_pct": 15.0
+   "perdida_s3": 14.3,
+   "alerta_s3": false,
+   "final_pct": 19.1
   },
   {
    "id": "9GUUjAGruGs",
@@ -294,9 +324,9 @@
    "duracion_s": 248,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 2.3,
+   "perdida_s3": 2.2,
    "alerta_s3": false,
-   "final_pct": 16.7
+   "final_pct": 21.1
   },
   {
    "id": "D1igwaHtoAk",
@@ -310,15 +340,15 @@
    "final_pct": 31.2
   },
   {
-   "id": "XWMmTppX9eE",
-   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
-   "publicado": "2026-12-20",
-   "duracion_s": 34,
+   "id": "ssgT3U5ML7A",
+   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
+   "publicado": "2026-12-21",
+   "duracion_s": 248,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -25.0,
+   "perdida_s3": 2.2,
    "alerta_s3": false,
-   "final_pct": 25.0
+   "final_pct": 21.1
   },
   {
    "id": "0S8IOXi6Y7k",
@@ -365,15 +395,15 @@
    "final_pct": 30.0
   },
   {
-   "id": "ssgT3U5ML7A",
-   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
-   "publicado": "2026-12-21",
-   "duracion_s": 248,
+   "id": "gYSAgRt-P18",
+   "titulo": "Armero aparece en peligro: la ciudad está construida sobre el lodo de una avalancha de… #Shorts",
+   "publicado": "2026-12-19",
+   "duracion_s": 21,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 2.3,
+   "perdida_s3": -29.2,
    "alerta_s3": false,
-   "final_pct": 16.7
+   "final_pct": 38.4
   },
   {
    "id": "ozZGQwS7z14",

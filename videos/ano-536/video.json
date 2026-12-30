@@ -53,7 +53,7 @@
   },
   {
    "narration": "Marzo de 536, Constantinopla, la actual Estambul: el sol sale y casi no da luz. Sus habitantes levantan la vista y no entienden qué pasa. Nadie imagina que va a durar un año y medio.",
-   "prompt": "Byzantine city with great domes and sea walls under a dark dusty sky at noon, people pointing upward",
+   "prompt": "Sixth century late Roman city with stone sea walls, columns, aqueduct arches and red tile basilicas, no towers, no minarets, dark dusty sky at noon, people in tunics pointing upward",
    "chapter": "El sol se apaga",
    "sfx": [
     "wind"
@@ -66,7 +66,8 @@
      "at": 4,
      "dur": 2.8
     }
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "El historiador Procopio vive esos días y los deja por escrito. Cuenta que el sol brilla sin fuerza, como la luna, durante todo el año. Dice que se parece a un eclipse, pero no termina.",
@@ -149,10 +150,11 @@
   },
   {
    "narration": "En una región del norte de China, las crónicas cuentan que muere más de la mitad de la gente. Quizá exageran, pero describen un lugar desesperado.",
-   "prompt": "Long line of refugees with bundles walking along a dusty yellow river plain, dull brown sky",
+   "prompt": "Ancient northern Chinese farmers in hemp robes and straw hats walking with bundles past dry millet fields and rammed earth houses with curved tile roofs, dull brown sky",
    "sfx": [
     "wind"
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "En Mesopotamia, el actual Irak, el grano casi desaparece de los mercados. Un libro antiguo cuenta que nadie consigue ni un puñado, aunque lo pague con oro.",
@@ -254,7 +256,7 @@
   },
   {
    "narration": "Y el año 536 solo fue el principio. Hacia el año 540 llega otra gran erupción, y el frío vuelve. Fue la década más fría de los últimos 2.300 años.",
-   "prompt": "Frozen medieval harbor with ships trapped in ice, second ash cloud rising on the horizon",
+   "prompt": "Small wooden sailing boats with furled square sails trapped in harbor ice, late Roman stone quay, ash cloud rising on the horizon",
    "chapter": "Y llegó la peste",
    "sfx": [
     "rumble",
@@ -269,7 +271,8 @@
      "at": 6.6,
      "dur": 2.8
     }
-   ]
+   ],
+   "version": "b"
   },
   {
    "narration": "En el año 541, una enfermedad aparece en los puertos de Egipto. Es la peste bubónica, que transmiten las pulgas de las ratas. Encuentra a una población débil y cansada de pasar hambre.",

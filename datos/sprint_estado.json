@@ -1,13 +1,13 @@
 {
- "dia": 15,
+ "dia": 16,
  "semana": 3,
- "shorts_publicados_desde_inicio": 38,
+ "shorts_publicados_desde_inicio": 36,
  "meta_acumulada_shorts": 70,
- "shorts_en_cola": 20,
- "shorts_programados": 5,
- "vistas_shorts_total": 5057,
- "media_vistas_short": 133.1,
- "mediana_vistas_short": 35,
+ "shorts_en_cola": 24,
+ "shorts_programados": 6,
+ "vistas_shorts_total": 3735,
+ "media_vistas_short": 103.8,
+ "mediana_vistas_short": 25,
  "suscriptores": 26,
  "meta_semana": {
   "n": 3,
@@ -21,33 +21,33 @@
   {
    "id": "H3qi6jYpxZg",
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
-   "vistas": 1030
-  },
-  {
-   "id": "xiNG50oAOAU",
-   "titulo": "¿Y si la próxima vez hay alguien dentro? #Shorts",
-   "vistas": 794
-  },
-  {
-   "id": "0S8IOXi6Y7k",
-   "titulo": "El ruido más fuerte de la historia se oyó a 4.800 km #Shorts",
-   "vistas": 726
+   "vistas": 1043
   },
   {
    "id": "qw6iOPJ-Rzc",
    "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
-   "vistas": 500
+   "vistas": 696
   },
   {
    "id": "JhzRBTeGJ9k",
    "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
-   "vistas": 482
+   "vistas": 576
+  },
+  {
+   "id": "Dr8NXGb0OlA",
+   "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
+   "vistas": 355
+  },
+  {
+   "id": "p-cf7pRIFSc",
+   "titulo": "Si el mar se retira de golpe, no vayas a mirar #Shorts",
+   "vistas": 264
   }
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 38,
-   "media": 133.1
+   "shorts": 36,
+   "media": 103.8
   }
  }
 }

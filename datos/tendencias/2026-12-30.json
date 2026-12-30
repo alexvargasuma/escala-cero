@@ -1,104 +1,232 @@
 [
  {
-  "channel": "Dieck Docs",
-  "title": "¿Qué convirtió a ADOLF en uno de los hombres más CRUELES de la HISTORIA? | Documental",
-  "views": 3075250,
-  "url": "https://www.youtube.com/watch?v=o9U0vYjaYH0",
-  "duration": 5882,
+  "channel": "CienciaX",
+  "title": "Cómo Barcelona estuvo a punto de quedarse sin agua",
+  "views": 25171,
+  "url": "https://www.youtube.com/watch?v=Mf5kBJWuHcQ",
+  "duration": 1300,
+  "published": "2026-12-01"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Por qué la laguna más grande de España se está muriendo",
+  "views": 18092,
+  "url": "https://www.youtube.com/watch?v=BYIS6UU_ujU",
+  "duration": 1274,
+  "published": "2026-11-30"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Cómo Madrid enterró una autopista bajo su río",
+  "views": 89305,
+  "url": "https://www.youtube.com/watch?v=U-wU09Vle7I",
+  "duration": 1293,
+  "published": "2026-11-29"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Por qué el río de Sevilla en realidad no es un río",
+  "views": 258498,
+  "url": "https://www.youtube.com/watch?v=BqQTxtcx47Q",
+  "duration": 1303,
+  "published": "2026-11-28"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "El valle de España donde brota sal del suelo a 100 km del mar",
+  "views": 110446,
+  "url": "https://www.youtube.com/watch?v=SjodBMsLy9I",
+  "duration": 1272,
+  "published": "2026-11-27"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Por qué las calles de Barcelona son cuadrados perfectos con las esquinas cortadas",
+  "views": 533497,
+  "url": "https://www.youtube.com/watch?v=N_5YnjhkFHw",
+  "duration": 1292,
+  "published": "2026-11-26"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "El tribunal de hace 1.000 años que decide quién riega en Valencia",
+  "views": 15359,
+  "url": "https://www.youtube.com/watch?v=kXWKll-apJ8",
+  "duration": 1312,
+  "published": "2026-11-25"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "El canal de 200 km que España construyó en medio de la nada",
+  "views": 171670,
+  "url": "https://www.youtube.com/watch?v=4wwDn4k_M84",
+  "duration": 1267,
+  "published": "2026-11-24"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Por qué Andorra no es ni española ni francesa",
+  "views": 173311,
+  "url": "https://www.youtube.com/watch?v=ZYo0sLtUkiM",
+  "duration": 1371,
+  "published": "2026-11-23"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "Por qué Portugal se separó de España",
+  "views": 5623,
+  "url": "https://www.youtube.com/watch?v=54B2Y8HZ--Q",
+  "duration": 1357,
+  "published": "2026-11-22"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "El mar de agua dulce escondido bajo Madrid",
+  "views": 195120,
+  "url": "https://www.youtube.com/watch?v=0ZFKRPaM458",
+  "duration": 1240,
+  "published": "2026-11-21"
+ },
+ {
+  "channel": "CienciaX",
+  "title": "La bahía de España que desapareció bajo casi 60 millones de toneladas de residuos",
+  "views": 207691,
+  "url": "https://www.youtube.com/watch?v=uKLnN31_DHw",
+  "duration": 1299,
+  "published": "2026-11-20"
+ },
+ {
+  "channel": "Antevum Documentary",
+  "title": "Ancient Engineering: How Were 89 Monumental Works Built Without Engines? | Full Documentary",
+  "views": 127477,
+  "url": "https://www.youtube.com/watch?v=IyQx_wzw-1Y",
+  "duration": 6074,
+  "published": "2026-12-13"
+ },
+ {
+  "channel": "Antevum Documentary",
+  "title": "The Chernobyl Tragedy: The Test That Emptied a City of 50,000 People | Full Documentary",
+  "views": 1444,
+  "url": "https://www.youtube.com/watch?v=WdnWum8Lrls",
+  "duration": 3606,
+  "published": "2026-12-06"
+ },
+ {
+  "channel": "Antevum Documentary",
+  "title": "The Ice Age: How Did the First Humans Survive the Longest Winter? | Full Documentary",
+  "views": 149353,
+  "url": "https://www.youtube.com/watch?v=5C64U29ShCw",
+  "duration": 3274,
+  "published": "2026-11-29"
+ },
+ {
+  "channel": "Antevum Documentary",
+  "title": "The Destruction of Pompeii: How Did a City Vanish in 24 Hours? | Full Documentary",
+  "views": 770153,
+  "url": "https://www.youtube.com/watch?v=ETfx6qBYgq0",
+  "duration": 3239,
+  "published": "2026-11-17"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Javier de Nicoló, el sacerdote italiano que sacó de la calle a miles de niños en Bogotá",
+  "views": 30611,
+  "url": "https://www.youtube.com/watch?v=o7nZGZ1ABsA",
+  "duration": 176,
+  "published": "2026-12-30"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Recibía en su casa solo a los niños que se iban a morir (Mohamed Bzeek, padre de acogida)",
+  "views": 214207,
+  "url": "https://www.youtube.com/watch?v=5cJswG8abDE",
+  "duration": 180,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Larry Stewart, el Papá Noel secreto que durmió en su carro y regaló más de 1,3 millones de dólares",
+  "views": 360503,
+  "url": "https://www.youtube.com/watch?v=bIFkf9h-JH8",
+  "duration": 179,
   "published": "2026-12-28"
  },
  {
-  "channel": "Dieck Docs",
-  "title": "El HOMBRE que arruinó la vida del NIÑO más famoso del mundo | Macaulay Culkin | Documental",
-  "views": 5145696,
-  "url": "https://www.youtube.com/watch?v=pFLJuX-yJDQ",
-  "duration": 2431,
+  "channel": "LuchoBranding",
+  "title": "Gracias a esta mujer hoy puedes manejar un carro: Bertha Benz y la primera prueba de manejo",
+  "views": 21070,
+  "url": "https://www.youtube.com/watch?v=aAJalmoL28k",
+  "duration": 179,
+  "published": "2026-12-27"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "¿Por qué la Navidad es el 25 de diciembre? Cuándo nació Jesús y de dónde salió Papá Noel",
+  "views": 74067,
+  "url": "https://www.youtube.com/watch?v=PFSHwXhwwQc",
+  "duration": 171,
   "published": "2026-12-24"
  },
  {
-  "channel": "Dieck Docs",
-  "title": "¿Cómo ROBERT PATTINSON logró ESCAPAR de su papel de VAMPIRO? | Documental",
-  "views": 1522620,
-  "url": "https://www.youtube.com/watch?v=Fm8Cy86vpYg",
-  "duration": 2505,
+  "channel": "LuchoBranding",
+  "title": "Maru Mancipe: la mujer de Chía que convirtió su casa en una fundación para niños pobres",
+  "views": 88068,
+  "url": "https://www.youtube.com/watch?v=5uxAdaYPX6c",
+  "duration": 171,
+  "published": "2026-12-24"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Jessica Cox: nació sin brazos y es la primera mujer piloto que vuela un avión con los pies",
+  "views": 173129,
+  "url": "https://www.youtube.com/watch?v=wIlwXPSiXmM",
+  "duration": 177,
   "published": "2026-12-23"
  },
  {
-  "channel": "Dieck Docs",
-  "title": "¿Por qué un asesinato despertó tanta SIMPATÍA? | Luigi Mangione | Documental",
-  "views": 2954000,
-  "url": "https://www.youtube.com/watch?v=Qk26HpZiBE0",
-  "duration": 2239,
+  "channel": "LuchoBranding",
+  "title": "Subió el Huayna Potosí con pollera a los 50 y así nacieron las Cholitas Escaladoras (Lidia Huayllas)",
+  "views": 335007,
+  "url": "https://www.youtube.com/watch?v=yDGbAqF6UIY",
+  "duration": 178,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Frank Sin Límites: pasó seis años preso y hoy saca jóvenes de la calle y las drogas en Antioquia",
+  "views": 2248930,
+  "url": "https://www.youtube.com/watch?v=pCbPSaSeJ9w",
+  "duration": 177,
   "published": "2026-12-21"
  },
  {
-  "channel": "Dieck Docs",
-  "title": "¿Qué había ANTES de SANTA CLAUS? | Documental",
-  "views": 4325531,
-  "url": "https://www.youtube.com/watch?v=dNw3guu7NjI",
-  "duration": 1693,
+  "channel": "LuchoBranding",
+  "title": "Margarita Barrientos: empezó con mate cocido para 15 niños y hoy alimenta a miles en Los Piletones",
+  "views": 192666,
+  "url": "https://www.youtube.com/watch?v=Qktwwk4tS7U",
+  "duration": 178,
+  "published": "2026-12-20"
+ },
+ {
+  "channel": "LuchoBranding",
+  "title": "Vito Fiorino: el carpintero que rescató a 47 migrantes en Lampedusa con un bote para 9 personas",
+  "views": 967592,
+  "url": "https://www.youtube.com/watch?v=cgs2c9qchdY",
+  "duration": 176,
   "published": "2026-12-19"
  },
  {
-  "channel": "Dieck Docs",
-  "title": "¿Cómo convertir una RELIGIÓN en un ARMA POLÍTICA? | Dune | Documental",
-  "views": 1654758,
-  "url": "https://www.youtube.com/watch?v=IFagZoUsCzI",
-  "duration": 3002,
+  "channel": "LuchoBranding",
+  "title": "Aslan con voz de Meryl Streep: el león de Narnia que representa a Jesucristo | El sobrino del mago",
+  "views": 292107,
+  "url": "https://www.youtube.com/watch?v=HCsxCCP7Gt4",
+  "duration": 164,
   "published": "2026-12-18"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿Por qué HARRY POTTER se volvió tan OSCURO? | Documental",
-  "views": 2263273,
-  "url": "https://www.youtube.com/watch?v=bM8wPXECbeU",
-  "duration": 2685,
-  "published": "2026-12-17"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿Cómo un personaje que ODIABA la NAVIDAD terminó representándola? | El Grinch | Documental",
-  "views": 2908171,
-  "url": "https://www.youtube.com/watch?v=H6kAuoV6oYs",
-  "duration": 2855,
-  "published": "2026-12-16"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿La VIRGEN DE GUADALUPE fue utilizada para CONTROLAR a MÉXICO? | Documental",
-  "views": 3278863,
-  "url": "https://www.youtube.com/watch?v=yDfqaYPRctY",
-  "duration": 2631,
-  "published": "2026-12-12"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿Por qué AKIRA TORIYAMA quería TERMINAR DRAGON BALL? | Documental",
-  "views": 2929464,
-  "url": "https://www.youtube.com/watch?v=ViZK8aGkUq4",
-  "duration": 2925,
-  "published": "2026-12-11"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿Cómo MARVEL terminó DESTRUYENDO su propio ÉXITO? | Documental",
-  "views": 3256360,
-  "url": "https://www.youtube.com/watch?v=jVbrTxTKPk0",
-  "duration": 3051,
-  "published": "2026-12-09"
- },
- {
-  "channel": "Dieck Docs",
-  "title": "¿Por qué ser ZENDAYA es su PAPEL más DIFÍCIL? | Documental",
-  "views": 2542772,
-  "url": "https://www.youtube.com/watch?v=qojWyr9ImJQ",
-  "duration": 3316,
-  "published": "2026-12-06"
  },
  {
   "channel": "Sabia Que",
   "title": "O Gato ESPIÃO da CIA! #gato #guerrafria #curiosidades",
-  "views": 18154,
+  "views": 18398,
   "url": "https://www.youtube.com/watch?v=5bJ0AvcK-Eg",
   "duration": 65,
   "published": "2026-12-27"
@@ -106,7 +234,7 @@
  {
   "channel": "Sabia Que",
   "title": "Quem Tem a \"MELHOR\" Árvore de Natal? #natal #animais #curiosidades",
-  "views": 318635,
+  "views": 318862,
   "url": "https://www.youtube.com/watch?v=rEO60R9iZY0",
   "duration": 79,
   "published": "2026-12-24"
@@ -114,7 +242,7 @@
  {
   "channel": "Sabia Que",
   "title": "Tardígrados São \"IMORTAIS\"? #tardígrado #animais #curiosidades",
-  "views": 61020,
+  "views": 61188,
   "url": "https://www.youtube.com/watch?v=qn7Nn9q6LuU",
   "duration": 69,
   "published": "2026-12-22"
@@ -122,7 +250,7 @@
  {
   "channel": "Sabia Que",
   "title": "A Evolução da sua Cama! #evolução #historia #curiosidades",
-  "views": 645464,
+  "views": 645681,
   "url": "https://www.youtube.com/watch?v=Wwll4DtvG7I",
   "duration": 81,
   "published": "2026-12-19"
@@ -130,7 +258,7 @@
  {
   "channel": "Sabia Que",
   "title": "Como os Golfinhos Ficam CHAPADOS! #golfinhos #oceano #curiosidades",
-  "views": 939318,
+  "views": 940132,
   "url": "https://www.youtube.com/watch?v=znF44LV58FE",
   "duration": 70,
   "published": "2026-12-16"
@@ -138,7 +266,7 @@
  {
   "channel": "Sabia Que",
   "title": "🚨 TESTE SURPRESA! 😂 O Professor Ficou MALUCO! 🤣 #animais #aula #curiosidades",
-  "views": 544914,
+  "views": 544981,
   "url": "https://www.youtube.com/watch?v=JN_TH5cDKu4",
   "duration": 71,
   "published": "2026-12-14"
@@ -146,7 +274,7 @@
  {
   "channel": "Sabia Que",
   "title": "Os Pandas São um Desastre da Evolução! #panda #animais #curiosidades",
-  "views": 289025,
+  "views": 289073,
   "url": "https://www.youtube.com/watch?v=Rhe5heSYF-Y",
   "duration": 73,
   "published": "2026-12-09"
@@ -154,7 +282,7 @@
  {
   "channel": "Sabia Que",
   "title": "Carcóis Viram ZUMBIS! #moluscos #biologia  #curiosidades",
-  "views": 276333,
+  "views": 276387,
   "url": "https://www.youtube.com/watch?v=od4nq2bbyIE",
   "duration": 74,
   "published": "2026-12-06"
@@ -162,7 +290,7 @@
  {
   "channel": "Sabia Que",
   "title": "A infância mais MALUCA na natureza! #animais #infancia #curiosidades",
-  "views": 6101291,
+  "views": 6102535,
   "url": "https://www.youtube.com/watch?v=H9Ra08VJ09A",
   "duration": 80,
   "published": "2026-12-03"
@@ -170,7 +298,7 @@
  {
   "channel": "Sabia Que",
   "title": "A Heroínas dos Mares! #baleiajubarte #oceano #curiosidades",
-  "views": 567557,
+  "views": 567642,
   "url": "https://www.youtube.com/watch?v=RjfnPG4lITI",
   "duration": 72,
   "published": "2026-11-29"
@@ -178,7 +306,7 @@
  {
   "channel": "Sabia Que",
   "title": "O Peixe-Palhaço é Muito Mais ASSUSTADOR do Que Você Imagina! #peixes #oceano #curiosidades",
-  "views": 175058,
+  "views": 175086,
   "url": "https://www.youtube.com/watch?v=iEPJaLKhKDQ",
   "duration": 67,
   "published": "2026-11-27"
@@ -186,207 +314,111 @@
  {
   "channel": "Sabia Que",
   "title": "O CÃO DE RUA que virou SARGENTO e HERÓI DE GUERRA! #animais #historia #curiosidades",
-  "views": 381515,
+  "views": 381563,
   "url": "https://www.youtube.com/watch?v=CeTEIP3EXf8",
   "duration": 87,
   "published": "2026-11-24"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "Vídeo completo no canal #militar #curiosidades #wikivikiclips",
-  "views": 7999,
-  "url": "https://www.youtube.com/watch?v=-94Zu4ygA68",
-  "duration": 54,
+  "channel": "Neurika",
+  "title": "Dicen que hay una base en el fondo del mar. Fuimos a la dirección exacta",
+  "views": 2763,
+  "url": "https://www.youtube.com/watch?v=uvUV6OMQ_gk",
+  "duration": 1226,
   "published": "2026-12-29"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "Morte Branca: o atirador mais temido da história",
-  "views": 15687,
-  "url": "https://www.youtube.com/watch?v=mIMo2frMV0Q",
-  "duration": 284,
-  "published": "2026-12-29"
- },
- {
-  "channel": "WikiViki Clips",
-  "title": "Viacheslav Kovalskyi e o recorde de 3.800m na Ucrânia #curiosidades #historia",
-  "views": 38957,
-  "url": "https://www.youtube.com/watch?v=NKi2XOGNwhw",
-  "duration": 24,
-  "published": "2026-12-28"
- },
- {
-  "channel": "WikiViki Clips",
-  "title": "A caçada mortal do atirador Pena Branca",
-  "views": 33432,
-  "url": "https://www.youtube.com/watch?v=7-ZzR7EVh9c",
-  "duration": 35,
-  "published": "2026-12-28"
- },
- {
-  "channel": "WikiViki Clips",
-  "title": "Atirador canadense e o recorde de 3.540m no Iraque #curiosidades #historia  #curiosidadeshistoricas",
-  "views": 33881,
-  "url": "https://www.youtube.com/watch?v=ISgCS_XyGAo",
-  "duration": 21,
+  "channel": "Neurika",
+  "title": "La tapa de Chernóbil sigue en pie. Debajo, el núcleo ya no está",
+  "views": 847715,
+  "url": "https://www.youtube.com/watch?v=2Gik-21Pk4M",
+  "duration": 1325,
   "published": "2026-12-27"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "Craig Harrison e o recorde de 2.475m no Afeganistão #curiosidades #historia",
-  "views": 5766,
-  "url": "https://www.youtube.com/watch?v=AI0f4MMOfOo",
-  "duration": 32,
-  "published": "2026-12-26"
+  "channel": "Neurika",
+  "title": "Explorando el río más profundo del planeta",
+  "views": 67039,
+  "url": "https://www.youtube.com/watch?v=7BCkSIX7TZw",
+  "duration": 1709,
+  "published": "2026-12-22"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "Pena Branca contra Cobra: o duelo dos atiradores no Vietnã",
-  "views": 115429,
-  "url": "https://www.youtube.com/watch?v=Fw34gqYs5QE",
-  "duration": 314,
-  "published": "2026-12-26"
+  "channel": "Neurika",
+  "title": "¿Por qué nadie pudo salvar a Laura Dahlmeier en el Laila Peak?",
+  "views": 594995,
+  "url": "https://www.youtube.com/watch?v=NVLDkWkCcmU",
+  "duration": 1368,
+  "published": "2026-12-14"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "Menina de 17 anos caiu de 3 km e sobreviveu 11 dias na Amazônia #curiosidades #historia",
-  "views": 973045,
-  "url": "https://www.youtube.com/watch?v=Hkadw7_8x6M",
-  "duration": 131,
-  "published": "2026-12-25"
+  "channel": "Neurika",
+  "title": "Los Simpson Predijeron el 2027… ¡Y Ya Está Dando Miedo!",
+  "views": 466957,
+  "url": "https://www.youtube.com/watch?v=91HZRY6kZ_Y",
+  "duration": 5541,
+  "published": "2026-12-12"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "8 marinheiros de um submarino explodiram um trem  #curiosidades #curiosidadeshistoricas",
-  "views": 14605,
-  "url": "https://www.youtube.com/watch?v=MWSqvrqx4jQ",
-  "duration": 60,
-  "published": "2026-12-24"
+  "channel": "Neurika",
+  "title": "Lo Que Vieron los Testigos Cuando Nidal Hasan Enfrentó al Pelotón de Fusilamiento",
+  "views": 131486,
+  "url": "https://www.youtube.com/watch?v=MLSzwBrkRoY",
+  "duration": 1426,
+  "published": "2026-12-06"
  },
  {
-  "channel": "WikiViki Clips",
-  "title": "O Instante Mortal Entre Hathcock e o Cobra #curiosidades #historias #carloshathcock",
-  "views": 38740,
-  "url": "https://www.youtube.com/watch?v=d4zM_3uuzBI",
-  "duration": 8,
-  "published": "2026-12-23"
- },
- {
-  "channel": "WikiViki Clips",
-  "title": "Cena de cinema",
-  "views": 6518,
-  "url": "https://www.youtube.com/watch?v=4MkAdZ4yE0U",
-  "duration": 72,
-  "published": "2026-12-23"
- },
- {
-  "channel": "WikiViki Clips",
-  "title": "Submarino que explodiu um trem em 1945",
-  "views": 356,
-  "url": "https://www.youtube.com/watch?v=UoHM8imCGfw",
-  "duration": 137,
-  "published": "2026-12-23"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "El incidente Animado de JÚPITER 2011 | parte 5",
-  "views": 11986,
-  "url": "https://www.youtube.com/watch?v=fP7u5_jEqaM",
-  "duration": 86,
-  "published": "2026-12-28"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "LAS ENTIDADES QUE ATERRORIZAN A LOS SIMPSON #5 | Explicación ",
-  "views": 48092,
-  "url": "https://www.youtube.com/watch?v=cNxdjT5vV3g",
-  "duration": 488,
-  "published": "2026-12-28"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "LA OSCURA HISTORIA OCULTA DE ESTE MEME QUE CONOCISTE EN INTERNET | Explicación",
-  "views": 34132,
-  "url": "https://www.youtube.com/watch?v=GISpObe37hE",
-  "duration": 606,
-  "published": "2026-12-26"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "El incidente Animado de JÚPITER 2011 | parte 4",
-  "views": 501192,
-  "url": "https://www.youtube.com/watch?v=Pc-UKXbmuNw",
-  "duration": 91,
-  "published": "2026-12-20"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "Que es Bretheren Sampsonite",
-  "views": 511898,
-  "url": "https://www.youtube.com/watch?v=WtBU5Ww3Rf4",
-  "duration": 61,
-  "published": "2026-12-18"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "El incidente Animado de JÚPITER 2011 | parte 3",
-  "views": 2456527,
-  "url": "https://www.youtube.com/watch?v=YLZnLkxUf2U",
-  "duration": 80,
-  "published": "2026-12-09"
- },
- {
-  "channel": "Stereo Bose",
-  "title": "El incidente Animado de JÚPITER 2011 | parte 2",
-  "views": 756544,
-  "url": "https://www.youtube.com/watch?v=Fh14C_oxiUY",
-  "duration": 81,
+  "channel": "Neurika",
+  "title": "La predicción más perturbadora de Michio Kushi: 2033, la etapa final de la humanidad (1984)",
+  "views": 5081,
+  "url": "https://www.youtube.com/watch?v=LlfQXWCg0S8",
+  "duration": 1668,
   "published": "2026-12-04"
  },
  {
-  "channel": "Stereo Bose",
-  "title": "El incidente Animado de JÚPITER 2011",
-  "views": 3096549,
-  "url": "https://www.youtube.com/watch?v=Yd9N2Pv_xEc",
-  "duration": 60,
-  "published": "2026-12-02"
+  "channel": "Neurika",
+  "title": "Nadaron Justo Encima de Él Durante 21 Años",
+  "views": 2120855,
+  "url": "https://www.youtube.com/watch?v=Off29T4OcBg",
+  "duration": 1469,
+  "published": "2026-11-28"
  },
  {
-  "channel": "Stereo Bose",
-  "title": "GENTE CUESTIONABLE que APARECIÓ EN TUS CARICATURAS FAVORITAS #3",
-  "views": 119416,
-  "url": "https://www.youtube.com/watch?v=cCwxVTjpK30",
-  "duration": 855,
-  "published": "2026-11-30"
+  "channel": "Neurika",
+  "title": "Elon Musk acaba de revelar la aterradora verdad oculta sobre la Antártida",
+  "views": 31427,
+  "url": "https://www.youtube.com/watch?v=Yg4vNlFz8YE",
+  "duration": 1407,
+  "published": "2026-11-25"
  },
  {
-  "channel": "Stereo Bose",
-  "title": "LA EXTRAÑA ADVERTENCIA DE ESTE MEME QUE ESTA A PUNTO DE SUCEDER | Explicación",
-  "views": 275912,
-  "url": "https://www.youtube.com/watch?v=W1QMPiQhK28",
-  "duration": 481,
-  "published": "2026-11-09"
+  "channel": "Neurika",
+  "title": "Un submarino nazi desapareció en 1945. Apareció 46 años después frente a Nueva Jersey",
+  "views": 145558,
+  "url": "https://www.youtube.com/watch?v=2bWFgwq7-6I",
+  "duration": 1547,
+  "published": "2026-11-21"
  },
  {
-  "channel": "Stereo Bose",
-  "title": "GENTE CUESTIONABLE que APARECIÓ EN TUS CARICATURAS FAVORITAS #2",
-  "views": 320099,
-  "url": "https://www.youtube.com/watch?v=c_DkXmGKDI0",
-  "duration": 736,
-  "published": "2026-10-24"
+  "channel": "Neurika",
+  "title": "Predicciones de Los Simpson para 2027 que YA se están cumpliendo",
+  "views": 100637,
+  "url": "https://www.youtube.com/watch?v=jN51lP1tgBk",
+  "duration": 1419,
+  "published": "2026-11-18"
  },
  {
-  "channel": "Stereo Bose",
-  "title": "LAS ENTIDADES QUE ATERRORIZAN A PADRE DE FAMILIA | Explicación",
-  "views": 81816,
-  "url": "https://www.youtube.com/watch?v=MH-W8dRPMWs",
-  "duration": 576,
-  "published": "2026-10-16"
+  "channel": "Neurika",
+  "title": "Así lo habría salvado el mejor capitán del mundo",
+  "views": 246055,
+  "url": "https://www.youtube.com/watch?v=I9uP61GOg9M",
+  "duration": 1438,
+  "published": "2026-11-10"
  },
  {
   "channel": "TheBigPato",
   "title": "Bajo la selva del Amazonas hay ciudades enteras 🌳",
-  "views": 2594,
+  "views": 5538,
   "url": "https://www.youtube.com/watch?v=ZqzoeDyt3qw",
   "duration": 68,
   "published": "2026-12-30"
@@ -394,7 +426,7 @@
  {
   "channel": "TheBigPato",
   "title": "Este lago gigante casi nunca existe... y ya está volviendo 🌊🏜️",
-  "views": 33150,
+  "views": 38023,
   "url": "https://www.youtube.com/watch?v=3C3noF7PmgU",
   "duration": 59,
   "published": "2026-12-29"
@@ -402,7 +434,7 @@
  {
   "channel": "TheBigPato",
   "title": "Estados Unidos bombardeó La Habana: lo confirmado y lo que no",
-  "views": 48229,
+  "views": 48523,
   "url": "https://www.youtube.com/watch?v=bvKjcVzxiNo",
   "duration": 61,
   "published": "2026-12-29"
@@ -410,7 +442,7 @@
  {
   "channel": "TheBigPato",
   "title": "El Día de los Inocentes no empezó como una broma",
-  "views": 5905,
+  "views": 5931,
   "url": "https://www.youtube.com/watch?v=hPlebTnh8l0",
   "duration": 58,
   "published": "2026-12-28"
@@ -418,7 +450,7 @@
  {
   "channel": "TheBigPato",
   "title": "Una de estas 3 historias es mentira... ¿cuál?",
-  "views": 3981,
+  "views": 4004,
   "url": "https://www.youtube.com/watch?v=DAObzihOwyE",
   "duration": 46,
   "published": "2026-12-28"
@@ -426,7 +458,7 @@
  {
   "channel": "TheBigPato",
   "title": "La ola gigante que cruzó el Pacífico y nadie vio :0",
-  "views": 3575,
+  "views": 3649,
   "url": "https://www.youtube.com/watch?v=CftHZqoMzoc",
   "duration": 49,
   "published": "2026-12-28"
@@ -434,7 +466,7 @@
  {
   "channel": "TheBigPato",
   "title": "El Niño más FUERTE desde que hay registros (mes a mes, y qué viene para tu país)",
-  "views": 793,
+  "views": 863,
   "url": "https://www.youtube.com/watch?v=RZdQvNcTroE",
   "duration": 499,
   "published": "2026-12-28"
@@ -442,7 +474,7 @@
  {
   "channel": "TheBigPato",
   "title": "América se quedó tan vacía... que el planeta se enfrió 🌎",
-  "views": 11126,
+  "views": 11312,
   "url": "https://www.youtube.com/watch?v=0wDs4kR2HPI",
   "duration": 61,
   "published": "2026-12-28"
@@ -450,7 +482,7 @@
  {
   "channel": "TheBigPato",
   "title": "El mar de Perú se calentó tanto... que la Tierra gira más lento 🌎",
-  "views": 144291,
+  "views": 145914,
   "url": "https://www.youtube.com/watch?v=b5nFTg5KLRs",
   "duration": 64,
   "published": "2026-12-26"
@@ -458,7 +490,7 @@
  {
   "channel": "TheBigPato",
   "title": "6 meses sin bancos, 9 días sin basureros",
-  "views": 1527,
+  "views": 1534,
   "url": "https://www.youtube.com/watch?v=XSUlTXONOJk",
   "duration": 51,
   "published": "2026-12-26"
@@ -466,7 +498,7 @@
  {
   "channel": "TheBigPato",
   "title": "Todos ganan $1.400: esto pasaría en 3 años",
-  "views": 310,
+  "views": 311,
   "url": "https://www.youtube.com/watch?v=Uy7BDlQFNIY",
   "duration": 541,
   "published": "2026-12-26"
@@ -474,111 +506,399 @@
  {
   "channel": "TheBigPato",
   "title": "Si repartieran toda la riqueza del mundo, ¿cuánto te toca? 💰",
-  "views": 58751,
+  "views": 58763,
   "url": "https://www.youtube.com/watch?v=p5IigZ_rUV0",
   "duration": 63,
   "published": "2026-12-24"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. | BBC Mundo",
-  "views": 26532,
-  "url": "https://www.youtube.com/watch?v=bWG_SClPORY",
-  "duration": 124,
-  "published": "2026-12-29"
- },
- {
-  "channel": "BBC News Mundo",
-  "title": "\"Mami, están bombardeando\": así vivieron los cubanos el ataque de EE.UU | BBC Mundo",
-  "views": 16277,
-  "url": "https://www.youtube.com/watch?v=D-Trq7bFaSM",
-  "duration": 101,
-  "published": "2026-12-29"
- },
- {
-  "channel": "BBC News Mundo",
-  "title": "Díaz-Canel, tras el ataque de EE.UU. en Cuba: \"Un genocidio contra el pueblo cubano\"",
-  "views": 18536,
-  "url": "https://www.youtube.com/watch?v=wRzsoY6WETQ",
-  "duration": 51,
-  "published": "2026-12-29"
- },
- {
-  "channel": "BBC News Mundo",
-  "title": "Simpatizantes del gobierno cubano repudian el ataque de EE.UU. en las calles",
-  "views": 46266,
-  "url": "https://www.youtube.com/watch?v=Dv3eOdEzWJM",
-  "duration": 53,
+  "channel": "Stereo Bose",
+  "title": "El incidente Animado de JÚPITER 2011 | parte 5",
+  "views": 12189,
+  "url": "https://www.youtube.com/watch?v=fP7u5_jEqaM",
+  "duration": 86,
   "published": "2026-12-28"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Las protestas en el mundo a favor de Cuba tras el ataque de EE.UU. #shorts",
-  "views": 38028,
-  "url": "https://www.youtube.com/watch?v=0helgQ6-OGg",
-  "duration": 33,
+  "channel": "Stereo Bose",
+  "title": "LAS ENTIDADES QUE ATERRORIZAN A LOS SIMPSON #5 | Explicación ",
+  "views": 49138,
+  "url": "https://www.youtube.com/watch?v=cNxdjT5vV3g",
+  "duration": 488,
   "published": "2026-12-28"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "“Lo que ningún presidente hizo, lo está haciendo Trump”",
-  "views": 20332,
-  "url": "https://www.youtube.com/watch?v=1efGOccUiTk",
-  "duration": 58,
-  "published": "2026-12-28"
+  "channel": "Stereo Bose",
+  "title": "LA OSCURA HISTORIA OCULTA DE ESTE MEME QUE CONOCISTE EN INTERNET | Explicación",
+  "views": 34367,
+  "url": "https://www.youtube.com/watch?v=GISpObe37hE",
+  "duration": 606,
+  "published": "2026-12-26"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Ataque de EE.UU a Cuba: qué puede pasar ahora y otras preguntas clave | BBC Mundo",
-  "views": 447588,
-  "url": "https://www.youtube.com/watch?v=Qqqt_abhKIY",
-  "duration": 476,
-  "published": "2026-12-28"
+  "channel": "Stereo Bose",
+  "title": "El incidente Animado de JÚPITER 2011 | parte 4",
+  "views": 501949,
+  "url": "https://www.youtube.com/watch?v=Pc-UKXbmuNw",
+  "duration": 91,
+  "published": "2026-12-20"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Cuba: \"algún día va a pasar algo... hasta que pasó\"",
-  "views": 25778,
-  "url": "https://www.youtube.com/watch?v=U-2ddbrrYKQ",
-  "duration": 57,
-  "published": "2026-12-28"
+  "channel": "Stereo Bose",
+  "title": "Que es Bretheren Sampsonite",
+  "views": 514447,
+  "url": "https://www.youtube.com/watch?v=WtBU5Ww3Rf4",
+  "duration": 61,
+  "published": "2026-12-18"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "“No hemos terminado”: Trump advierte de posibles nuevos ataques contra Cuba",
-  "views": 31981,
-  "url": "https://www.youtube.com/watch?v=7Z2WBlzDjjo",
+  "channel": "Stereo Bose",
+  "title": "El incidente Animado de JÚPITER 2011 | parte 3",
+  "views": 2457888,
+  "url": "https://www.youtube.com/watch?v=YLZnLkxUf2U",
+  "duration": 80,
+  "published": "2026-12-09"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "El incidente Animado de JÚPITER 2011 | parte 2",
+  "views": 756702,
+  "url": "https://www.youtube.com/watch?v=Fh14C_oxiUY",
+  "duration": 81,
+  "published": "2026-12-04"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "El incidente Animado de JÚPITER 2011",
+  "views": 3097926,
+  "url": "https://www.youtube.com/watch?v=Yd9N2Pv_xEc",
   "duration": 60,
+  "published": "2026-12-02"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "GENTE CUESTIONABLE que APARECIÓ EN TUS CARICATURAS FAVORITAS #3",
+  "views": 119417,
+  "url": "https://www.youtube.com/watch?v=cCwxVTjpK30",
+  "duration": 855,
+  "published": "2026-11-30"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "LA EXTRAÑA ADVERTENCIA DE ESTE MEME QUE ESTA A PUNTO DE SUCEDER | Explicación",
+  "views": 275916,
+  "url": "https://www.youtube.com/watch?v=W1QMPiQhK28",
+  "duration": 481,
+  "published": "2026-11-09"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "GENTE CUESTIONABLE que APARECIÓ EN TUS CARICATURAS FAVORITAS #2",
+  "views": 320103,
+  "url": "https://www.youtube.com/watch?v=c_DkXmGKDI0",
+  "duration": 736,
+  "published": "2026-10-24"
+ },
+ {
+  "channel": "Stereo Bose",
+  "title": "LAS ENTIDADES QUE ATERRORIZAN A PADRE DE FAMILIA | Explicación",
+  "views": 81848,
+  "url": "https://www.youtube.com/watch?v=MH-W8dRPMWs",
+  "duration": 576,
+  "published": "2026-10-16"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "La IA ha visto algo increíble en esta foto de Apolo 8",
+  "views": 240078,
+  "url": "https://www.youtube.com/watch?v=FL4y_iWEZ30",
+  "duration": 77,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "El audio más raro de la NASA",
+  "views": 255007,
+  "url": "https://www.youtube.com/watch?v=Y9oxIs01zzI",
+  "duration": 100,
+  "published": "2026-12-24"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "Lo que Neil Armstrong se llevó de la Luna",
+  "views": 828548,
+  "url": "https://www.youtube.com/watch?v=1f2yFJJtWNk",
+  "duration": 99,
+  "published": "2026-12-23"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "El segundo paso del Santo Grial de la coheteria: Atrapar la nave ✅ #Starship #Vuelo16",
+  "views": 83849,
+  "url": "https://www.youtube.com/watch?v=OSZkOHJhn1U",
+  "duration": 49,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "El primer paso del Santo Grial de la coheteria",
+  "views": 41165,
+  "url": "https://www.youtube.com/watch?v=PULjOqpYSto",
+  "duration": 36,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "Lo mejor de Starship vuelo 16: El Santo Grial de la Coheteria",
+  "views": 140509,
+  "url": "https://www.youtube.com/watch?v=6Z8_e6O8T9k",
+  "duration": 535,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "[EN DIRECTO]: ATRAPADO de la Starship de SpaceX (Vuelo 16)",
+  "views": 422610,
+  "url": "https://www.youtube.com/watch?v=WTZJauL9b2k",
+  "duration": 39667,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16 - 2º INTENTO)",
+  "views": 366766,
+  "url": "https://www.youtube.com/watch?v=eEcda49ZWD8",
+  "duration": 38596,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "SpaceX atrapa el cohete SuperHeavy fallando un motor!",
+  "views": 167447,
+  "url": "https://www.youtube.com/watch?v=w5HjJxvHBys",
+  "duration": 501,
+  "published": "2026-12-22"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16)",
+  "views": 214686,
+  "url": "https://www.youtube.com/watch?v=OgoM34g3F0E",
+  "duration": 7172,
+  "published": "2026-12-20"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "El día que cumplí el sueño de mi vida",
+  "views": 462190,
+  "url": "https://www.youtube.com/watch?v=Gtc1bKSbDiA",
+  "duration": 180,
+  "published": "2026-12-17"
+ },
+ {
+  "channel": "Control de Misión",
+  "title": "Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)",
+  "views": 215591,
+  "url": "https://www.youtube.com/watch?v=2pf0rHxRcWs",
+  "duration": 512,
+  "published": "2026-12-15"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Piloto foi sugado do avião a 5.000m e sobreviveu #curiosidades #historia",
+  "views": 1128,
+  "url": "https://www.youtube.com/watch?v=1sai_hL7IsY",
+  "duration": 70,
+  "published": "2026-12-30"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Vídeo completo no canal #militar #curiosidades #wikivikiclips",
+  "views": 10392,
+  "url": "https://www.youtube.com/watch?v=-94Zu4ygA68",
+  "duration": 54,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Morte Branca: o atirador mais temido da história",
+  "views": 17628,
+  "url": "https://www.youtube.com/watch?v=mIMo2frMV0Q",
+  "duration": 284,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Viacheslav Kovalskyi e o recorde de 3.800m na Ucrânia #curiosidades #historia",
+  "views": 39394,
+  "url": "https://www.youtube.com/watch?v=NKi2XOGNwhw",
+  "duration": 24,
   "published": "2026-12-28"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Cuba anuncia la ruptura de relaciones diplomáticas con EE.UU.",
-  "views": 69736,
-  "url": "https://www.youtube.com/watch?v=GprTwXZhN7Q",
-  "duration": 33,
+  "channel": "WikiViki Clips",
+  "title": "A caçada mortal do atirador Pena Branca",
+  "views": 33885,
+  "url": "https://www.youtube.com/watch?v=7-ZzR7EVh9c",
+  "duration": 35,
   "published": "2026-12-28"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "La televisión estatal cubana confirma el ataque de EE.UU.",
-  "views": 40041,
-  "url": "https://www.youtube.com/watch?v=nk-8wqV8f7g",
-  "duration": 40,
+  "channel": "WikiViki Clips",
+  "title": "Atirador canadense e o recorde de 3.540m no Iraque #curiosidades #historia  #curiosidadeshistoricas",
+  "views": 33941,
+  "url": "https://www.youtube.com/watch?v=ISgCS_XyGAo",
+  "duration": 21,
+  "published": "2026-12-27"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Craig Harrison e o recorde de 2.475m no Afeganistão #curiosidades #historia",
+  "views": 5785,
+  "url": "https://www.youtube.com/watch?v=AI0f4MMOfOo",
+  "duration": 32,
+  "published": "2026-12-26"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Pena Branca contra Cobra: o duelo dos atiradores no Vietnã",
+  "views": 121348,
+  "url": "https://www.youtube.com/watch?v=Fw34gqYs5QE",
+  "duration": 314,
+  "published": "2026-12-26"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Menina de 17 anos caiu de 3 km e sobreviveu 11 dias na Amazônia #curiosidades #historia",
+  "views": 975426,
+  "url": "https://www.youtube.com/watch?v=Hkadw7_8x6M",
+  "duration": 131,
+  "published": "2026-12-25"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "8 marinheiros de um submarino explodiram um trem  #curiosidades #curiosidadeshistoricas",
+  "views": 14637,
+  "url": "https://www.youtube.com/watch?v=MWSqvrqx4jQ",
+  "duration": 60,
+  "published": "2026-12-24"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "O Instante Mortal Entre Hathcock e o Cobra #curiosidades #historias #carloshathcock",
+  "views": 38753,
+  "url": "https://www.youtube.com/watch?v=d4zM_3uuzBI",
+  "duration": 8,
+  "published": "2026-12-23"
+ },
+ {
+  "channel": "WikiViki Clips",
+  "title": "Cena de cinema",
+  "views": 6530,
+  "url": "https://www.youtube.com/watch?v=4MkAdZ4yE0U",
+  "duration": 72,
+  "published": "2026-12-23"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Qué convirtió a ADOLF en uno de los hombres más CRUELES de la HISTORIA? | Documental",
+  "views": 3175880,
+  "url": "https://www.youtube.com/watch?v=o9U0vYjaYH0",
+  "duration": 5882,
   "published": "2026-12-28"
  },
  {
-  "channel": "BBC News Mundo",
-  "title": "Cubanos en Miami celebran el ataque de EE.UU. contra Cuba",
-  "views": 53499,
-  "url": "https://www.youtube.com/watch?v=RayAttz3-To",
-  "duration": 50,
-  "published": "2026-12-28"
+  "channel": "Dieck Docs",
+  "title": "El HOMBRE que arruinó la vida del NIÑO más famoso del mundo | Macaulay Culkin | Documental",
+  "views": 5180110,
+  "url": "https://www.youtube.com/watch?v=pFLJuX-yJDQ",
+  "duration": 2431,
+  "published": "2026-12-24"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Cómo ROBERT PATTINSON logró ESCAPAR de su papel de VAMPIRO? | Documental",
+  "views": 1528920,
+  "url": "https://www.youtube.com/watch?v=Fm8Cy86vpYg",
+  "duration": 2505,
+  "published": "2026-12-23"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Por qué un asesinato despertó tanta SIMPATÍA? | Luigi Mangione | Documental",
+  "views": 2965255,
+  "url": "https://www.youtube.com/watch?v=Qk26HpZiBE0",
+  "duration": 2239,
+  "published": "2026-12-21"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Qué había ANTES de SANTA CLAUS? | Documental",
+  "views": 4330071,
+  "url": "https://www.youtube.com/watch?v=dNw3guu7NjI",
+  "duration": 1693,
+  "published": "2026-12-19"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Cómo convertir una RELIGIÓN en un ARMA POLÍTICA? | Dune | Documental",
+  "views": 1661891,
+  "url": "https://www.youtube.com/watch?v=IFagZoUsCzI",
+  "duration": 3002,
+  "published": "2026-12-18"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Por qué HARRY POTTER se volvió tan OSCURO? | Documental",
+  "views": 2273112,
+  "url": "https://www.youtube.com/watch?v=bM8wPXECbeU",
+  "duration": 2685,
+  "published": "2026-12-17"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Cómo un personaje que ODIABA la NAVIDAD terminó representándola? | El Grinch | Documental",
+  "views": 2911979,
+  "url": "https://www.youtube.com/watch?v=H6kAuoV6oYs",
+  "duration": 2855,
+  "published": "2026-12-16"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿La VIRGEN DE GUADALUPE fue utilizada para CONTROLAR a MÉXICO? | Documental",
+  "views": 3280617,
+  "url": "https://www.youtube.com/watch?v=yDfqaYPRctY",
+  "duration": 2631,
+  "published": "2026-12-12"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Por qué AKIRA TORIYAMA quería TERMINAR DRAGON BALL? | Documental",
+  "views": 2933412,
+  "url": "https://www.youtube.com/watch?v=ViZK8aGkUq4",
+  "duration": 2925,
+  "published": "2026-12-11"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Cómo MARVEL terminó DESTRUYENDO su propio ÉXITO? | Documental",
+  "views": 3262570,
+  "url": "https://www.youtube.com/watch?v=jVbrTxTKPk0",
+  "duration": 3051,
+  "published": "2026-12-09"
+ },
+ {
+  "channel": "Dieck Docs",
+  "title": "¿Por qué ser ZENDAYA es su PAPEL más DIFÍCIL? | Documental",
+  "views": 2545621,
+  "url": "https://www.youtube.com/watch?v=qojWyr9ImJQ",
+  "duration": 3316,
+  "published": "2026-12-06"
  },
  {
   "channel": "Historias Codificadas",
   "title": "Bernardo de Gálvez: el español que tiene su retrato en el Capitolio de Estados Unidos",
-  "views": 560,
+  "views": 561,
   "url": "https://www.youtube.com/watch?v=LHcGCDnpJhA",
   "duration": 78,
   "published": "2026-12-02"
@@ -618,7 +938,7 @@
  {
   "channel": "Historias Codificadas",
   "title": "Los tercios iban a Flandes andando desde Italia (el Camino Español)",
-  "views": 1878,
+  "views": 1879,
   "url": "https://www.youtube.com/watch?v=ti2GYDNu0hg",
   "duration": 71,
   "published": "2026-11-28"
@@ -626,7 +946,7 @@
  {
   "channel": "Historias Codificadas",
   "title": "Colón tiene dos tumbas: una en Sevilla y otra en Santo Domingo",
-  "views": 2797,
+  "views": 2800,
   "url": "https://www.youtube.com/watch?v=Nf7qdUn5-Gg",
   "duration": 84,
   "published": "2026-11-27"
@@ -672,521 +992,9 @@
   "published": "2026-11-21"
  },
  {
-  "channel": "CienciaX",
-  "title": "Cómo Barcelona estuvo a punto de quedarse sin agua",
-  "views": 25155,
-  "url": "https://www.youtube.com/watch?v=Mf5kBJWuHcQ",
-  "duration": 1300,
-  "published": "2026-12-01"
- },
- {
-  "channel": "CienciaX",
-  "title": "Por qué la laguna más grande de España se está muriendo",
-  "views": 18058,
-  "url": "https://www.youtube.com/watch?v=BYIS6UU_ujU",
-  "duration": 1274,
-  "published": "2026-11-30"
- },
- {
-  "channel": "CienciaX",
-  "title": "Cómo Madrid enterró una autopista bajo su río",
-  "views": 89179,
-  "url": "https://www.youtube.com/watch?v=U-wU09Vle7I",
-  "duration": 1293,
-  "published": "2026-11-29"
- },
- {
-  "channel": "CienciaX",
-  "title": "Por qué el río de Sevilla en realidad no es un río",
-  "views": 258357,
-  "url": "https://www.youtube.com/watch?v=BqQTxtcx47Q",
-  "duration": 1303,
-  "published": "2026-11-28"
- },
- {
-  "channel": "CienciaX",
-  "title": "El valle de España donde brota sal del suelo a 100 km del mar",
-  "views": 110403,
-  "url": "https://www.youtube.com/watch?v=SjodBMsLy9I",
-  "duration": 1272,
-  "published": "2026-11-27"
- },
- {
-  "channel": "CienciaX",
-  "title": "Por qué las calles de Barcelona son cuadrados perfectos con las esquinas cortadas",
-  "views": 533009,
-  "url": "https://www.youtube.com/watch?v=N_5YnjhkFHw",
-  "duration": 1292,
-  "published": "2026-11-26"
- },
- {
-  "channel": "CienciaX",
-  "title": "El tribunal de hace 1.000 años que decide quién riega en Valencia",
-  "views": 15341,
-  "url": "https://www.youtube.com/watch?v=kXWKll-apJ8",
-  "duration": 1312,
-  "published": "2026-11-25"
- },
- {
-  "channel": "CienciaX",
-  "title": "El canal de 200 km que España construyó en medio de la nada",
-  "views": 171462,
-  "url": "https://www.youtube.com/watch?v=4wwDn4k_M84",
-  "duration": 1267,
-  "published": "2026-11-24"
- },
- {
-  "channel": "CienciaX",
-  "title": "Por qué Andorra no es ni española ni francesa",
-  "views": 173293,
-  "url": "https://www.youtube.com/watch?v=ZYo0sLtUkiM",
-  "duration": 1371,
-  "published": "2026-11-23"
- },
- {
-  "channel": "CienciaX",
-  "title": "Por qué Portugal se separó de España",
-  "views": 5618,
-  "url": "https://www.youtube.com/watch?v=54B2Y8HZ--Q",
-  "duration": 1357,
-  "published": "2026-11-22"
- },
- {
-  "channel": "CienciaX",
-  "title": "El mar de agua dulce escondido bajo Madrid",
-  "views": 195019,
-  "url": "https://www.youtube.com/watch?v=0ZFKRPaM458",
-  "duration": 1240,
-  "published": "2026-11-21"
- },
- {
-  "channel": "CienciaX",
-  "title": "La bahía de España que desapareció bajo casi 60 millones de toneladas de residuos",
-  "views": 207491,
-  "url": "https://www.youtube.com/watch?v=uKLnN31_DHw",
-  "duration": 1299,
-  "published": "2026-11-20"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Bicycle 🚲",
-  "views": 2555909,
-  "url": "https://www.youtube.com/watch?v=NrcapBAAzUw",
-  "duration": 86,
-  "published": "2026-12-29"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Burger 🍔",
-  "views": 1838211,
-  "url": "https://www.youtube.com/watch?v=wKNcyVADkXQ",
-  "duration": 75,
-  "published": "2026-12-28"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Cruise Ship 🚢🎢",
-  "views": 2312079,
-  "url": "https://www.youtube.com/watch?v=TAJyyqzfIEI",
-  "duration": 88,
-  "published": "2026-12-27"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Warship 🚢⚓",
-  "views": 20267090,
-  "url": "https://www.youtube.com/watch?v=CDr8qFVuA3s",
-  "duration": 84,
-  "published": "2026-12-26"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Complete Evolution of the Tank",
-  "views": 651550,
-  "url": "https://www.youtube.com/watch?v=x-atFeAW7VA",
-  "duration": 846,
-  "published": "2026-12-25"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Passenger Plane 🛫",
-  "views": 8840555,
-  "url": "https://www.youtube.com/watch?v=LfTU1mWzHRk",
-  "duration": 87,
-  "published": "2026-12-25"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Fighter Jet ✈️",
-  "views": 8893393,
-  "url": "https://www.youtube.com/watch?v=sOJ9X0YPbbw",
-  "duration": 85,
-  "published": "2026-12-24"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "A Detailed Modern Reconstruction of How the Twin Towers Collapsed on 9/11",
-  "views": 7441928,
-  "url": "https://www.youtube.com/watch?v=QMHAh-BA2vU",
-  "duration": 1216,
-  "published": "2026-12-24"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Crane 🏗️",
-  "views": 2858056,
-  "url": "https://www.youtube.com/watch?v=vX-qyAJj4WU",
-  "duration": 85,
-  "published": "2026-12-23"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of the Train 🚂⚡",
-  "views": 3192260,
-  "url": "https://www.youtube.com/watch?v=_YMloiLaO-4",
-  "duration": 86,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "The Evolution of Tank 🪖🛡️",
-  "views": 9894090,
-  "url": "https://www.youtube.com/watch?v=ukI6s_isQus",
-  "duration": 85,
-  "published": "2026-12-21"
- },
- {
-  "channel": "Denis Shmalts",
-  "title": "What's Inside Kim Jong Un’s Armored Train?",
-  "views": 2627905,
-  "url": "https://www.youtube.com/watch?v=AcLFqMT2Clw",
-  "duration": 61,
-  "published": "2026-12-21"
- },
- {
-  "channel": "Antevum Documentary",
-  "title": "Ancient Engineering: How Were 89 Monumental Works Built Without Engines? | Full Documentary",
-  "views": 125786,
-  "url": "https://www.youtube.com/watch?v=IyQx_wzw-1Y",
-  "duration": 6074,
-  "published": "2026-12-13"
- },
- {
-  "channel": "Antevum Documentary",
-  "title": "The Chernobyl Tragedy: The Test That Emptied a City of 50,000 People | Full Documentary",
-  "views": 1444,
-  "url": "https://www.youtube.com/watch?v=WdnWum8Lrls",
-  "duration": 3606,
-  "published": "2026-12-06"
- },
- {
-  "channel": "Antevum Documentary",
-  "title": "The Ice Age: How Did the First Humans Survive the Longest Winter? | Full Documentary",
-  "views": 149268,
-  "url": "https://www.youtube.com/watch?v=5C64U29ShCw",
-  "duration": 3274,
-  "published": "2026-11-29"
- },
- {
-  "channel": "Antevum Documentary",
-  "title": "The Destruction of Pompeii: How Did a City Vanish in 24 Hours? | Full Documentary",
-  "views": 768123,
-  "url": "https://www.youtube.com/watch?v=ETfx6qBYgq0",
-  "duration": 3239,
-  "published": "2026-11-17"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Javier de Nicoló, el sacerdote italiano que sacó de la calle a miles de niños en Bogotá",
-  "views": 14976,
-  "url": "https://www.youtube.com/watch?v=o7nZGZ1ABsA",
-  "duration": 176,
-  "published": "2026-12-30"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Recibía en su casa solo a los niños que se iban a morir (Mohamed Bzeek, padre de acogida)",
-  "views": 200973,
-  "url": "https://www.youtube.com/watch?v=5cJswG8abDE",
-  "duration": 180,
-  "published": "2026-12-29"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Larry Stewart, el Papá Noel secreto que durmió en su carro y regaló más de 1,3 millones de dólares",
-  "views": 337341,
-  "url": "https://www.youtube.com/watch?v=bIFkf9h-JH8",
-  "duration": 179,
-  "published": "2026-12-28"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Gracias a esta mujer hoy puedes manejar un carro: Bertha Benz y la primera prueba de manejo",
-  "views": 20857,
-  "url": "https://www.youtube.com/watch?v=aAJalmoL28k",
-  "duration": 179,
-  "published": "2026-12-27"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "¿Por qué la Navidad es el 25 de diciembre? Cuándo nació Jesús y de dónde salió Papá Noel",
-  "views": 73918,
-  "url": "https://www.youtube.com/watch?v=PFSHwXhwwQc",
-  "duration": 171,
-  "published": "2026-12-24"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Maru Mancipe: la mujer de Chía que convirtió su casa en una fundación para niños pobres",
-  "views": 87750,
-  "url": "https://www.youtube.com/watch?v=5uxAdaYPX6c",
-  "duration": 171,
-  "published": "2026-12-24"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Jessica Cox: nació sin brazos y es la primera mujer piloto que vuela un avión con los pies",
-  "views": 172535,
-  "url": "https://www.youtube.com/watch?v=wIlwXPSiXmM",
-  "duration": 177,
-  "published": "2026-12-23"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Subió el Huayna Potosí con pollera a los 50 y así nacieron las Cholitas Escaladoras (Lidia Huayllas)",
-  "views": 334313,
-  "url": "https://www.youtube.com/watch?v=yDGbAqF6UIY",
-  "duration": 178,
-  "published": "2026-12-22"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Frank Sin Límites: pasó seis años preso y hoy saca jóvenes de la calle y las drogas en Antioquia",
-  "views": 2243228,
-  "url": "https://www.youtube.com/watch?v=pCbPSaSeJ9w",
-  "duration": 177,
-  "published": "2026-12-21"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Margarita Barrientos: empezó con mate cocido para 15 niños y hoy alimenta a miles en Los Piletones",
-  "views": 192554,
-  "url": "https://www.youtube.com/watch?v=Qktwwk4tS7U",
-  "duration": 178,
-  "published": "2026-12-20"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Vito Fiorino: el carpintero que rescató a 47 migrantes en Lampedusa con un bote para 9 personas",
-  "views": 965825,
-  "url": "https://www.youtube.com/watch?v=cgs2c9qchdY",
-  "duration": 176,
-  "published": "2026-12-19"
- },
- {
-  "channel": "LuchoBranding",
-  "title": "Aslan con voz de Meryl Streep: el león de Narnia que representa a Jesucristo | El sobrino del mago",
-  "views": 292040,
-  "url": "https://www.youtube.com/watch?v=HCsxCCP7Gt4",
-  "duration": 164,
-  "published": "2026-12-18"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "🔴 EN VIVO: Investigación 24/7",
-  "views": 20711,
-  "url": "https://www.youtube.com/watch?v=1O4BiVQ54dQ",
-  "duration": 0,
-  "published": "2026-12-21"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "Buceando Bajo El Polo Norte con Will Smith | De Polo a Polo con Will Smith | Nat Geo en Español",
-  "views": 317940,
-  "url": "https://www.youtube.com/watch?v=dd-QTEiVPyU",
-  "duration": 2226,
-  "published": "2026-12-27"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "Estrellas de Karaoke y Vinos sin Enfoque | Alerta Aeropuerto Megaepisodio",
-  "views": 50922,
-  "url": "https://www.youtube.com/watch?v=pnAtq2Pl90M",
-  "duration": 7920,
-  "published": "2026-12-26"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "Secretos Sagrados | La Historia de Dios  | Nat Geo en Español",
-  "views": 149949,
-  "url": "https://www.youtube.com/watch?v=kN0GJIOc1_g",
-  "duration": 2843,
-  "published": "2026-12-25"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "El Gran Diluvio de Noé (Episodio Completo) | Tesoros Perdidos de La Biblia | Nat Geo en Español",
-  "views": 261992,
-  "url": "https://www.youtube.com/watch?v=sB81Ivaeph0",
-  "duration": 2658,
-  "published": "2026-12-20"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "Contrabando en el Menú (Episodio Completo) | Traficantes: Estados Unidos",
-  "views": 172033,
-  "url": "https://www.youtube.com/watch?v=EaACAvI4TJ4",
-  "duration": 2646,
-  "published": "2026-12-19"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "¡Vengadores, Unidos! Megaepisodio | Nat Geo en Español",
-  "views": 22160,
-  "url": "https://www.youtube.com/watch?v=lalYCOW1AlQ",
-  "duration": 7787,
-  "published": "2026-12-18"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "¿Quién Es el Diablo? (Episodio Completo) | La Historia de Dios  | Nat Geo en Español",
-  "views": 1428846,
-  "url": "https://www.youtube.com/watch?v=QA3RKu-WiS0",
-  "duration": 2843,
-  "published": "2026-12-13"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "La Ley de la Selva (Episodio Completo) | Planeta Hostil | Nat Geo en Español",
-  "views": 810561,
-  "url": "https://www.youtube.com/watch?v=8sRHO9DmKKw",
-  "duration": 2843,
-  "published": "2026-12-12"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "¡Eso no es un Adorno de Halloween! (Episodio Completo) | Traficantes: Estados Unidos",
-  "views": 80132,
-  "url": "https://www.youtube.com/watch?v=UOdoYvm4lMo",
-  "duration": 2646,
-  "published": "2026-12-11"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "¿La Cuidad del Pecado? (Episodio Completo) | Tesoros Perdidos de la Biblia | Nat Geo en Español",
-  "views": 225412,
-  "url": "https://www.youtube.com/watch?v=gJtl4ggUUx0",
-  "duration": 2658,
-  "published": "2026-12-06"
- },
- {
-  "channel": "Nat Geo en Español",
-  "title": "Rodney King: El Juicio que Incendió Los Ángeles | Documental Completo",
-  "views": 84764,
-  "url": "https://www.youtube.com/watch?v=KjeIs10kY2s",
-  "duration": 6806,
-  "published": "2026-12-05"
- },
- {
-  "channel": "Control de Misión",
-  "title": "La IA ha visto algo increíble en esta foto de Apolo 8",
-  "views": 187572,
-  "url": "https://www.youtube.com/watch?v=FL4y_iWEZ30",
-  "duration": 77,
-  "published": "2026-12-29"
- },
- {
-  "channel": "Control de Misión",
-  "title": "El audio más raro de la NASA",
-  "views": 254071,
-  "url": "https://www.youtube.com/watch?v=Y9oxIs01zzI",
-  "duration": 100,
-  "published": "2026-12-24"
- },
- {
-  "channel": "Control de Misión",
-  "title": "Lo que Neil Armstrong se llevó de la Luna",
-  "views": 824275,
-  "url": "https://www.youtube.com/watch?v=1f2yFJJtWNk",
-  "duration": 99,
-  "published": "2026-12-23"
- },
- {
-  "channel": "Control de Misión",
-  "title": "El segundo paso del Santo Grial de la coheteria: Atrapar la nave ✅ #Starship #Vuelo16",
-  "views": 83726,
-  "url": "https://www.youtube.com/watch?v=OSZkOHJhn1U",
-  "duration": 49,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "El primer paso del Santo Grial de la coheteria",
-  "views": 41012,
-  "url": "https://www.youtube.com/watch?v=PULjOqpYSto",
-  "duration": 36,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "Lo mejor de Starship vuelo 16: El Santo Grial de la Coheteria",
-  "views": 140386,
-  "url": "https://www.youtube.com/watch?v=6Z8_e6O8T9k",
-  "duration": 535,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "[EN DIRECTO]: ATRAPADO de la Starship de SpaceX (Vuelo 16)",
-  "views": 422574,
-  "url": "https://www.youtube.com/watch?v=WTZJauL9b2k",
-  "duration": 39667,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16 - 2º INTENTO)",
-  "views": 366738,
-  "url": "https://www.youtube.com/watch?v=eEcda49ZWD8",
-  "duration": 38596,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "SpaceX atrapa el cohete SuperHeavy fallando un motor!",
-  "views": 167274,
-  "url": "https://www.youtube.com/watch?v=w5HjJxvHBys",
-  "duration": 501,
-  "published": "2026-12-22"
- },
- {
-  "channel": "Control de Misión",
-  "title": "[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16)",
-  "views": 214667,
-  "url": "https://www.youtube.com/watch?v=OgoM34g3F0E",
-  "duration": 7172,
-  "published": "2026-12-20"
- },
- {
-  "channel": "Control de Misión",
-  "title": "El día que cumplí el sueño de mi vida",
-  "views": 461967,
-  "url": "https://www.youtube.com/watch?v=Gtc1bKSbDiA",
-  "duration": 180,
-  "published": "2026-12-17"
- },
- {
-  "channel": "Control de Misión",
-  "title": "Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)",
-  "views": 215576,
-  "url": "https://www.youtube.com/watch?v=2pf0rHxRcWs",
-  "duration": 512,
-  "published": "2026-12-15"
- },
- {
   "channel": "Watch Historical Events",
   "title": "The Dinosaurs Had Hours Left #shorts",
-  "views": 807,
+  "views": 890,
   "url": "https://www.youtube.com/watch?v=uJe3VPyc6y4",
   "duration": 26,
   "published": "2026-12-26"
@@ -1194,7 +1002,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "The Night the Ocean Came Into New York City #shorts",
-  "views": 1100,
+  "views": 1105,
   "url": "https://www.youtube.com/watch?v=-957Jtph_Cg",
   "duration": 25,
   "published": "2026-12-26"
@@ -1202,7 +1010,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "Alaska Shook for Four and a Half Minutes. Then the Sea Came. #shorts",
-  "views": 1533,
+  "views": 1616,
   "url": "https://www.youtube.com/watch?v=YVYyZn9Qh7U",
   "duration": 24,
   "published": "2026-12-26"
@@ -1210,7 +1018,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "Hurricane Sandy: The Night the Ocean Came Into New York City, Hour by Hour",
-  "views": 16278,
+  "views": 16840,
   "url": "https://www.youtube.com/watch?v=sE2h4greJbM",
   "duration": 611,
   "published": "2026-12-25"
@@ -1218,7 +1026,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "Alaska 1964: The Night the Sea Caught Fire, Minute by Minute",
-  "views": 2218,
+  "views": 2374,
   "url": "https://www.youtube.com/watch?v=7jICKnKhyZE",
   "duration": 610,
   "published": "2026-12-24"
@@ -1226,7 +1034,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "The Day the Dinosaurs Died: Minute by Minute",
-  "views": 125554,
+  "views": 126872,
   "url": "https://www.youtube.com/watch?v=_000tSRTQiw",
   "duration": 602,
   "published": "2026-12-22"
@@ -1234,7 +1042,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "A Mile-Wide Tornado Hit a City of 50,000 #shorts",
-  "views": 6021,
+  "views": 6022,
   "url": "https://www.youtube.com/watch?v=mBvp9lyBva4",
   "duration": 32,
   "published": "2026-12-21"
@@ -1242,7 +1050,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "\"The Costliest Tornado in American History: Joplin 2011, Minute by Minute\"",
-  "views": 11413,
+  "views": 11598,
   "url": "https://www.youtube.com/watch?v=p5c-RPJdCZk",
   "duration": 748,
   "published": "2026-12-21"
@@ -1250,7 +1058,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "The Sea Pulled Back, Then It Came for 14 Countries: The 2004 Tsunami",
-  "views": 2230613,
+  "views": 2230978,
   "url": "https://www.youtube.com/watch?v=pMwBklXBXoM",
   "duration": 707,
   "published": "2026-12-15"
@@ -1258,7 +1066,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "Titanic: From the Iceberg to the Bottom in 2 Hours and 40 Minutes",
-  "views": 2214,
+  "views": 2222,
   "url": "https://www.youtube.com/watch?v=AUhIXdioPcc",
   "duration": 485,
   "published": "2026-12-15"
@@ -1266,7 +1074,7 @@
  {
   "channel": "Watch Historical Events",
   "title": "Hurricane Katrina: The Day the Walls Broke and New Orleans Went Underwater",
-  "views": 283894,
+  "views": 289532,
   "url": "https://www.youtube.com/watch?v=Yt5avSwt_fM",
   "duration": 531,
   "published": "2026-12-15"
@@ -1274,9 +1082,201 @@
  {
   "channel": "Watch Historical Events",
   "title": "Japan Had the Strongest Tsunami Walls on Earth. The Wave Went Over Them. #shorts",
-  "views": 4393,
+  "views": 4395,
   "url": "https://www.youtube.com/watch?v=obK0VPdpd4Y",
   "duration": 34,
   "published": "2026-12-15"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Presidente de Panamá corrige a Trump por el Canal | BBC Mundo",
+  "views": 5502,
+  "url": "https://www.youtube.com/watch?v=s2pgR7g8V5c",
+  "duration": 38,
+  "published": "2026-12-30"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. | BBC Mundo",
+  "views": 28663,
+  "url": "https://www.youtube.com/watch?v=bWG_SClPORY",
+  "duration": 124,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "\"Mami, están bombardeando\": así vivieron los cubanos el ataque de EE.UU | BBC Mundo",
+  "views": 19353,
+  "url": "https://www.youtube.com/watch?v=D-Trq7bFaSM",
+  "duration": 101,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Díaz-Canel, tras el ataque de EE.UU. en Cuba: \"Un genocidio contra el pueblo cubano\"",
+  "views": 18893,
+  "url": "https://www.youtube.com/watch?v=wRzsoY6WETQ",
+  "duration": 51,
+  "published": "2026-12-29"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Simpatizantes del gobierno cubano repudian el ataque de EE.UU. en las calles",
+  "views": 46617,
+  "url": "https://www.youtube.com/watch?v=Dv3eOdEzWJM",
+  "duration": 53,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Las protestas en el mundo a favor de Cuba tras el ataque de EE.UU. #shorts",
+  "views": 38512,
+  "url": "https://www.youtube.com/watch?v=0helgQ6-OGg",
+  "duration": 33,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "“Lo que ningún presidente hizo, lo está haciendo Trump”",
+  "views": 20639,
+  "url": "https://www.youtube.com/watch?v=1efGOccUiTk",
+  "duration": 58,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Ataque de EE.UU a Cuba: qué puede pasar ahora y otras preguntas clave | BBC Mundo",
+  "views": 465766,
+  "url": "https://www.youtube.com/watch?v=Qqqt_abhKIY",
+  "duration": 476,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Cuba: \"algún día va a pasar algo... hasta que pasó\"",
+  "views": 26008,
+  "url": "https://www.youtube.com/watch?v=U-2ddbrrYKQ",
+  "duration": 57,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "“No hemos terminado”: Trump advierte de posibles nuevos ataques contra Cuba",
+  "views": 32165,
+  "url": "https://www.youtube.com/watch?v=7Z2WBlzDjjo",
+  "duration": 60,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "Cuba anuncia la ruptura de relaciones diplomáticas con EE.UU.",
+  "views": 69967,
+  "url": "https://www.youtube.com/watch?v=GprTwXZhN7Q",
+  "duration": 33,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "BBC News Mundo",
+  "title": "La televisión estatal cubana confirma el ataque de EE.UU.",
+  "views": 40261,
+  "url": "https://www.youtube.com/watch?v=nk-8wqV8f7g",
+  "duration": 40,
+  "published": "2026-12-28"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "🔴 EN VIVO: Investigación 24/7",
+  "views": 23311,
+  "url": "https://www.youtube.com/watch?v=1O4BiVQ54dQ",
+  "duration": 0,
+  "published": "2026-12-21"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "Buceando Bajo El Polo Norte con Will Smith | De Polo a Polo con Will Smith | Nat Geo en Español",
+  "views": 329038,
+  "url": "https://www.youtube.com/watch?v=dd-QTEiVPyU",
+  "duration": 2226,
+  "published": "2026-12-27"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "Estrellas de Karaoke y Vinos sin Enfoque | Alerta Aeropuerto Megaepisodio",
+  "views": 53261,
+  "url": "https://www.youtube.com/watch?v=pnAtq2Pl90M",
+  "duration": 7920,
+  "published": "2026-12-26"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "Secretos Sagrados | La Historia de Dios  | Nat Geo en Español",
+  "views": 152232,
+  "url": "https://www.youtube.com/watch?v=kN0GJIOc1_g",
+  "duration": 2843,
+  "published": "2026-12-25"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "El Gran Diluvio de Noé (Episodio Completo) | Tesoros Perdidos de La Biblia | Nat Geo en Español",
+  "views": 262983,
+  "url": "https://www.youtube.com/watch?v=sB81Ivaeph0",
+  "duration": 2658,
+  "published": "2026-12-20"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "Contrabando en el Menú (Episodio Completo) | Traficantes: Estados Unidos",
+  "views": 173738,
+  "url": "https://www.youtube.com/watch?v=EaACAvI4TJ4",
+  "duration": 2646,
+  "published": "2026-12-19"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "¡Vengadores, Unidos! Megaepisodio | Nat Geo en Español",
+  "views": 22386,
+  "url": "https://www.youtube.com/watch?v=lalYCOW1AlQ",
+  "duration": 7787,
+  "published": "2026-12-18"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "¿Quién Es el Diablo? (Episodio Completo) | La Historia de Dios  | Nat Geo en Español",
+  "views": 1433538,
+  "url": "https://www.youtube.com/watch?v=QA3RKu-WiS0",
+  "duration": 2843,
+  "published": "2026-12-13"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "La Ley de la Selva (Episodio Completo) | Planeta Hostil | Nat Geo en Español",
+  "views": 812595,
+  "url": "https://www.youtube.com/watch?v=8sRHO9DmKKw",
+  "duration": 2843,
+  "published": "2026-12-12"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "¡Eso no es un Adorno de Halloween! (Episodio Completo) | Traficantes: Estados Unidos",
+  "views": 80438,
+  "url": "https://www.youtube.com/watch?v=UOdoYvm4lMo",
+  "duration": 2646,
+  "published": "2026-12-11"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "¿La Cuidad del Pecado? (Episodio Completo) | Tesoros Perdidos de la Biblia | Nat Geo en Español",
+  "views": 226225,
+  "url": "https://www.youtube.com/watch?v=gJtl4ggUUx0",
+  "duration": 2658,
+  "published": "2026-12-06"
+ },
+ {
+  "channel": "Nat Geo en Español",
+  "title": "Rodney King: El Juicio que Incendió Los Ángeles | Documental Completo",
+  "views": 84927,
+  "url": "https://www.youtube.com/watch?v=KjeIs10kY2s",
+  "duration": 6806,
+  "published": "2026-12-05"
  }
 ]

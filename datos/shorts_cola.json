@@ -1377,7 +1377,7 @@
    "id": "andes-1972_10-12",
    "video": "andes-1972",
    "asset": "andes-1972_10-12.mp4",
-   "titulo": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts",
+   "titulo": "El rescate los dio por muertos a los 8 días. Sobrevivieron 72 en los Andes #Shorts",
    "descripcion": "La búsqueda del vuelo 571 se canceló con supervivientes en la montaña.",
    "tags": [
     "Andes 1972",
@@ -1391,13 +1391,14 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:03Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts"
   },
   {
    "id": "andes-1972_15-16",
    "video": "andes-1972",
    "asset": "andes-1972_15-16.mp4",
-   "titulo": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts",
+   "titulo": "Sobrevivieron al choque y un alud los enterró: 8 muertos en una sola noche #Shorts",
    "descripcion": "Andes, 29 de octubre de 1972.",
    "tags": [
     "Andes 1972",
@@ -1411,7 +1412,8 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:05Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts"
   },
   {
    "id": "andes-1972_20-22",

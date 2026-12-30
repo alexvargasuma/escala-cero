@@ -1188,7 +1188,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:04Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "RqVEAOD2pT8",
+   "slot": "2026-12-31T15:00:00Z",
+   "subido_el": "2026-12-30T00:55:58Z"
   },
   {
    "id": "tsunami-japon-2011_21-22",
@@ -1254,7 +1257,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:05Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "NtNUmSqNUHY",
+   "slot": "2026-12-31T18:00:00Z",
+   "subido_el": "2026-12-30T00:55:58Z"
   },
   {
    "id": "tsunami-japon-2011_01-02",
@@ -1321,8 +1327,11 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-28T19:00:06Z",
-   "estado": "pendiente",
-   "titulo_original": "La ola se detuvo a unos 100 metros de la piedra #Shorts"
+   "estado": "subido",
+   "titulo_original": "La ola se detuvo a unos 100 metros de la piedra #Shorts",
+   "yt_id": "RwYGe1RHgLo",
+   "slot": "2027-01-01T07:30:00Z",
+   "subido_el": "2026-12-30T00:55:58Z"
   },
   {
    "id": "tsunami-japon-2011_23-23",
@@ -1482,7 +1491,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "M1kjpEnSXU4",
+   "slot": "2027-01-01T15:00:00Z",
+   "subido_el": "2026-12-30T00:55:58Z"
   },
   {
    "id": "andes-1972_13-14",

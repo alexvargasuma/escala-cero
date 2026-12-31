@@ -1674,8 +1674,8 @@
    "id": "ano-536_01-02",
    "video": "ano-536",
    "asset": "ano-536_01-02.mp4",
-   "titulo": "Esta es la historia real de aquel año, y del culpable que nadie encontró en 1.500 años #Shorts",
-   "descripcion": "Esta es la historia real de aquel año, y del culpable que nadie encontró en 1.500 años.\n\nUn desastre real, contado en menos de un minuto.",
+   "titulo": "Un historiador de Harvard cree que el 536 fue el peor año de la historia para estar vivo #Shorts",
+   "descripcion": "Un historiador de Harvard cree que el 536 fue el peor año de la historia para estar vivo.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "año 536",
     "el peor año de la historia",
@@ -1688,14 +1688,15 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "Esta es la historia real de aquel año, y del culpable que nadie encontró en 1.500 años #Shorts"
   },
   {
    "id": "ano-536_22-23",
    "video": "ano-536",
    "asset": "ano-536_22-23.mp4",
-   "titulo": "Si alguien te dice que este es el peor año de la historia, háblale del 536 #Shorts",
-   "descripcion": "Si alguien te dice que este es el peor año de la historia, háblale del 536.\n\nUn desastre real, contado en menos de un minuto.",
+   "titulo": "Europa tardó un siglo en recuperarse del 536, y el plomo del hielo lo demuestra #Shorts",
+   "descripcion": "Europa tardó un siglo en recuperarse del 536, y el plomo del hielo lo demuestra.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "año 536",
     "el peor año de la historia",
@@ -1708,7 +1709,8 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "Si alguien te dice que este es el peor año de la historia, háblale del 536 #Shorts"
   },
   {
    "id": "yungay-1970_11-14",
@@ -1854,8 +1856,8 @@
    "id": "yungay-1970_22-23",
    "video": "yungay-1970",
    "asset": "yungay-1970_22-23.mp4",
-   "titulo": "A Yungay la avisaron ocho años antes, y nadie quiso escuchar #Shorts",
-   "descripcion": "A Yungay la avisaron ocho años antes, y nadie quiso escuchar.\n\nUn desastre real, contado en menos de un minuto.",
+   "titulo": "Hoy está prohibido excavar en Yungay: toda la ciudad es un cementerio #Shorts",
+   "descripcion": "Hoy está prohibido excavar en Yungay: toda la ciudad es un cementerio.\n\nUn desastre real, contado en menos de un minuto.",
    "tags": [
     "Yungay 1970",
     "Huascarán",
@@ -1868,7 +1870,8 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2027-01-02T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "titulo_original": "A Yungay la avisaron ocho años antes, y nadie quiso escuchar #Shorts"
   }
  ]
 }

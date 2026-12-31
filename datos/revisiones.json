@@ -306,96 +306,86 @@
  },
  {
   "nombre": "ano-536_03-05",
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 6.5,
-  "resumen": "La narración presenta buen ritmo y dicción clara, aunque con una entonación sintética evidente. El principal fallo reside en la recreación visual inicial de Constantinopla en el año 536, representada erróneamente con minaretes y arquitectura otomana de siglos posteriores.",
+  "nota": 6.8,
+  "resumen": "El audio presenta una narración sintética clara y con buena inteligibilidad y ambientación sonora. Sin embargo, al final la imagen no representa el sol azulado ni la ausencia de sombras que se describe en el texto.",
   "fidelidad": null,
   "problemas": [
    {
     "tipo": "imagen_no_cuadra",
-    "t": "00:01",
-    "cita": "Marzo de 536. Constantinopla...",
-    "gravedad": "alta",
-    "confianza": 0.95,
-    "propuesta": "Modificar la ilustración para mostrar arquitectura bizantina del siglo VI en lugar de mezquitas y minaretes otomanos (el islam no existía aún en el año 536)."
+    "t": "00:33",
+    "cita": "y el sol se ve de color azulado",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Mostrar una gradación de color o cielo con tonalidad azulada/grisácea tenue en lugar de la iluminación cálida y amarillenta mostrada en la animación."
    }
   ]
  },
  {
   "nombre": "ano-536_09-11",
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 6.8,
-  "resumen": "La narración es clara y mantiene buen ritmo dramático con ambientación sonora adecuada. No obstante, se aprecia la voz sintética y la representación visual de China muestra figuras y escenarios desérticos más propios de Oriente Medio.",
+  "nota": 9.0,
+  "resumen": "La narración es clara, expresiva y cuenta con una excelente ambientación sonora. Las ilustraciones acompañan adecuadamente los eventos históricos descritos sin problemas destacables de sincronización o mezcla.",
   "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:13",
-    "cita": "En una región del norte de China, las crónicas cuentan que muere más de la mitad de la gente.",
-    "gravedad": "media",
-    "confianza": 0.8,
-    "propuesta": "Utilizar personajes y paisajes acordes a la China del siglo VI en lugar de figuras con túnicas en dunas de arena desértica."
-   }
-  ]
+  "problemas": []
  },
  {
   "nombre": "ano-536_15-17",
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 6.8,
-  "resumen": "El vídeo explica con buena claridad y ritmo la investigación en los Alpes sobre la erupción volcánica del 536. La voz sintética es legible aunque carece de matices naturales, y la imagen generada por IA en la escena de perforación muestra herramientas deformes.",
+  "nota": 7.5,
+  "resumen": "El vídeo explica de forma clara y visualmente atractiva el hallazgo del núcleo de hielo que desveló la erupción volcánica del año 536. La narración es fluida aunque denota el uso de voz sintética, y la expresión 'cristal de volcán' resulta poco precisa frente al término técnico habitual.",
   "fidelidad": null,
-  "problemas": [
-   {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:11",
-    "cita": "científicos perforando con un cilindro/cubo amorfo con manivela",
-    "gravedad": "media",
-    "confianza": 0.9,
-    "propuesta": "Sustituir la ilustración generada por IA por una imagen o animación de un taladro testigo de hielo realista en lugar de ese artefacto extraño."
-   }
-  ]
+  "problemas": []
  },
  {
   "nombre": "ano-536_19-21",
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "modelo": "gemini-3.5-flash",
   "error": null,
   "nota": 6,
-  "resumen": "El audio es claro y bien locutado, aunque la voz sintética carece de dramatismo. Visualmente presenta anacronismos importantes en la generación de imágenes con IA para el siglo VI.",
+  "resumen": "El vídeo explica la llegada de la peste bubónica tras un periodo de intenso frío en el siglo VI. Aunque la narración y el audio son claros, la locución utiliza una voz sintética con entonación monótona y algunas imágenes generadas por IA muestran elementos fuera de época.",
   "fidelidad": null,
   "problemas": [
    {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:01",
-    "cita": "Ilustración de barcos en el siglo VI con chimeneas de vapor",
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Y el año 536 solo fue el principio...",
     "gravedad": "media",
-    "confianza": 0.95,
-    "propuesta": "Generar o sustituir la ilustración por embarcaciones antiguas acordes a la época del siglo VI (bizantinas/romanas) en lugar de barcos del siglo XIX."
+    "confianza": 0.9,
+    "propuesta": "Usar una voz humana o una voz sintética con mayor expresividad y matices emocionales para mantener el interés narrativo."
    }
   ]
  },
  {
   "nombre": "ano-536",
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 7.5,
-  "resumen": "El documental tiene una narración clara, fluida y una edición visual coherente y atractiva con estilo de animación ilustrada. La voz es sintética pero bien modulada, aunque se detectan pequeñas incongruencias en rótulos en pantalla respecto a la locución.",
+  "nota": 7,
+  "resumen": "El documental tiene una narración clara, bien estructurada y con buen ritmo divulgativo, aunque la locución denota ser sintética. A nivel visual destaca la estética uniforme, pero existen anacronismos notables en la vestimenta y arquitectura generada por IA.",
   "fidelidad": 1.0,
   "problemas": [
    {
     "tipo": "imagen_no_cuadra",
-    "t": "03:35",
-    "cita": "Rótulo dice '1.577 AÑOS SIN TANTO FRÍO'",
+    "t": "01:19",
+    "cita": "Hombre arrodillado en el campo vestido con vaqueros azules y cazadora contemporánea",
     "gravedad": "media",
     "confianza": 0.95,
-    "propuesta": "El gráfico en pantalla muestra inicialmente '1.577 AÑOS' y cambia rápido a '2.300', lo que genera una contradicción visual rápida con lo que dice la narración ('últimos 2.300 años'). Dejar fijo '2.300 años'."
+    "propuesta": "Sustituir la ilustración por una figura vestida con indumentaria de época medieval (siglo VI)."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "03:52",
+    "cita": "Callejón con persianas modernas y arquitectura del siglo XIX/XX para representar Constantinopla en el año 541",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Cambiar la escena por una representación arquitectónica fiel a la época bizantina en lugar de una calle mediterránea moderna."
    }
   ]
  }

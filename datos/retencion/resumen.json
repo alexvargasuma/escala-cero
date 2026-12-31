@@ -1,7 +1,39 @@
 {
- "actualizado": "2026-12-30T14:47:49.056998Z",
+ "actualizado": "2026-12-31T14:58:50.173499Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "X4ynSf_64Jg",
+   "titulo": "El tsunami de Japón rompió el hielo de la Antártida a 13.000 km #Shorts",
+   "publicado": "2026-12-31",
+   "duracion_s": 21,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "wge_i7loYk0",
+   "titulo": "El mayor milagro del tsunami de Japón: 570 alumnos corrieron y se salvaron todos #Shorts",
+   "publicado": "2026-12-30",
+   "duracion_s": 45,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "8fM-pgJ-MY0",
+   "titulo": "72 días en los Andes a 30 bajo cero: así sobrevivieron 16 de 45 (1972)",
+   "publicado": "2026-12-30",
+   "duracion_s": 273,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "8cLBJNWQ_Jk",
+   "titulo": "El agua subió hasta 40 metros, tan alto como un edificio de 13 pisos #Shorts",
+   "publicado": "2026-12-30",
+   "duracion_s": 24,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "rX7AtqJsgNg",
    "titulo": "Anunciaron olas de 6 metros y el agua subió hasta 40 #Shorts",
@@ -39,8 +71,11 @@
    "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
    "publicado": "2026-12-28",
    "duracion_s": 25,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -29.6,
+   "alerta_s3": false,
+   "final_pct": 45.6
   },
   {
    "id": "F8om1N_ViCI",
@@ -55,16 +90,22 @@
    "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
    "publicado": "2026-12-28",
    "duracion_s": 14,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -11.5,
+   "alerta_s3": false,
+   "final_pct": 34.6
   },
   {
    "id": "BKwIqL5RHxs",
    "titulo": "La falla más larga jamás registrada: 1.300 km de fondo marino se rompieron en 10 minutos #Shorts",
    "publicado": "2026-12-28",
    "duracion_s": 44,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -15.4,
+   "alerta_s3": false,
+   "final_pct": 38.5
   },
   {
    "id": "H3qi6jYpxZg",
@@ -73,9 +114,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -37.6,
+   "perdida_s3": -34.9,
    "alerta_s3": false,
-   "final_pct": 48.4
+   "final_pct": 45.5
   },
   {
    "id": "PLuQUt0j9CI",
@@ -84,9 +125,9 @@
    "duracion_s": 28,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -36.4,
+   "perdida_s3": -25.0,
    "alerta_s3": false,
-   "final_pct": 63.6
+   "final_pct": 56.2
   },
   {
    "id": "ewC0vPZmQdA",
@@ -125,8 +166,11 @@
    "titulo": "Una niña de 10 años salvó a 100 personas de un tsunami gracias a una clase de geografía #Shorts",
    "publicado": "2026-12-25",
    "duracion_s": 28,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -5.9,
+   "alerta_s3": false,
+   "final_pct": 41.2
   },
   {
    "id": "mO-IUkWr02Y",
@@ -135,9 +179,9 @@
    "duracion_s": 27,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -9.1,
+   "perdida_s3": -8.3,
    "alerta_s3": false,
-   "final_pct": 27.3
+   "final_pct": 25.0
   },
   {
    "id": "JuYCv1U_H_M",
@@ -157,9 +201,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -165.1,
+   "perdida_s3": -161.6,
    "alerta_s3": false,
-   "final_pct": 179.5
+   "final_pct": 175.6
   },
   {
    "id": "7oddNTCzEBY",
@@ -340,15 +384,15 @@
    "final_pct": 31.2
   },
   {
-   "id": "ssgT3U5ML7A",
-   "titulo": "Una ola de melaza de 8 metros mató a 21 personas en Boston (1919)",
-   "publicado": "2026-12-21",
-   "duracion_s": 248,
+   "id": "XWMmTppX9eE",
+   "titulo": "Olas de 46 metros: lo que de verdad mató en Krakatoa #Shorts",
+   "publicado": "2026-12-20",
+   "duracion_s": 34,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 2.2,
+   "perdida_s3": -25.0,
    "alerta_s3": false,
-   "final_pct": 21.1
+   "final_pct": 25.0
   },
   {
    "id": "0S8IOXi6Y7k",

@@ -1,13 +1,13 @@
 {
- "dia": 16,
+ "dia": 17,
  "semana": 3,
- "shorts_publicados_desde_inicio": 36,
+ "shorts_publicados_desde_inicio": 35,
  "meta_acumulada_shorts": 70,
- "shorts_en_cola": 24,
- "shorts_programados": 6,
- "vistas_shorts_total": 3735,
- "media_vistas_short": 103.8,
- "mediana_vistas_short": 25,
+ "shorts_en_cola": 20,
+ "shorts_programados": 8,
+ "vistas_shorts_total": 3635,
+ "media_vistas_short": 103.9,
+ "mediana_vistas_short": 14,
  "suscriptores": 26,
  "meta_semana": {
   "n": 3,
@@ -21,22 +21,22 @@
   {
    "id": "H3qi6jYpxZg",
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
-   "vistas": 1043
+   "vistas": 1046
   },
   {
    "id": "qw6iOPJ-Rzc",
    "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
-   "vistas": 696
+   "vistas": 697
   },
   {
    "id": "JhzRBTeGJ9k",
    "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
-   "vistas": 576
+   "vistas": 584
   },
   {
    "id": "Dr8NXGb0OlA",
    "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
-   "vistas": 355
+   "vistas": 363
   },
   {
    "id": "p-cf7pRIFSc",
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 36,
-   "media": 103.8
+   "shorts": 35,
+   "media": 103.9
   }
  }
 }

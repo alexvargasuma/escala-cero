@@ -17,3 +17,5 @@
 **Control de voz (29-dic).** Antes de montar, `voz_control.py` escucha cada escena. Si sobra algo (frase leída dos veces, instrucción de estilo en alto) lo recorta sin gastar cuota; si falta guion o la voz no es la de siempre, repite la escena, y si sigue mal el vídeo no se sube. Nació porque andes-1972 y ano-536 se subieron con esos fallos y la revisión de Gemini es solo informativa. Medir a mano: workflow «Control de voz».
 
 **Rehacer un vídeo ya subido y aún sin publicar.** Workflow «Producir vídeo» con `upload`, `reemplaza` (id anterior), `publish_at` y `rehacer_shorts` (cambia los MP4 de los Shorts pendientes). Para cambiar la imagen de una escena no basta con otro `prompt` (la caché va por número de escena): añadir `"version": "b"`.
+
+**Imágenes de época (31-dic).** En vídeos anteriores a 1900, escribir en cada `prompt` el siglo, la ropa y los edificios («sixth century», «hemp robes», «no minarets»). Sin eso, FLUX dibujó en el año 536 minaretes, barcos de vapor y un campesino con vaqueros.

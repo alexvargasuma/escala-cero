@@ -1371,7 +1371,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:01Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "_p-e7rnw4xs",
+   "slot": "2027-01-01T18:00:00Z",
+   "subido_el": "2026-12-31T00:35:44Z"
   },
   {
    "id": "andes-1972_10-12",
@@ -1391,8 +1394,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:03Z",
-   "estado": "pendiente",
-   "titulo_original": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts"
+   "estado": "subido",
+   "titulo_original": "Los buscaron desde el aire y eran invisibles: 72 días perdidos en los Andes #Shorts",
+   "yt_id": "gGVw7fRQwss",
+   "slot": "2027-01-02T15:00:00Z",
+   "subido_el": "2026-12-31T00:35:44Z"
   },
   {
    "id": "andes-1972_15-16",
@@ -1473,7 +1479,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:04Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "IvIixbzzR-Q",
+   "slot": "2027-01-02T18:00:00Z",
+   "subido_el": "2026-12-31T00:35:44Z"
   },
   {
    "id": "andes-1972_01-04",
@@ -1536,7 +1545,10 @@
    "manual": false,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:02Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "IoBGmt3DMeg",
+   "slot": "2027-01-02T07:30:00Z",
+   "subido_el": "2026-12-31T00:35:44Z"
   },
   {
    "id": "ano-536_03-05",

@@ -1,12 +1,30 @@
 [
  {
+  "id": "RqVEAOD2pT8",
+  "titulo": "Se rieron de su compuerta de 15 metros. En 2011 salvó a 3.000 personas #Shorts",
+  "privacidad": "public",
+  "publicado": "2026-12-31T15:00:24Z",
+  "dur": "PT23S",
+  "stats": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "resumen": [],
+  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
+  "fuentes": [],
+  "curva": []
+ },
+ {
   "id": "X4ynSf_64Jg",
   "titulo": "El tsunami de Japón rompió el hielo de la Antártida a 13.000 km #Shorts",
   "privacidad": "public",
   "publicado": "2026-12-31T07:30:08Z",
   "dur": "PT21S",
   "stats": {
-   "viewCount": "7",
+   "viewCount": "13",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -234,24 +252,6 @@
   "curva": []
  },
  {
-  "id": "RqVEAOD2pT8",
-  "titulo": "Se rieron de su compuerta de 15 metros. En 2011 salvó a 3.000 personas #Shorts",
-  "privacidad": "private",
-  "publicado": "2026-12-30T00:56:01Z",
-  "dur": "PT23S",
-  "stats": {
-   "viewCount": "0",
-   "likeCount": "0",
-   "dislikeCount": "0",
-   "favoriteCount": "0",
-   "commentCount": "0"
-  },
-  "resumen": [],
-  "impresiones": "error 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/availa'",
-  "fuentes": [],
-  "curva": []
- },
- {
   "id": "WrX2XwjuFUc",
   "titulo": "Una ciudad sepultada en 3 minutos: la avalancha más mortal de la historia (Yungay, 1970)",
   "privacidad": "private",
@@ -276,7 +276,7 @@
   "publicado": "2026-12-29T18:00:32Z",
   "dur": "PT24S",
   "stats": {
-   "viewCount": "2",
+   "viewCount": "4",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -2008,7 +2008,7 @@
   "publicado": "2026-12-27T18:00:16Z",
   "dur": "PT26S",
   "stats": {
-   "viewCount": "1046",
+   "viewCount": "1047",
    "likeCount": "17",
    "dislikeCount": "0",
    "favoriteCount": "0",

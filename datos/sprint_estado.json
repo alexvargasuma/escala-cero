@@ -1,12 +1,12 @@
 {
  "dia": 17,
  "semana": 3,
- "shorts_publicados_desde_inicio": 35,
+ "shorts_publicados_desde_inicio": 36,
  "meta_acumulada_shorts": 70,
  "shorts_en_cola": 20,
- "shorts_programados": 8,
- "vistas_shorts_total": 3635,
- "media_vistas_short": 103.9,
+ "shorts_programados": 7,
+ "vistas_shorts_total": 3644,
+ "media_vistas_short": 101.2,
  "mediana_vistas_short": 14,
  "suscriptores": 26,
  "meta_semana": {
@@ -21,7 +21,7 @@
   {
    "id": "H3qi6jYpxZg",
    "titulo": "El peor tsunami de la historia: el mar se retiró, fueron a mirar y murieron unos 230.000 #Shorts",
-   "vistas": 1046
+   "vistas": 1047
   },
   {
    "id": "qw6iOPJ-Rzc",
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 35,
-   "media": 103.9
+   "shorts": 36,
+   "media": 101.2
   }
  }
 }

@@ -388,5 +388,98 @@
     "propuesta": "Cambiar la escena por una representación arquitectónica fiel a la época bizantina en lugar de una calle mediterránea moderna."
    }
   ]
+ },
+ {
+  "nombre": "tangshan-1976_09-11",
+  "fecha": "2026-12-31",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "La narración es clara y coherente con las ilustraciones que recrean el terremoto de Tangshan. Sin embargo, la voz sintética mantiene un tono demasiado plano y neutro para la gravedad y dramatismo de los hechos.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "tangshan-1976_05-07",
+  "fecha": "2026-12-31",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "La locución es clara y comprensible, aunque presenta la cadencia monótona característica de una voz sintética generada por IA. A nivel visual, las ilustraciones ilustran bien la narración excepto en la escena de los animales, donde las ratas presentan deformidades anatómicas evidentes.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "00:16",
+    "cita": "las ratas corrían en grupo",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Regenerar la ilustración de las ratas, ya que tienen cuerpo de escarabajo con patas de insecto y cola de roedor debido a un artefacto de generación de IA."
+   }
+  ]
+ },
+ {
+  "nombre": "tangshan-1976_12-13",
+  "fecha": "2026-12-31",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "La narración se comprende con claridad y la ambientación visual acompaña adecuadamente el relato del desastre. No obstante, la voz en off presenta una cadencia sintética evidente y las figuras humanas en la animación exhiben leves deformaciones características de generación automática.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "tangshan-1976_15-17",
+  "fecha": "2026-12-31",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "El fragmento narra con claridad histórica el despliegue tras el terremoto y el impacto de la fuerte réplica. Sin embargo, la locución es marcadamente sintética y resta peso dramático al trágico relato.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "El gobierno envió a unos 100.000 soldados...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Utilizar un locutor humano o enriquecer la modulación y emotividad del sintetizador de voz para transmitir el tono dramático del documental."
+   }
+  ]
+ },
+ {
+  "nombre": "tangshan-1976",
+  "fecha": "2026-12-31",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "El relato histórico y la dicción son claros y precisos, siguiendo la cronología del desastre de Tangshan con corrección. Sin embargo, la locución sintética carece de la carga dramática necesaria para una tragedia de esta escala y aparecen algunas ilustraciones con artefactos de IA o metáforas visuales excesivamente surrealistas.",
+  "fidelidad": 0.997,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "A las 3:42 de la madrugada...",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "La voz es un sintetizador TTS con cadencia monótona y plana. Conviene utilizar un locutor humano o ajustar la modulación para transmitir la tensión y gravedad de la catástrofe."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "02:58",
+    "cita": "Sobre/carta gigante en primer plano frente a los soldados en fila",
+    "gravedad": "media",
+    "confianza": 0.9,
+    "propuesta": "Aparece un sobre de correo recortado y flotando en la esquina inferior derecha como metáfora visual forzada de la carta de rechazo internacional. Sustituir por una ilustración más integrada de ayuda humanitaria o diplomática."
+   },
+   {
+    "tipo": "imagen_no_cuadra",
+    "t": "03:47",
+    "cita": "Desierto infinito cubierto de camas con un soldado en medio",
+    "gravedad": "media",
+    "confianza": 0.8,
+    "propuesta": "La escena es excesivamente surrealista y desentona con el tono documental del resto del vídeo. Sustituir por una vista de cementerio conmemorativo, ruinas o listas de fallecidos."
+   }
+  ]
  }
 ]

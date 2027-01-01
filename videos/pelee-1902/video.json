@@ -1,0 +1,453 @@
+{
+ "id": "pelee-1902",
+ "title": "Una nube de fuego mató a 26.000 personas en 2 minutos: solo 2 sobrevivieron (Saint-Pierre, 1902)",
+ "description": "8 de mayo de 1902, 8:02 de la mañana. Una nube ardiente del volcán Pelée cubre Saint-Pierre, en Martinica, y mata en pocos minutos a unas 26.000 personas dentro de la ciudad (hasta 30.000 según otras cuentas). Los avisos estaban ahí, pero las autoridades dijeron que no había peligro.\n\n{chapters}\n\nFuentes: USGS, EARTH Magazine, Wikipedia. Las cifras de víctimas varían según la fuente.\nNarración e ilustraciones generadas con inteligencia artificial.",
+ "tags": [
+  "Saint-Pierre 1902",
+  "monte Pelée",
+  "Martinica",
+  "erupción volcánica",
+  "nube ardiente",
+  "desastres históricos",
+  "documental animado"
+ ],
+ "category_id": "27",
+ "language": "es",
+ "voice": "gemini:Iapetus",
+ "style": "Flat 2D editorial illustration, paper texture, muted palette of ochre, petrol blue and alert red, documentary look, wide cinematic composition with the key subject in the center, no text, no letters, no numbers, no logos, no close-up faces",
+ "scenes": [
+  {
+   "narration": "El 8 de mayo de 1902, a las 8 de la mañana, una nube de fuego bajó de un volcán y cubrió una ciudad del Caribe. En unos dos minutos murieron más de 25.000 personas. Solo dos sobrevivieron dentro de la ciudad.",
+   "prompt": "Glowing black and red ash cloud rolling down a green volcano slope toward a port town, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "chapter": "Introducción",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "derrumbe",
+    "empieza": "En unos dos minutos",
+    "termina": "Solo dos",
+    "contador": 2,
+    "unidad": "MINUTOS",
+    "golpes": [
+     [
+      "En unos dos minutos",
+      "impact",
+      1.0
+     ],
+     [
+      "murieron más",
+      "impact",
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "narration": "Esta es la historia real de Saint-Pierre, una ciudad de la isla de Martinica, en el Caribe. Era una colonia francesa, y la llamaban «la París de las Antillas» por sus teatros, sus tiendas y su vida elegante.",
+   "prompt": "Elegant Caribbean port town with theatre and busy street under a green volcano, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ],
+   "anima": {
+    "tipo": "lugar",
+    "vista": [
+     [
+      -61,
+      14.7,
+      90
+     ],
+     [
+      -61,
+      14.75,
+      160
+     ]
+    ],
+    "tono": "mar",
+    "en": [
+     -61.17,
+     14.74
+    ],
+    "nombre": "SAINT-PIERRE",
+    "sub": "MARTINICA",
+    "empieza": "una colonia francesa"
+   }
+  },
+  {
+   "narration": "Detrás de la ciudad se alzaba el monte Pelée, un volcán de 1.400 metros. Llevaba décadas tranquilo, y los vecinos lo veían como parte del paisaje, igual que el mar.",
+   "prompt": "Green volcano with a calm peak above a town and palm trees, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "A finales de abril de 1902 el volcán empezó a avisar. Hubo pequeños temblores, olor a azufre y columnas de humo. El 3 de mayo cayó la primera ceniza sobre las calles de Saint-Pierre.",
+   "prompt": "Townspeople on a street covered with grey ash looking up at a smoking volcano, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "calendario",
+    "mes": "MAYO",
+    "anio": "1902",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "hora": [
+     8,
+     0
+    ],
+    "dia_en": "el 3 de mayo",
+    "reloj_en": "primera ceniza"
+   }
+  },
+  {
+   "narration": "Las señales se volvieron más raras. Murieron aves, aparecieron insectos y serpientes en las casas, y los animales se asustaban. Aun así, casi nadie quería marcharse.",
+   "prompt": "Snakes and ants crawling across a town square while residents gather, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "El 5 de mayo, una avalancha de lodo caliente bajó por un río de la ladera y destruyó una fábrica de azúcar. Murieron unas 23 personas. Fue el aviso más claro, y aun así se quedaron.",
+   "prompt": "Hot mud flow sweeping down a river valley toward a sugar mill, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "chapter": "Los avisos",
+   "sfx": [
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "rejilla",
+    "icono": "persona",
+    "cols": 12,
+    "clave": "CADA FIGURA = 1 PERSONA",
+    "grupos": [
+     {
+      "n": 23,
+      "en": "unas 23",
+      "hasta": 23,
+      "texto": " MUERTOS",
+      "dura": 1.4,
+      "antes": "~"
+     }
+    ],
+    "fondo": [
+     "2B4450",
+     "14262E"
+    ]
+   }
+  },
+  {
+   "narration": "Las autoridades dijeron que no había peligro. Un comité de expertos, con un profesor de secundaria a la cabeza, aseguró que la ciudad estaba a salvo. Un día antes, otro volcán, el de la isla vecina de San Vicente, había matado a unas 1.500 personas.",
+   "prompt": "Officials in frock coats in a colonial office reassuring a worried crowd, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ],
+   "anima": {
+    "tipo": "lugar",
+    "vista": [
+     [
+      -61,
+      14.2,
+      60
+     ],
+     [
+      -61,
+      14.4,
+      80
+     ]
+    ],
+    "tono": "mar",
+    "en": [
+     -61.17,
+     14.74
+    ],
+    "nombre": "SAINT-PIERRE",
+    "sub": "MARTINICA",
+    "marca": 0.2,
+    "radio_km": 150,
+    "radio_en": 0.6,
+    "empieza": "El 7 de mayo"
+   }
+  },
+  {
+   "narration": "Además, el gobernador de la isla, Louis Mouttet, llegó a Saint-Pierre con su familia para tranquilizar a la gente. Él tampoco sobrevivió.",
+   "prompt": "Governor in formal coat arriving by carriage on a port street, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Llegó el jueves 8 de mayo, día festivo de la Ascensión. Muchos vecinos iban camino de misa. Poco antes de las 8 de la mañana, el volcán rugió y se abrió de golpe.",
+   "prompt": "Churchgoers in their best clothes walking down a sunny street with smoking volcano behind, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "calendario",
+    "mes": "MAYO",
+    "anio": "1902",
+    "dias": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "hora": [
+     7,
+     50
+    ],
+    "dia_en": "el jueves 8",
+    "reloj_en": "A las 7:50"
+   }
+  },
+  {
+   "narration": "De la cima bajó una nube negra y ardiente de gases, ceniza y roca, que los científicos llaman flujo piroclástico, una avalancha de gas, ceniza y roca ardiendo. Bajó hasta la ciudad a la velocidad de un huracán, y llegó a las 8:02.",
+   "prompt": "Huge black and red pyroclastic cloud racing down a volcano slope above a port, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "rumble",
+    "impact"
+   ],
+   "anima": {
+    "tipo": "onda",
+    "llega": 0.55,
+    "pasa": "llegó a las",
+    "golpes": [
+     [
+      0.55,
+      "impact",
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "narration": "La nube tenía entre 350 y 400 grados. No hubo tiempo para correr ni para esconderse. En pocos minutos los edificios quedaron derribados, los tejados arrancados y la ciudad entera se incendió.",
+   "prompt": "Ruined burning town with collapsed walls and fire, thick smoke, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "impact",
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "derrumbe",
+    "noche": false,
+    "empieza": "los edificios quedaron",
+    "termina": "se incendió",
+    "golpes": [
+     [
+      "los edificios quedaron",
+      "impact",
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "narration": "En el puerto, los barcos ardieron o se hundieron. El fuego prendió en los barriles de ron y alimentó las llamas durante días.",
+   "prompt": "Ships burning in a harbor, one steamer leaving into smoke, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "narration": "Dentro de la ciudad murieron unas 26.000 personas, y según otras cuentas cerca de 30.000. Eran casi todos sus habitantes. Fue la erupción más mortífera del siglo veinte.",
+   "prompt": "Rows of silent burnt ruins with grey ash under a dark sky, no people, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "chapter": "El balance",
+   "sfx": [
+    "wind"
+   ],
+   "anima": {
+    "tipo": "rejilla",
+    "icono": "persona",
+    "cols": 20,
+    "clave": "CADA FIGURA = 1.000 PERSONAS",
+    "grupos": [
+     {
+      "n": 26,
+      "en": "Murieron unas 26.000",
+      "hasta": 26000,
+      "texto": " MUERTOS",
+      "dura": 2.4,
+      "antes": "~"
+     }
+    ],
+    "fondo": [
+     "2B4450",
+     "14262E"
+    ]
+   }
+  },
+  {
+   "narration": "Los supervivientes de dentro de la ciudad fueron solo dos. Uno fue Louis-Auguste Cyparis, un hombre encerrado en una celda de la cárcel, con muros gruesos y una sola ventana pequeña.",
+   "prompt": "Thick stone prison cell with a tiny barred window and ash outside, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Cyparis quedó con quemaduras graves y pasó varios días atrapado hasta que llegó el rescate. Años más tarde, lo contrató un famoso circo estadounidense, el Barnum & Bailey, como atracción.",
+   "prompt": "Rescuers opening a stone cell door to find a burned prisoner, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "La ciudad dejó de existir, pero el volcán no se calmó. El 20 de mayo, una segunda nube arrasó las ruinas, y el 30 de agosto otra erupción destruyó un pueblo cercano y mató a más de mil personas.",
+   "prompt": "Ruined town covered in grey ash under a grey sky with ash cloud, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "rumble"
+   ],
+   "anima": {
+    "tipo": "calendario",
+    "mes": "MAYO",
+    "anio": "1902",
+    "dias": [
+     8,
+     14,
+     20
+    ],
+    "hora": [
+     12,
+     0
+    ],
+    "dia_en": "El 20 de mayo",
+    "reloj_en": "una segunda nube"
+   }
+  },
+  {
+   "narration": "Esta catástrofe cambió la ciencia. Un equipo de geólogos estudió la nube y creó el nombre «nube ardiente». Entendieron por primera vez que un volcán puede matar sin lava, solo con un flujo rapidísimo de gas y ceniza.",
+   "prompt": "Geologists in hats examining ash deposits near a ruined wall with a notebook, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Los avisos estaban ahí: temblores, ceniza, animales asustados y una avalancha de lodo. Pero las autoridades y los vecinos decidieron que no pasaría nada. La lección más dura de Saint-Pierre es que el peligro fue visible antes del final.",
+   "prompt": "Empty street with ash and a broken clock tower, volcano smoking above, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "narration": "Hoy Saint-Pierre es un pueblo pequeño de unos 4.000 habitantes. Entre sus calles quedan las ruinas del teatro. El Pelée sigue siendo un volcán activo, vigilado todos los días.",
+   "prompt": "Small modern Caribbean village beside old stone ruins and a quiet volcano, no text",
+   "sfx": [
+    "wind"
+   ],
+   "anima": {
+    "tipo": "derrumbe",
+    "noche": false,
+    "reconstruye": true,
+    "empieza": "Hoy Saint-Pierre",
+    "termina": "vigilado todos",
+    "monumento": "un parque",
+    "semilla": 5
+   }
+  }
+ ],
+ "thumbnails": [
+  {
+   "prompt": "Black volcanic cloud engulfing a port town",
+   "text": "2 MINUTOS"
+  },
+  {
+   "prompt": "Lone prison cell window in a ruined town",
+   "text": "Solo 2 vivos"
+  },
+  {
+   "prompt": "Governor arriving in a carriage in front of a smoking volcano",
+   "text": "El gobernador llegó"
+  },
+  {
+   "prompt": "Volcano glowing red above a crowded town square",
+   "text": "Nadie se fue"
+  },
+  {
+   "prompt": "Burning harbor with ships",
+   "text": "26.000 muertos"
+  },
+  {
+   "prompt": "Ash-covered street with townspeople looking up",
+   "text": "Todos lo vieron"
+  },
+  {
+   "prompt": "Black cloud racing down a slope",
+   "text": "Velocidad de huracán"
+  },
+  {
+   "prompt": "Sugar mill destroyed by mud flow",
+   "text": "El aviso ignorado"
+  },
+  {
+   "prompt": "Church bells and crowd on a holiday morning",
+   "text": "Día de la Ascensión"
+  },
+  {
+   "prompt": "Prisoner walking out of a burnt cell",
+   "text": "El hombre del infierno"
+  }
+ ],
+ "shorts": [
+  {
+   "scenes": [
+    1,
+    2
+   ],
+   "title": "Una nube de fuego mató a unas 26.000 personas en 2 minutos y solo 2 sobrevivieron #Shorts",
+   "gancho": "26.000 muertos en 2 minutos",
+   "publish_offset_hours": 19,
+   "description": "Saint-Pierre, Martinica, 8 de mayo de 1902."
+  },
+  {
+   "scenes": [
+    14,
+    15
+   ],
+   "title": "Solo 2 personas sobrevivieron en Saint-Pierre: uno estaba preso en una celda #Shorts",
+   "gancho": "Se salvó porque estaba en la cárcel",
+   "publish_offset_hours": 26,
+   "description": "Louis-Auguste Cyparis."
+  },
+  {
+   "scenes": [
+    7,
+    8
+   ],
+   "title": "El gobernador viajó a la ciudad para tranquilizar a todos, y murió con ella #Shorts",
+   "gancho": "Fue a decir que no había peligro",
+   "publish_offset_hours": 43,
+   "description": "El gobernador Mouttet, Saint-Pierre 1902."
+  },
+  {
+   "scenes": [
+    10,
+    11
+   ],
+   "title": "La nube que mató a 26.000 personas tardó 2 minutos en bajar del volcán a la ciudad #Shorts",
+   "gancho": "Del volcán a la ciudad en 2 minutos",
+   "publish_offset_hours": 50,
+   "description": "Flujo piroclástico del Pelée."
+  }
+ ],
+ "animation": {
+  "parallax": true,
+  "sound": true,
+  "music": "tension"
+ },
+ "thumbnail_fallback_scenes": [
+  1,
+  10,
+  13,
+  9,
+  12,
+  6,
+  5,
+  11,
+  2,
+  7
+ ]
+}

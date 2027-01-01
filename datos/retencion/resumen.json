@@ -1,7 +1,39 @@
 {
- "actualizado": "2026-12-31T14:58:50.173499Z",
+ "actualizado": "2027-01-01T15:28:33.998490Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "M1kjpEnSXU4",
+   "titulo": "Un avión, 45 personas y 72 días en la nieve: solo 16 volvieron a casa #Shorts",
+   "publicado": "2027-01-01",
+   "duracion_s": 45,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "RwYGe1RHgLo",
+   "titulo": "Una piedra avisó del peor tsunami de Japón: «no construyáis por debajo de este punto» #Shorts",
+   "publicado": "2027-01-01",
+   "duracion_s": 27,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "NtNUmSqNUHY",
+   "titulo": "El tsunami llegó a un aeropuerto y a más de 100 refugios oficiales #Shorts",
+   "publicado": "2026-12-31",
+   "duracion_s": 37,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "RqVEAOD2pT8",
+   "titulo": "Se rieron de su compuerta de 15 metros. En 2011 salvó a 3.000 personas #Shorts",
+   "publicado": "2026-12-31",
+   "duracion_s": 23,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "X4ynSf_64Jg",
    "titulo": "El tsunami de Japón rompió el hielo de la Antártida a 13.000 km #Shorts",
@@ -63,8 +95,11 @@
    "titulo": "Si el mar se retira de golpe, no vayas a mirar #Shorts",
    "publicado": "2026-12-29",
    "duracion_s": 28,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -11.3,
+   "alerta_s3": false,
+   "final_pct": 24.5
   },
   {
    "id": "JhzRBTeGJ9k",
@@ -73,9 +108,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -29.6,
+   "perdida_s3": -29.2,
    "alerta_s3": false,
-   "final_pct": 45.6
+   "final_pct": 46.6
   },
   {
    "id": "F8om1N_ViCI",
@@ -92,9 +127,9 @@
    "duracion_s": 14,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -11.5,
+   "perdida_s3": -19.7,
    "alerta_s3": false,
-   "final_pct": 34.6
+   "final_pct": 35.3
   },
   {
    "id": "BKwIqL5RHxs",
@@ -114,9 +149,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -34.9,
+   "perdida_s3": -34.8,
    "alerta_s3": false,
-   "final_pct": 45.5
+   "final_pct": 45.3
   },
   {
    "id": "PLuQUt0j9CI",
@@ -201,9 +236,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -161.6,
+   "perdida_s3": -157.9,
    "alerta_s3": false,
-   "final_pct": 175.6
+   "final_pct": 172.7
   },
   {
    "id": "7oddNTCzEBY",
@@ -273,7 +308,7 @@
    "estado": "ok",
    "perdida_s3": 0.0,
    "alerta_s3": false,
-   "final_pct": 47.8
+   "final_pct": 45.8
   },
   {
    "id": "5dWQzgo1rAY",
@@ -582,9 +617,9 @@
    "duracion_s": 28,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -18.0,
+   "perdida_s3": -18.3,
    "alerta_s3": false,
-   "final_pct": 22.5
+   "final_pct": 22.7
   },
   {
    "id": "fmYpUEAfxfc",
@@ -708,9 +743,9 @@
    "duracion_s": 218,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": 7.7,
+   "perdida_s3": 7.1,
    "alerta_s3": false,
-   "final_pct": 7.7
+   "final_pct": 14.3
   }
  ]
 }

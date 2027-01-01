@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-31T15:33:13Z",
- "largos_en_cola": 4,
+ "actualizado": "2027-01-01T15:56:57Z",
+ "largos_en_cola": 5,
  "proximos": [
   {
    "publicar": "2027-01-01 18:00",
@@ -15,16 +15,21 @@
   {
    "publicar": "2027-01-04 18:00",
    "video": "tangshan-1976",
-   "estado": "pendiente"
+   "estado": "subido"
   },
   {
    "publicar": "2027-01-06 18:00",
    "video": "halifax-1917",
    "estado": "pendiente"
+  },
+  {
+   "publicar": "2027-01-08 18:00",
+   "video": "pelee-1902",
+   "estado": "pendiente"
   }
  ],
  "huecos_sin_video": [
-  "2027-01-08 18:00"
+  "2027-01-09 18:00"
  ],
  "alerta": false
 }

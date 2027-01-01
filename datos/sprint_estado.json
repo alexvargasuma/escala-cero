@@ -1,13 +1,13 @@
 {
- "dia": 17,
+ "dia": 18,
  "semana": 3,
- "shorts_publicados_desde_inicio": 36,
+ "shorts_publicados_desde_inicio": 33,
  "meta_acumulada_shorts": 70,
- "shorts_en_cola": 20,
- "shorts_programados": 7,
- "vistas_shorts_total": 3644,
- "media_vistas_short": 101.2,
- "mediana_vistas_short": 14,
+ "shorts_en_cola": 24,
+ "shorts_programados": 8,
+ "vistas_shorts_total": 3718,
+ "media_vistas_short": 112.7,
+ "mediana_vistas_short": 29,
  "suscriptores": 26,
  "meta_semana": {
   "n": 3,
@@ -26,7 +26,7 @@
   {
    "id": "qw6iOPJ-Rzc",
    "titulo": "Sin aviso: el tsunami mató a unas 35.000 personas en Sri Lanka, a 1.500 km del terremoto #Shorts",
-   "vistas": 697
+   "vistas": 699
   },
   {
    "id": "JhzRBTeGJ9k",
@@ -36,7 +36,7 @@
   {
    "id": "Dr8NXGb0OlA",
    "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
-   "vistas": 363
+   "vistas": 371
   },
   {
    "id": "p-cf7pRIFSc",
@@ -46,8 +46,8 @@
  ],
  "vistas_por_voz": {
   "Iapetus": {
-   "shorts": 36,
-   "media": 101.2
+   "shorts": 33,
+   "media": 112.7
   }
  }
 }

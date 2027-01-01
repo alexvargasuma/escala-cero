@@ -1418,8 +1418,11 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:05Z",
-   "estado": "pendiente",
-   "titulo_original": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts"
+   "estado": "subido",
+   "titulo_original": "Sobrevivieron al avión y los enterró un alud: 3 días atrapados en la nieve #Shorts",
+   "yt_id": "7AYMAGCTQug",
+   "slot": "2027-01-03T07:30:00Z",
+   "subido_el": "2027-01-01T00:53:19Z"
   },
   {
    "id": "andes-1972_20-22",
@@ -1439,7 +1442,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:06Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "2ZSrgQmbyng",
+   "slot": "2027-01-03T15:00:00Z",
+   "subido_el": "2027-01-01T00:53:19Z"
   },
   {
    "id": "andes-1972_08-09",
@@ -1459,7 +1465,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:07Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "qMARpHb34jc",
+   "slot": "2027-01-03T18:00:00Z",
+   "subido_el": "2027-01-01T00:53:19Z"
   },
   {
    "id": "andes-1972_17-19",
@@ -1525,7 +1534,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2026-12-30T19:00:08Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "92xxSnU-8pk",
+   "slot": "2027-01-04T07:30:00Z",
+   "subido_el": "2027-01-01T00:53:19Z"
   },
   {
    "id": "andes-1972_23-24",

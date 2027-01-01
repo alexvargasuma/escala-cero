@@ -25,21 +25,26 @@
     "rumble"
    ],
    "anima": {
-    "tipo": "derrumbe",
-    "empieza": "En unos dos minutos",
-    "termina": "Solo dos",
-    "contador": 2,
-    "unidad": "MINUTOS",
+    "tipo": "volcan",
+    "modo": "nube",
+    "empieza": 1.2,
+    "llega": "cubrió una ciudad",
+    "cifra": {
+     "en": "más de 25.000",
+     "hasta": 25000,
+     "antes": "+",
+     "texto": "MUERTOS"
+    },
     "golpes": [
      [
-      "En unos dos minutos",
+      1.2,
       "impact",
       1.0
      ],
      [
-      "murieron más",
+      "cubrió una ciudad",
       "impact",
-      0.8
+      0.9
      ]
     ]
    }
@@ -54,14 +59,14 @@
     "tipo": "lugar",
     "vista": [
      [
-      -61,
+      -63,
       14.7,
-      90
+      95
      ],
      [
       -61,
       14.75,
-      160
+      560
      ]
     ],
     "tono": "mar",
@@ -71,7 +76,58 @@
     ],
     "nombre": "SAINT-PIERRE",
     "sub": "MARTINICA",
-    "empieza": "una colonia francesa"
+    "empieza": "una colonia francesa",
+    "islas": [
+     [
+      -61.35,
+      15.42,
+      47,
+      24,
+      -8
+     ],
+     [
+      -61.0,
+      14.65,
+      66,
+      27,
+      -32
+     ],
+     [
+      -60.97,
+      13.9,
+      43,
+      21,
+      8
+     ],
+     [
+      -61.19,
+      13.25,
+      29,
+      17,
+      5
+     ],
+     [
+      -59.55,
+      13.17,
+      33,
+      20,
+      -20
+     ],
+     [
+      -61.55,
+      16.2,
+      48,
+      42,
+      0
+     ],
+     [
+      -61.68,
+      12.11,
+      31,
+      15,
+      20
+     ]
+    ]
    }
   },
   {
@@ -88,22 +144,9 @@
     "rumble"
    ],
    "anima": {
-    "tipo": "calendario",
-    "mes": "MAYO",
-    "anio": "1902",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "hora": [
-     8,
-     0
-    ],
-    "dia_en": "el 3 de mayo",
-    "reloj_en": "primera ceniza"
+    "tipo": "volcan",
+    "modo": "corte",
+    "empieza": "Hubo pequeños"
    }
   },
   {
@@ -121,23 +164,22 @@
     "rumble"
    ],
    "anima": {
-    "tipo": "rejilla",
-    "icono": "persona",
-    "cols": 12,
-    "clave": "CADA FIGURA = 1 PERSONA",
-    "grupos": [
-     {
-      "n": 23,
-      "en": "unas 23",
-      "hasta": 23,
-      "texto": " MUERTOS",
-      "dura": 1.4,
-      "antes": "~"
-     }
-    ],
-    "fondo": [
-     "2B4450",
-     "14262E"
+    "tipo": "volcan",
+    "modo": "lodo",
+    "empieza": "una avalancha",
+    "llega": "destruyó una",
+    "cifra": {
+     "en": "unas 23",
+     "hasta": 23,
+     "antes": "UNOS ",
+     "texto": "MUERTOS"
+    },
+    "golpes": [
+     [
+      "destruyó una",
+      "impact",
+      0.9
+     ]
     ]
    }
   },
@@ -152,26 +194,84 @@
     "vista": [
      [
       -61,
-      14.2,
-      60
+      14.6,
+      620
      ],
      [
       -61,
-      14.4,
-      80
+      14.0,
+      420
      ]
     ],
     "tono": "mar",
     "en": [
-     -61.17,
-     14.74
+     -61.18,
+     13.33
     ],
-    "nombre": "SAINT-PIERRE",
-    "sub": "MARTINICA",
-    "marca": 0.2,
-    "radio_km": 150,
-    "radio_en": 0.6,
-    "empieza": "El 7 de mayo"
+    "nombre": "SAN VICENTE",
+    "sub": "1.500 MUERTOS",
+    "sub_en": "unas 1.500",
+    "marca": "el de la isla",
+    "empieza": "Un día antes",
+    "termina": "había matado",
+    "ciudades": [
+     [
+      "SAINT-PIERRE",
+      -61.17,
+      14.74
+     ]
+    ],
+    "islas": [
+     [
+      -61.35,
+      15.42,
+      47,
+      24,
+      -8
+     ],
+     [
+      -61.0,
+      14.65,
+      66,
+      27,
+      -32
+     ],
+     [
+      -60.97,
+      13.9,
+      43,
+      21,
+      8
+     ],
+     [
+      -61.19,
+      13.25,
+      29,
+      17,
+      5
+     ],
+     [
+      -59.55,
+      13.17,
+      33,
+      20,
+      -20
+     ],
+     [
+      -61.55,
+      16.2,
+      48,
+      42,
+      0
+     ],
+     [
+      -61.68,
+      12.11,
+      31,
+      15,
+      20
+     ]
+    ]
    }
   },
   {
@@ -199,10 +299,10 @@
     ],
     "hora": [
      7,
-     50
+     58
     ],
     "dia_en": "el jueves 8",
-    "reloj_en": "A las 7:50"
+    "reloj_en": "Poco antes"
    }
   },
   {
@@ -222,7 +322,9 @@
       "impact",
       0.9
      ]
-    ]
+    ],
+    "nieve": false,
+    "nube": true
    }
   },
   {
@@ -243,7 +345,9 @@
       "impact",
       1.0
      ]
-    ]
+    ],
+    "piedra": true,
+    "fuego": true
    }
   },
   {
@@ -300,23 +404,7 @@
    "prompt": "Ruined town covered in grey ash under a grey sky with ash cloud, nineteenth century French colonial Caribbean town, stone buildings with red tile roofs, wooden sailing ships and steamers, people in long dresses and suits, no modern elements",
    "sfx": [
     "rumble"
-   ],
-   "anima": {
-    "tipo": "calendario",
-    "mes": "MAYO",
-    "anio": "1902",
-    "dias": [
-     8,
-     14,
-     20
-    ],
-    "hora": [
-     12,
-     0
-    ],
-    "dia_en": "El 20 de mayo",
-    "reloj_en": "una segunda nube"
-   }
+   ]
   },
   {
    "narration": "Esta catástrofe cambió la ciencia. Un equipo de geólogos estudió la nube y creó el nombre «nube ardiente». Entendieron por primera vez que un volcán puede matar sin lava, solo con un flujo rapidísimo de gas y ceniza.",
@@ -339,13 +427,9 @@
     "wind"
    ],
    "anima": {
-    "tipo": "derrumbe",
-    "noche": false,
-    "reconstruye": true,
-    "empieza": "Hoy Saint-Pierre",
-    "termina": "vigilado todos",
-    "monumento": "un parque",
-    "semilla": 5
+    "tipo": "volcan",
+    "modo": "vigilado",
+    "empieza": "El Pelée sigue"
    }
   }
  ],

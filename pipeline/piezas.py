@@ -500,7 +500,8 @@ _S = None
 def fotograma(esp, t, d, narr, caps=None):
     global _S
     if _S is None: _S = skia.Surface(W, H)
-    c = _S.getCanvas(); c.save(); PIEZAS[esp["tipo"]](c, t, d, esp, lambda x: cuando(x, narr, d)); c.restore(); rotulos(c, caps, t, narr, d); A.papel(c)
+    c = _S.getCanvas(); c.restoreToCount(1); c.save();  # si otra pieza falló a medias, no deforma esta
+    PIEZAS[esp["tipo"]](c, t, d, esp, lambda x: cuando(x, narr, d)); c.restore(); rotulos(c, caps, t, narr, d); A.papel(c)
     return _S.toarray(colorType=skia.kBGRA_8888_ColorType)
 
 

@@ -19,10 +19,11 @@ def _pop(t, t0, s=.45):
     return back((t - t0) / s) if t0 is not None and t > t0 else 0
 
 
-def _bloque(c, x, base, w, h, col, luz=0.0, seed=0, refuerzo=False):
+def _bloque(c, x, base, w, h, col, luz=0.0, seed=0, refuerzo=False, tejado=False):
     """Edificio de ladrillo con ventanas; `luz` = parte de ventanas encendidas."""
     r = random.Random(seed); c.drawRect(R4(x, base - h, x + w, base), P(col)); c.drawRect(R4(x + w * .8, base - h, x + w, base), P(DARK, .22)); c.drawRect(R4(x - 6, base - h - 10, x + w + 6, base - h + 4), P(mix(col, DARK, .5)))
-    nx, ny = max(2, int(w / 46)), max(1, int(h / 62))
+    if tejado: c.drawPath(poly([(x - 14, base - h), (x + 26, base - h - 62), (x + w - 26, base - h - 62), (x + w + 14, base - h)]), P(0x9C4A34)); [c.drawLine(x + 30 + n * 24, base - h - 58, x + 14 + n * 26, base - h - 4, P(DARK, .2, stroke=4)) for n in range(int((w - 40) / 26))]
+    nx, ny = max(2, int(w / (60 if tejado else 46))), max(1, int(h / (88 if tejado else 62)))
     for i in range(nx):
         for j in range(ny):
             c.drawRect(RW(x + (i + .5) * w / nx - 11, base - h + 24 + j * (h - 30) / ny, 22, 30), P(0xFFD27A if r.random() < luz else mix(col, 0x0F2A36, .7)))
@@ -44,12 +45,12 @@ def _escombros(c, x, y, w, h, seed=1, col=LADRILLO):
         u = r.random(); X = x + u * w; Y = y - r.random() * h * .8 * (1 - abs(u - .5)); c.save(); c.translate(X, Y); c.rotate(r.uniform(-50, 50)); c.drawRect(RW(-13, -6, r.uniform(16, 34), 12), P(r.choice([col, mix(col, CREAM, .3), 0x8A7A66, mix(col, DARK, .3)]))); c.restore()
 
 
-def _cae(c, x, base, w, h, col, t, tc, seed, luz=0.0, dur=1.1):
+def _cae(c, x, base, w, h, col, t, tc, seed, luz=0.0, dur=1.1, tejado=False):
     """Edificio que se hunde a partir de tc y deja escombros."""
     k = max(0, (t - tc) / dur)
     if k > 0: _escombros(c, x, base, w, min(h * .24, 70) * min(1, k), seed, col)
     if k < 1:
-        c.save(); c.clipRect(R4(x - 300, -900, x + w + 300, base)); s = random.Random(seed).choice([-1, 1]); c.translate(x + w / 2, base + h * k * k); c.rotate(s * 9 * k + (1.2 * math.sin(t * 38 + seed) if -1.5 < t - tc < 0 else 0)); c.translate(-x - w / 2, -base); _bloque(c, x, base, w, h, col, luz if t < tc - .3 else 0, seed)
+        c.save(); c.clipRect(R4(x - 300, -900, x + w + 300, base)); s = random.Random(seed).choice([-1, 1]); c.translate(x + w / 2, base + h * k * k); c.rotate(s * 9 * k + (1.2 * math.sin(t * 38 + seed) if -1.5 < t - tc < 0 else 0)); c.translate(-x - w / 2, -base); _bloque(c, x, base, w, h, col, luz if t < tc - .3 else 0, seed, False, tejado)
         if t > tc - .9: c.drawPath(poly([(x + w * .3, base - h), (x + w * .45, base - h * .7), (x + w * .34, base - h * .45), (x + w * .55, base - h * .2), (x + w * .5, base)], False), P(0x120C0A, .9, stroke=7))
         c.restore()
     _polvo(c, x, base, w, t - tc, seed=seed)
@@ -118,7 +119,9 @@ def _colina(c, y=560, nieve=True, t=0.0, casas=26, seed=3, hum=True):
 # ---------- mapas ----------
 def lugar(c, t, d, p, q):
     """Mapa real que se acerca a un sitio y lo marca; con `radio_km`, un círculo que crece hasta esa distancia."""
-    a = q(p.get("empieza", .3)); b = q(p.get("termina", d * .45)); g = sm(a, b, t); M = Mapa(c, *(lerp(u, v, g) for u, v in zip(*p["vista"])), p.get("tono", "crema")); M.agua(); M.tierra(); o = p["en"]; m = q(p.get("marca", b - .3))
+    a = q(p.get("empieza", .3)); b = max(a + 1.2, q(p.get("termina", d * .45))); g = sm(a, b, t); M = Mapa(c, *(lerp(u, v, g) for u, v in zip(*p["vista"])), p.get("tono", "crema")); M.agua(); M.tierra(); o = p["en"]; m = q(p.get("marca", b - .3))
+    for i, (lo, la, al, an, gi) in enumerate(p.get("islas", [])):  # islas que el mapa general no trae: lon, lat, largo y ancho en km, giro
+        x, y = M.xy(lo, la); z = M.e / 111 / 2; f = [1 + .16 * math.sin(n * 2.3 + i * 1.7) + .09 * math.sin(n * 4.1 + i) for n in range(18)]; c.save(); c.translate(x, y); c.rotate(gi); J = smooth([(an * z * f[n] * math.cos(n * math.pi / 9), al * z * f[n] * math.sin(n * math.pi / 9)) for n in range(18)] + [(an * z * f[0], 0)]); c.drawPath(J, P(M.lin, .25, stroke=26)); c.drawPath(J, P(M.tie[0] if isinstance(M.tie, tuple) else M.tie)); c.drawPath(J, P(DARK, .35, stroke=3)); c.restore()
     if p.get("pais"): M.pais(p["pais"], RED, .55 * sm(a, a + .8, t) * (1 - .75 * g))
     if p.get("radio_km"):
         e = q(p.get("radio_en", b)); k = sm(e, e + 2.6, t); km = p["radio_km"] * k; x, y = M.xy(*o); R = km / 111 * M.e
@@ -167,15 +170,16 @@ def derrumbe(c, t, d, p, q):
         fondo(c, 0, 860, 0x0B1822, 0x1D3E4C, 0x4A5A58); [c.drawCircle(r.uniform(0, W), r.uniform(0, 460), r.uniform(1, 3.4), P(FOAM, .5 + .4 * math.sin(t * 2 + i))) for i in range(90)]; c.drawCircle(1560, 190, 66, P(CREAM)); c.drawCircle(1590, 176, 60, P(0x122530))
     else: g = sm(0, d, t); fondo(c, 0, 860, 0x7FB0B4, 0xF4CF8E, 0xF0B070); c.drawCircle(1500, lerp(700, 260, g), 90, P(0xFFF0C0)); c.drawCircle(1500, lerp(700, 260, g), 190, P(0xFFF0C0, .22)); nubes(c, t, 190, FOAM, .85, 8, 6, 1.5, 12)
     L = mix(0x10242E, 0x24414A, .5) if no else 0x9DB0A0
-    for i in range(16): x = -120 + i * 135; h = r.uniform(120, 300); c.drawRect(RW(x, S - h - 60, 116, h + 80), P(L)); i % 4 == 1 and (c.drawRect(RW(x + 40, S - h - 220, 34, 180), P(L)), t < a and _humo(c, x + 57, S - h - 220, .4, t, 50, 260, 0x50606A if no else 0xB9C4BE, i, .4, 14))
+    if p.get("piedra"): c.drawPath(smooth([(-300, S), (-100, 700), (260, 480), (560, 250), (700, 262), (1000, 520), (1500, 690), (2300, S)]), P(0x86966A))
+    for i in range(0 if p.get("piedra") else 16): x = -120 + i * 135; h = r.uniform(120, 300); c.drawRect(RW(x, S - h - 60, 116, h + 80), P(L)); i % 4 == 1 and not p.get("piedra") and (c.drawRect(RW(x + 40, S - h - 220, 34, 180), P(L)), t < a and _humo(c, x + 57, S - h - 220, .4, t, 50, 260, 0x50606A if no else 0xB9C4BE, i, .4, 14))
     X = -110; i = 0
     while X < W + 80:
-        w, h = r.uniform(165, 235), r.uniform(230, 470); f = r.random(); tc = a + .25 + (b - a - .6) * f
+        w, h = (r.uniform(190, 270), r.uniform(170, 300)) if p.get("piedra") else (r.uniform(165, 235), r.uniform(230, 470)); f = r.random(); tc = a + .25 + (b - a - .6) * f
         if rec:
             _escombros(c, X, S, w, 50, i + 3); col = r.choice([0xD9C9A4, 0x7FA3A8, 0xC98B62, 0xE3D8BC]); k = sm(a + (b - a) * .8 * X / W, a + (b - a) * .8 * X / W + 1.5, t)
             if k > 0: c.save(); c.clipRect(R4(X - 20, -200, X + w + 20, S)); c.translate(0, (1 - k) * (h * 1.25 + 30)); _bloque(c, X, S, w, h * 1.25, col, .15, i, True); c.restore()
             if 0 < k < 1: x = X + w / 2; c.drawLine(x, S, x, S - h * 1.25 - 130, P(OCHRE, stroke=12)); c.drawLine(x - 80, S - h * 1.25 - 110, x + 170, S - h * 1.25 - 110, P(OCHRE, stroke=10)); c.drawLine(x + 130, S - h * 1.25 - 110, x + 130, S - h * 1.25 * k, P(DARK, stroke=4))
-        else: _cae(c, X, S, w, h, r.choice([LADRILLO, 0x8E4A34, 0xB97048, 0x7A4433]), t, tc if f < p.get("parte", .94) else 1e9, i, .16 if no else 0)
+        else: _cae(c, X, S, w, h, r.choice([0xD9C39A, 0xC9A06A, 0xE3D2AE, 0xB98A62] if p.get("piedra") else [LADRILLO, 0x8E4A34, 0xB97048, 0x7A4433]), t, tc if f < p.get("parte", .94) else 1e9, i, .16 if no else 0, tejado=p.get("piedra", False))
         X += w + r.uniform(8, 26); i += 1
     c.drawRect(R4(-400, S, W + 400, H + 300), P(shader=vgrad(S, H, 0x2B2A2C if no else 0x8E8A72, 0x141619 if no else 0x5E5A48)))
     if rec:
@@ -184,9 +188,10 @@ def derrumbe(c, t, d, p, q):
         if k: c.save(); c.translate(960, S + 90); c.scale(1, min(k, 1.04)); [c.drawPath(poly([(x - 30, 0), (x - 15, -330), (x + 15, -330), (x + 30, 0)]), P(NIEVE)) or c.drawPath(poly([(x + 6, 0), (x + 4, -330), (x + 15, -330), (x + 30, 0)]), P(DARK, .18)) for x in (-90, -30, 30, 90)]; c.drawRect(R4(-190, -26, 190, 6), P(0xB9C4BE)); c.restore()
     else:
         k = sm(a, a + 1.6, t)
-        if k > 0:
+        if k > 0 and not p.get("piedra"):
             n = 26; pt = [(-60 + (W + 160) * i / n * k, 950 + 26 * math.sin(i * 2.1) + 12 * math.sin(i * 5.3)) for i in range(n + 1)]; an = [16 * k * (1 - abs(i / n - .5)) + 3 for i in range(n + 1)]; g = poly([(x, y - e) for (x, y), e in zip(pt, an)] + [(x, y + e) for (x, y), e in list(zip(pt, an))[::-1]]); c.drawPath(g, P(0xFF5A30, .6, blur=18)); c.drawPath(g, P(0x1A0807)); c.drawPath(poly(pt, False), P(0xFF6A2E, .8, stroke=7))
         for x in (330, 960, 1590): c.save(); c.translate(x, S + 40); c.rotate(te * .5 * math.sin(t * 9 + x) + (24 if t > b and x != 960 else 0)); c.drawLine(0, 0, 0, -210, P(0x20262A, stroke=11)); c.drawLine(0, -206, 50, -214, P(0x20262A, stroke=9)); t < a + .8 and no and (c.drawCircle(52, -200, 70, P(0xFFD27A, .35, blur=24)), c.drawCircle(52, -202, 13, P(0xFFE9A8))); c.restore()
+        if p.get("fuego") and t > b - .8: g = sm(b - .8, b + .8, t); c.drawRect(R4(-400, -400, W + 400, S), P(0x8A2F16, .38 * g)); [(_humo(c, x, S - 60, .9 * g, t, 60, 800, seed=x, a=.7, n=22), _fuego(c, x, S + 10, (1.3 + .5 * (x % 3)) * g, t, x)) for x in range(70, W, 255)]
         if t > b: _polvo(c, 0, S + 40, W, min(2.6, t - b), a=.35, seed=77)
     c.restore()
     if p.get("contador"): n = p["contador"]; a - .1 < t and etiqueta(c, f"{round(n * max(0, min(1, (t - a) / (b - a))))} {p.get('unidad', 'SEGUNDOS')}", 110, 190, _pop(t, a - .1), 110)
@@ -371,6 +376,64 @@ def rejilla(c, t, d, p, q):
     p.get("clave") and text(c, p["clave"], W - 140, 1030, 38, FOAM, .85 * sm(.4, 1, t), "r")
 
 
+# ---------- volcán ----------
+def volcan(c, t, d, p, q):
+    """Volcán sobre una ciudad costera. modo: «nube» (la nube ardiente baja y la cubre), «corte» (el magma empuja por dentro),
+    «lodo» (una avalancha entra en una fábrica) o «vigilado» (hoy, con sensores)."""
+    m = p.get("modo", "nube"); a, b = q(p.get("empieza", d * .3)), q(p.get("llega", d * .6)); S = 800; CX = {"nube": 620, "corte": 960, "lodo": 380, "vigilado": 1250}[m]; top = 170 if m != "lodo" else -60; g = sm(a, b, t); r = random.Random(13)
+    cono = lambda x: S - (S - top) * math.exp(-(abs(x - CX) / (430 if m != "lodo" else 640)) ** 1.25) + 9 * math.sin(x / 47) + 5 * math.sin(x / 19)
+    te = {"nube": 9 * sm(a, a + .3, t) * (1 - .6 * sm(b, b + 2, t)), "corte": 7 * (.5 + .5 * math.sin(t * 1.9)) ** 4 * sm(a, a + .5, t), "lodo": 6 * sm(a, a + .5, t), "vigilado": 0}[m]; c.save()
+    if m == "nube": camara(c, lerp(1.1, 1.0, sm(0, a, t)) + .09 * sm(b, d, t), lerp(CX, 1000, sm(a, b, t)), 540, te, t)
+    elif m == "corte": camara(c, lerp(1.0, 1.1, t / d), 960, 560, te, t)
+    elif m == "lodo": camara(c, lerp(1.12, 1.0, sm(0, b, t)), lerp(760, 960, g), 560, te, t)
+    else: camara(c, lerp(1.12, 1.0, sm(0, d * .7, t)), 1000, 560)
+    os_ = {"nube": .25 + .6 * g, "corte": .35 * g, "lodo": .3, "vigilado": 0}[m]; fondo(c, 0, S, mix(0x6FA8B4, 0x3A3638, os_), mix(0xF4CF8E, 0x8A5A44, os_)); nubes(c, t, 150, mix(FOAM, 0x6A6460, os_), .8, 41, 6, 1.5, 9)
+    xs = list(range(-320, W + 340, 20)); mon = poly([(x, cono(x)) for x in xs] + [(W + 340, H + 300), (-320, H + 300)])
+    if m == "corte": _humo(c, CX, top + 20, 1.5 * sm(.1, 2, t) + .5 * g, t, 60, 620, 0x55504E, 4, .85, 36)
+    elif m == "vigilado": _humo(c, CX, top + 20, .35, t, 40, 190, 0xD5D0C4, 4, .6, 14)
+    elif m == "nube": _humo(c, CX, top + 30, 1.0 + 1.2 * g, t, 40, 620, 0x3A3436, 4, .9, 40)
+    c.drawPath(mon, P(shader=vgrad(top, S + 60, 0x8A7A68 if m != "vigilado" else 0x7A8A62, 0x5E7F4A, 0x6F8F50))); c.save(); c.clipPath(mon, True)
+    for i in range(26): x = CX + (i - 13) * 62; c.drawPath(smooth([(CX + (x - CX) * .12, top), (CX + (x - CX) * .5, top + 170), (x, top + 420), (x + (x - CX) * .5, S + 40)]), P(DARK, .11, stroke=13))
+    if m == "corte":
+        k = sm(.2, 1.4, t); z = poly([(CX - 30, top - 20), (CX + 30, top - 20), (CX + 330, S), (CX + 430, H + 200), (CX - 430, H + 200), (CX - 330, S)]); c.drawPath(z, P(0x4A3028, k)); c.save(); c.clipPath(z, True); [c.drawPath(smooth([(CX - 480 + n * 60, top + 90 + i * 92 + 12 * math.sin(n + i)) for n in range(17)]), P((0x6E4632, 0x35211C)[i % 2], .9 * k, stroke=26)) for i in range(10)]; c.restore()
+        c.drawOval(R4(CX - 340, 850, CX + 340, 1180), P(0xFF7A35, .5 * k, blur=44)); c.drawOval(R4(CX - 290, 880, CX + 290, 1180), P(shader=vgrad(880, 1100, 0xFFC45A, 0xD63A2F), a=k)); y = lerp(880, top + 60, sm(a - .5, d * .92, t)); w = lambda Y: 22 + 30 * (Y - top) / (S - top) + 5 * math.sin(Y / 30 + t * 4)
+        if y < 870: Y = [y + (900 - y) * i / 14 for i in range(15)]; L = [(CX - w(v) + 14 * math.sin(v / 90), v) for v in Y] + [(CX + w(v) + 14 * math.sin(v / 90), v) for v in Y[::-1]]; c.drawPath(poly(L), P(0xFF7A35, .6, blur=26)); c.drawPath(poly(L), P(shader=vgrad(y, 900, 0xFFD27A, 0xE0512A)))
+        for i in range(24): u = (t * .5 + i / 24) % 1; c.drawCircle(CX + r.uniform(-210, 210) * (1 - u * .8), lerp(1020, max(y, 880 - 300 * u), u), r.uniform(5, 15), P(0xFFF0C0, .8 * (1 - u) * k))
+    c.restore(); c.drawPath(smooth([(x, cono(x)) for x in xs]), P(mix(0x5E7F4A, DARK, .5), .5, stroke=5)); mar = {"nube": 1500, "corte": 1650, "lodo": 1640, "vigilado": 330}[m]
+    M = (mar, W + 400) if m != "vigilado" else (-400, mar); c.drawRect(R4(M[0], S + 4, M[1], H + 300), P(shader=vgrad(S, H, 0x3F8A98, 0x12404E))); [c.drawLine(M[0] + 20 + (i * 137) % 400, S + 34 + i * 25, M[0] + 110 + (i * 137) % 400, S + 34 + i * 25, P(FOAM, .5, stroke=4)) for i in range(10)]
+    def pueblo(x0, x1, n, sem=6, vivo=lambda x: True):
+        rr = random.Random(sem)
+        for f in range(3):
+            for i in range(n):
+                x = x0 + (x1 - x0) * (i + .5 * (f % 2)) / n + rr.uniform(-9, 9); y = S + 26 + f * 62; e = .95 + .3 * f; col = rr.choice([CREAM, 0xE9C48A, 0xD98A5A, 0x8FB4B0, 0xE3D2AE])
+                if vivo(x): _casita(c, x, y, e, col, False)
+                else: _escombros(c, x - 40 * e, y, 80 * e, 26 * e, i + f * 40, 0x8A7868)
+    if m == "nube":
+        fr = lerp(CX, 1640, g ** 1.3); pueblo(860, 1490, 9, vivo=lambda x: not (x < fr and t > b + 2.3)); tx = 1180; (t < b + 1.2) and (c.drawRect(RW(tx - 24, S - 120, 48, 150), P(CREAM)), c.drawPath(poly([(tx - 32, S - 120), (tx, S - 190), (tx + 32, S - 120)]), P(0x9C4A34))); [bote(c, 1600 + i * 120, S + 60 + 50 * i, .8, (RED, PETROL, OCHRE)[i], 3 * math.sin(t + i)) for i in range(3)]
+        if t > a:
+            rr = random.Random(5); baja = 1 - .55 * sm(b + 2.2, b + 4.5, t)
+            for i in range(330):
+                u = rr.random() ** .7; x = lerp(CX - 90, fr, u) + 22 * math.sin(t * 2.4 + i); y0 = min(cono(x), S + 130) if x < 860 else lerp(cono(860), S + 150, min(1, (x - 860) / 180)); al = (70 + 210 * min(1, u * 1.6) * min(1, g * 1.5)) * rr.random(); R_ = rr.uniform(36, 84) * (.6 + .6 * u) * min(1, (t - a) * 1.4); h = al / 280; c.drawCircle(x, y0 - al + 10 * math.cos(t * 3 + i), R_, P(mix(mix(0xE8602A, 0x4A3A38, min(1, h * 2.2 + .25 + .1 * (1 - g))), 0x8A7C74, rr.random() * .4), .95 * baja))
+    elif m == "corte": pueblo(60, 560, 6, 4); pueblo(1330, 1640, 4, 5); _nieva(c, t, int(150 * sm(a + .5, a + 3, t)), .55, 14)
+    elif m == "lodo":
+        F = 1230; c.save(); te and t > b and c.translate(5 * math.sin(t * 50), 0); ro = sm(b, b + 1.4, t); c.translate(F, S + 60); c.rotate(7 * ro); c.translate(0, 60 * ro); c.drawRect(R4(-190, -210, 230, 20), P(0xC98B62)); [c.drawPath(poly([(-190 + i * 105, -210), (-190 + i * 105, -270), (-85 + i * 105, -210)]), P(0x7A3324)) for i in range(4)]; [c.drawRect(RW(-160 + i * 76, -150, 42, 62), P(0xFFD27A if t < b else 0x3A2A22)) for i in range(5)]; c.drawPath(poly([(120, -210), (132, -520), (172, -520), (184, -210)]), P(0x9C5A40)); c.restore(); t < b + .5 and _humo(c, F + 152, S - 460, .5, t, 60, 300, 0x9A948C, 6, .6, 16); pueblo(1440, 1620, 2, 9)
+        if t > a:
+            X = lerp(CX + 60, 1560, sm(a, b + 1.6, t) ** 1.1); L = [x for x in range(CX + 40, int(X), 18)]; h = lambda x: (26 + 95 * sm(CX + 60, 1000, x)) * min(1, (X - x) / 130 + .25)
+            if len(L) > 3:
+                su = lambda x: min(cono(x), S + 40) - h(x) + 9 * math.sin(x / 34 - t * 9); c.drawPath(poly([(x, su(x)) for x in L] + [(L[-1] + 50, S + 90), (L[-1] - 20, S + 130)] + [(x, min(cono(x), S + 40) + 34 + 90 * sm(CX + 60, 1000, x) + 10 * math.sin(x / 50)) for x in L[::-1]]), P(shader=vgrad(300, 980, 0x8A5A38, 0x4E3222))); c.drawPath(smooth([(x, su(x)) for x in L]), P(0xC79A6A, stroke=9)); rr = random.Random(2)
+                for i in range(70): u = (rr.random() + t * .22) % 1; x = lerp(L[0], L[-1], u); y = su(x) + rr.uniform(-16, 90) * (.3 + .7 * u); c.drawCircle(x, y, rr.uniform(6, 25) * (.4 + u), P(rr.choice([0x3A2A22, 0x6E5A48, 0x9A8468])))
+                for i in range(12): c.drawCircle(X + rr.uniform(-60, 60), su(L[-1]) + rr.uniform(-50, 90), rr.uniform(14, 42), P(0xB99A78, .55)); u = (t * .5 + i / 12) % 1; c.drawCircle(lerp(L[0], L[-1], i / 12), su(lerp(L[0], L[-2], i / 12)) - 130 * u, 20 + 40 * u, P(FOAM, .3 * (1 - u)))
+    else:
+        pueblo(430, 1020, 8, 7); [_pino(c, x, S + 20 + (x % 40), 110, 0x4F7B4A, False) for x in (1120, 1260, 1390, 1560, 1700, 1850)]
+        for i, x in enumerate((1000, 1130, 1390, 1520)):
+            k = _pop(t, a + i * .4)
+            if not k: continue
+            y = cono(x); c.drawLine(x, y, x, y - 70 * k, P(0x20262A, stroke=9)); c.drawCircle(x, y - 78 * k, 16, P(RED)); [c.drawCircle(x, y - 78, 20 + 90 * u, P(FOAM, 1 - u, stroke=6)) for u in [((t * .7 + j / 3 + i * .2) % 1) for j in range(3)]]
+        c.drawRoundRect(R4(120, 150, 640, 400), 18, 18, P(0x080C10, .8)); L = [(140 + i * 4, 275 + (4 + 22 * math.exp(-(((i * 4 + t * 120) % 420 - 200) / 26) ** 2)) * math.sin(i * 1.9 + t * 5)) for i in range(121)]; c.drawPath(poly(L, False), P(0x8FE0A8, stroke=5)); text(c, p.get("texto", "VOLCÁN ACTIVO"), 380, 200, 40, OCHRE)
+    c.restore()
+    if p.get("cifra"): z = p["cifra"]; e = q(z["en"]); t > e and etiqueta(c, f"{z.get('antes', '')}{A.miles(z['hasta'] * min(1, (t - e) / 1.4))} {z['texto']}", 110, 190, _pop(t, e), 92)
+
+
 # ---------- puerto y explosión ----------
 def barco(c, t, d, p, q):
     """Carguero en un puerto nevado. Opciones: `choca` (otro barco), `fuego`, `corte` (se ve la carga, con `cargas`), `muelle` (deriva hasta él), `reloj` y `estalla`."""
@@ -467,19 +530,22 @@ def explosion(c, t, d, p, q):
 
 def onda(c, t, d, p, q):
     """La onda de choque barre una calle de casas de madera; quedan ruinas y fuego."""
-    a, b = q(p.get("llega", .8)), q(p.get("pasa", d * .35)); S = 840; fr = lerp(-250, 2350, (t - a) / (b - a)) if t > a else -999; po = sm(b, b + 1.5, t); c.save(); camara(c, lerp(1.0, 1.07, t / d), 960, 600, 13 * sm(a, a + .2, t) * (1 - sm(b, b + 1, t)), t); fondo(c, 0, S, mix(0x7E98A0, 0x4A4442, po), mix(0xDCDCD0, 0xC97A45, po)); nubes(c, t, 160, mix(FOAM, 0x6A6460, po), .7, 27, 7, 1.7, 12); r = random.Random(p.get("semilla", 14))
-    for i in range(24): x = -100 + i * 92; y = 640 + 24 * math.sin(i); col = r.choice([RED, 0x3F7C88, OCHRE, 0x8A6A4A]); _casita(c, x, y, .75, col) if x > fr else _escombros(c, x - 34, y, 70, 22, i, 0x6B4A3C)
-    c.drawPath(smooth([(x, 660 + 24 * math.sin(x / 200)) for x in range(-300, W + 340, 60)] + [(W + 340, H + 300), (-300, H + 300)], True), P(shader=vgrad(660, H, 0xE8EEF0, 0xAEBDC2))); po and [_humo(c, x, 660, .5, t, 60, 520, seed=x, a=.6 * po, n=20) for x in (260, 820, 1500)]
+    a, b = q(p.get("llega", .8)), q(p.get("pasa", d * .35)); S = 840; ni = p.get("nieve", True); nb = p.get("nube"); fr = lerp(-250, 2350, (t - a) / (b - a)) if t > a else -999; po = sm(b, b + 1.5, t); c.save(); camara(c, lerp(1.0, 1.07, t / d), 960, 600, 13 * sm(a, a + .2, t) * (1 - sm(b, b + 1, t)), t); fondo(c, 0, S, mix(0x7E98A0, 0x4A4442, po), mix(0xDCDCD0, 0xC97A45, po)); nubes(c, t, 160, mix(FOAM, 0x6A6460, po), .7, 27, 7, 1.7, 12); r = random.Random(p.get("semilla", 14))
+    for i in range(24): x = -100 + i * 92; y = 640 + 24 * math.sin(i); col = r.choice([RED, 0x3F7C88, OCHRE, 0x8A6A4A]); _casita(c, x, y, .75, col, ni) if x > fr else _escombros(c, x - 34, y, 70, 22, i, 0x6B4A3C)
+    c.drawPath(smooth([(x, 660 + 24 * math.sin(x / 200)) for x in range(-300, W + 340, 60)] + [(W + 340, H + 300), (-300, H + 300)], True), P(shader=vgrad(660, H, *((0xE8EEF0, 0xAEBDC2) if ni else (mix(0xC9A868, 0x8A7C6E, po), mix(0x8A6A40, 0x5A4E46, po)))))); po and [_humo(c, x, 660, .5, t, 60, 520, seed=x, a=.6 * po, n=20) for x in (260, 820, 1500)]
     for i in range(8):
         x = 60 + i * 262; col = r.choice([RED, 0x3F7C88, OCHRE, CREAM, 0x8A6A4A]); u = (fr - x) / 2600 * (b - a) if t > a else -1
-        if u <= 0: _casita(c, x, S + 30, 2.25, col, True, 0)
+        if u <= 0: _casita(c, x, S + 30, 2.25, col, ni, 0)
         else:
             _escombros(c, x - 110, S + 34, 220, 66 * min(1, u * 2), i + 40, mix(col, 0x7A5230, .6)); q0 = random.Random(i)
             for k in range(20):
                 w, v = q0.uniform(-.2, 1.1), q0.uniform(350, 900); X, Y = x + q0.uniform(-90, 90) + math.cos(w) * v * u, S - q0.uniform(20, 190) - math.sin(w) * v * u + 420 * u * u
-                if Y < S + 60 and u < 3: c.save(); c.translate(X, Y); c.rotate(q0.uniform(-400, 400) * u); c.drawRect(RW(-50, -9, q0.uniform(50, 120), 18), P(q0.choice([col, 0x7A5230, NIEVE]))); c.restore()
+                if Y < S + 60 and u < 3: c.save(); c.translate(X, Y); c.rotate(q0.uniform(-400, 400) * u); c.drawRect(RW(-50, -9, q0.uniform(50, 120), 18), P(q0.choice([col, 0x7A5230, NIEVE if ni else CREAM]))); c.restore()
             _polvo(c, x - 100, S, 220, u, 0xB9B0A4, i, .5); i % 3 == 0 and po > 0 and _fuego(c, x + 20, S + 10, .9 * po, t, i)
-    if a < t < b + .3: [c.drawPath(smooth([(fr - 60 * j + 90, -50), (fr - 60 * j + 190, 400), (fr - 60 * j + 130, 800), (fr - 60 * j, 1150)]), P(FOAM, .75 - j * .13, stroke=30 - j * 5, blur=6 if j else 3)) for j in range(5)]
+    if nb and t > a:  # nube ardiente: un frente de ceniza que rueda por la calle
+        r2 = random.Random(8); al = 1 - .78 * sm(b, b + 2.2, t)
+        for k in range(230): q1, q2 = r2.random(), r2.random(); X = fr - 1500 * q1 * q1 + 46 * math.sin(t * 3 + k); Y = 930 - 900 * q2 * (.35 + .65 * min(1, q1 * 3)) + 16 * math.cos(t * 4 + k); -200 < X < 2150 and c.drawCircle(X, Y, r2.uniform(50, 125), P(mix(mix(0xC8502A, HUMO, min(1, q1 * 4 + q2 * .7)), 0x8A8078, r2.random() * .35), al))
+    elif a < t < b + .3: [c.drawPath(smooth([(fr - 60 * j + 90, -50), (fr - 60 * j + 190, 400), (fr - 60 * j + 130, 800), (fr - 60 * j, 1150)]), P(FOAM, .75 - j * .13, stroke=30 - j * 5, blur=6 if j else 3)) for j in range(5)]
     vi = q(p.get("cristales", None))
     if vi is not None and t > vi - .7:
         g = sm(vi - .7, vi - .1, t); c.restore(); c.save(); c.translate(960, 540); c.scale(lerp(.4, 1, g), lerp(.4, 1, g)); c.drawRect(R4(-1200, -800, 1200, 800), P(0x120C0A, .72 * g)); c.drawRect(R4(-480, -400, 480, 400), P(0x6B4A2E)); u = t - vi; c.drawRect(R4(-440, -360, 440, 360), P(shader=vgrad(-360, 360, 0xE98234, 0xFFD27A) if u > 0 else vgrad(-360, 360, 0x8FB9C4, 0xDCE6E2))); q0 = random.Random(3); u < 0 and [c.drawLine(-400 + i * 190, 300, -240 + i * 190, -300, P(FOAM, .35, stroke=26)) for i in range(4)]
@@ -517,4 +583,4 @@ def arbol(c, t, d, p, q):
     _nieva(c, t, 150, .9, 16); c.restore(); p.get("texto") and etiqueta(c, p["texto"], 110, 180, _pop(t, q(p.get("texto_en", .6))), 72)
 
 
-PIEZAS_CIUDAD = {f.__name__: f for f in (lugar, ruta, derrumbe, ladrillo, pozo, luces, hipocentro, mina, servicios, replica, paracaidas, dos_edificios, rejilla, barco, cruce, telegrafo, tren_para, explosion, onda, ancla, arbol)}
+PIEZAS_CIUDAD = {f.__name__: f for f in (volcan, lugar, ruta, derrumbe, ladrillo, pozo, luces, hipocentro, mina, servicios, replica, paracaidas, dos_edificios, rejilla, barco, cruce, telegrafo, tren_para, explosion, onda, ancla, arbol)}

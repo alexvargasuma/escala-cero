@@ -8,6 +8,8 @@ Una escena se anima añadiendo `"anima"` en `video.json`. Se dibuja en CPU con s
 - Los rótulos admiten `"en": "texto"` en lugar de `"at"`.
 - `"golpes": [["texto", "impact|whoosh", volumen]]` añade sonido sincronizado.
 - Efectos de `sfx` disponibles: rumble, impact, whoosh, wind, water, crackle, siren, crumble, train, telegraph (uno desconocido se omite con aviso).
+- `volcan` (`modo`: `nube`, `corte`, `lodo`, `vigilado`; `empieza`, `llega`, `cifra`): erupción sobre una ciudad costera. Cada modo es una escena distinta.
+- Opciones para otras épocas y climas: `onda` con `nieve: false` y `nube: true` (nube ardiente); `derrumbe` con `piedra: true` (casas coloniales) y `fuego: true`; `lugar` con `islas: [[lon, lat, largo_km, ancho_km, giro]]` para islas pequeñas que el mapa no trae.
 - **Antes de encolar, obligatorio:** `python pipeline/comprobar_anima.py videos/<id>/video.json` (debe decir «todo correcto»).
 - Los Shorts numeran las escenas desde 1.
 - **Reutilizar antes que escribir código.** Los mapas se deforman al norte de 63° de latitud: ajusta la vista. Una pieza nueva solo si ninguna sirve, y con parámetros. No usar la misma pieza dos veces en un vídeo salvo con otro lugar y aspecto (regla: ninguna escena repetida).

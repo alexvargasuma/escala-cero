@@ -157,8 +157,9 @@ def ruta(c, t, d, p, q):
             if rb and t > rb: u = max(0, u - (t - rb) * .32)
             X, Y = B(u); _icono(c, X, Y, p.get("icono", "caja"), 1 if x1 >= x0 else -1, t)
         x, y = M.xy(*r["de"]); c.drawCircle(x, y, 13, P(PETROL)); c.drawCircle(x, y, 13, P(FOAM, stroke=4)); r.get("nombre") and text(c, r["nombre"], x + r.get("dx", 24), y + r.get("dy", 14), 46, FOAM, 1, r.get("lado", "l"), halo=0x103643)
-    D = p["destino"]; x, y = M.xy(*D["en"]); c.drawCircle(x, y, 15, P(RED)); c.drawCircle(x, y, 15, P(FOAM, stroke=5)); text(c, D["nombre"], x + D.get("dx", 28), y + D.get("dy", 16), 58, FOAM, 1, D.get("lado", "l"), halo=0x103643)
+    D = p["destino"]; x, y = M.xy(*D["en"])
     if rb and t > rb: k = _pop(t, rb); c.drawCircle(x, y, 190 * k, P(RED, .28)); c.drawCircle(x, y, 190 * k, P(RED, stroke=16)); etiqueta(c, p.get("rebota_texto", "RECHAZADA"), x, y - 215, k, 72, anchor="m")
+    c.drawCircle(x, y, 15, P(RED)); c.drawCircle(x, y, 15, P(FOAM, stroke=5)); text(c, D["nombre"], x + D.get("dx", 28), y + D.get("dy", 16), 58, FOAM, 1, D.get("lado", "l"), halo=0x103643)
     if p.get("nieve"): c.drawPaint(P(0xDDE6EA, .16)); _nieva(c, t, 220, .95, 110)
 
 

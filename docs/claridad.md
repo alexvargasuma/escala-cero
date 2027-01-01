@@ -20,4 +20,4 @@ Problema (21-dic): hay frases que no se entienden al oírlas una vez: saltos sin
 Ver `docs/voz-natural.md`.
 
 ## Animación (desde 29-dic-2026)
-Todo largo nuevo se anima por código: al terminar el guion, añade `anima` a 14-17 escenas siguiendo `docs/animacion.md` (personas de cerca, con imagen). Decisión de Alejandro.
+Todo largo nuevo se anima por código: al terminar el guion, añade `anima` a 14-17 escenas siguiendo `docs/animacion.md` y pasa `python pipeline/comprobar_anima.py videos/<id>/video.json` antes de encolar (personas de cerca, con imagen). Decisión de Alejandro.

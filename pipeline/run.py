@@ -174,7 +174,11 @@ def main(force_classic: bool = False) -> None:
     if use_new:
         import sfx
         mixwav = out / "mezcla.wav"
-        sfx.mix(wavs, durations, scenes, mixwav, mood=anim.get("music", "tension"), with_sound=bool(anim.get("sound")), events=events)
+        try:
+            sfx.mix(wavs, durations, scenes, mixwav, mood=anim.get("music", "tension"), with_sound=bool(anim.get("sound")), events=events)
+        except Exception as e:  # noqa: BLE001  (un fallo de efectos no debe tirar la versión animada)
+            print(f"AVISO: los efectos de sonido han fallado ({e!r}); se monta solo con la voz")
+            sfx.mix(wavs, durations, scenes, mixwav, with_sound=False)
         if anim.get("parallax"):
             assemble.mux_video_audio(clips, mixwav, final)
         else:

@@ -1,6 +1,6 @@
 """Sonido original generado por código: sin licencias ni derechos de terceros.
 
-Efectos (retumbar, impacto, viento, agua, crepitar, sirena, whoosh) y una base musical
+Efectos (retumbar, impacto, viento, agua, crepitar, sirena, derrumbe, tren, telégrafo, whoosh) y una base musical
 ambiental. Todo se sintetiza con numpy, así que se puede usar comercialmente sin atribución.
 """
 import subprocess
@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-CONTINUOUS = {"rumble", "wind", "water", "crackle", "siren"}
+CONTINUOUS = {"rumble", "wind", "water", "crackle", "siren", "train"}
 
 
 def _rng(seed: str):
@@ -82,7 +82,36 @@ def make(kind: str, dur: float, seed: str = "") -> np.ndarray:
         x = np.sin(2 * np.pi * np.cumsum(f) / SR)
         x = _filter(x, 300, 2500)
         return _norm(x, 0.35) * _env(n, 0.6)
-    raise ValueError(f"Efecto desconocido: {kind}")
+    if kind == "crumble":  # derrumbe: cascotes sobre un fondo grave que se apaga
+        n = int(min(dur, 4.0) * SR)
+        t = np.arange(n) / SR
+        x = np.zeros(n)
+        idx = (n * r.random(int(120 * n / SR)) ** 1.6).astype(int)
+        x[idx] = r.uniform(0.2, 1.0, len(idx)) * r.choice([-1, 1], len(idx))
+        x = _norm(_filter(x, 90, 1400)) + 0.8 * _norm(_filter(r.standard_normal(n), 35, 220))
+        return _norm(x * np.exp(-t * 0.9) * np.minimum(1, t / 0.05), 0.85) * _env(n, 0.04)
+    if kind == "train":  # traqueteo sobre raíles y vapor
+        x = 0.35 * _norm(_filter(r.standard_normal(n), 60, 500))
+        g = np.exp(-np.arange(int(0.09 * SR)) / (0.02 * SR)) * _filter(r.standard_normal(int(0.09 * SR)), 120, 1500)
+        for k in np.arange(0, dur, 0.62):
+            for off, v in ((0, 1.0), (0.14, 0.7)):
+                a = int((k + off) * SR)
+                if a + len(g) < n:
+                    x[a:a + len(g)] += g * v
+        return _norm(x, 0.5) * _env(n, 0.6)
+    if kind == "telegraph":  # pulsos cortos y largos
+        n = int(min(dur, 5.0) * SR)
+        x = np.zeros(n)
+        a = int(0.2 * SR)
+        while True:
+            m = int((0.07 if r.random() < 0.6 else 0.2) * SR)
+            if a + m >= n:
+                break
+            x[a:a + m] = np.sin(2 * np.pi * 620 * np.arange(m) / SR) * _env(m, 0.006)
+            a += m + int(0.09 * SR * (1 if r.random() < 0.75 else 3))
+        return _norm(x, 0.3)
+    print(f"AVISO: efecto de sonido desconocido «{kind}»; se omite")  # un sonido nunca tumba la versión animada
+    return np.zeros(int(0.1 * SR))
 
 
 def music(dur: float, mood: str = "tension") -> np.ndarray:

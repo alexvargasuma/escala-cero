@@ -7,6 +7,8 @@ Una escena se anima añadiendo `"anima"` en `video.json`. Se dibuja en CPU con s
 - Los tiempos son un trozo literal de la narración (`"rompe": "se sueltan"`) o segundos. La acción ocurre cuando la voz llega ahí.
 - Los rótulos admiten `"en": "texto"` en lugar de `"at"`.
 - `"golpes": [["texto", "impact|whoosh", volumen]]` añade sonido sincronizado.
+- Efectos de `sfx` disponibles: rumble, impact, whoosh, wind, water, crackle, siren, crumble, train, telegraph (uno desconocido se omite con aviso).
+- **Antes de encolar, obligatorio:** `python pipeline/comprobar_anima.py videos/<id>/video.json` (debe decir «todo correcto»).
 - Los Shorts numeran las escenas desde 1.
 - **Reutilizar antes que escribir código.** Los mapas se deforman al norte de 63° de latitud: ajusta la vista. Una pieza nueva solo si ninguna sirve, y con parámetros. No usar la misma pieza dos veces en un vídeo salvo con otro lugar y aspecto (regla: ninguna escena repetida).
 

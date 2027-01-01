@@ -391,94 +391,103 @@
  },
  {
   "nombre": "tangshan-1976_09-11",
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "modelo": "gemini-3.8-flash",
   "error": null,
   "nota": 7,
-  "resumen": "La narración es clara y coherente con las ilustraciones que recrean el terremoto de Tangshan. Sin embargo, la voz sintética mantiene un tono demasiado plano y neutro para la gravedad y dramatismo de los hechos.",
+  "resumen": "El vídeo explica de forma clara y visualmente efectiva el devastador terremoto de Tangshan de 1976. Aunque la animación y la mezcla sonora acompañan bien el ritmo del relato, la locución presenta la cadencia característica de una voz sintética.",
   "fidelidad": null,
   "problemas": []
  },
  {
   "nombre": "tangshan-1976_05-07",
-  "fecha": "2026-12-31",
-  "modelo": "gemini-3.8-flash",
+  "fecha": "2027-01-01",
+  "modelo": "gemini-3.5-flash",
   "error": null,
-  "nota": 6.8,
-  "resumen": "La locución es clara y comprensible, aunque presenta la cadencia monótona característica de una voz sintética generada por IA. A nivel visual, las ilustraciones ilustran bien la narración excepto en la escena de los animales, donde las ratas presentan deformidades anatómicas evidentes.",
+  "nota": 7,
+  "resumen": "El vídeo presenta una animación sencilla pero adecuadamente sincronizada con el relato narrativo. La locución es clara y legible, aunque se nota un origen sintético que resta emotividad al relato.",
   "fidelidad": null,
   "problemas": [
    {
-    "tipo": "imagen_no_cuadra",
-    "t": "00:16",
-    "cita": "las ratas corrían en grupo",
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "Sin embargo, la naturaleza había dado señales.",
     "gravedad": "media",
-    "confianza": 0.95,
-    "propuesta": "Regenerar la ilustración de las ratas, ya que tienen cuerpo de escarabajo con patas de insecto y cola de roedor debido a un artefacto de generación de IA."
+    "confianza": 0.9,
+    "propuesta": "Utilizar voces humanas o ajustar los parámetros de entonación de la voz sintética para darle más dramatismo al relato."
    }
   ]
  },
  {
   "nombre": "tangshan-1976_12-13",
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 6.8,
-  "resumen": "La narración se comprende con claridad y la ambientación visual acompaña adecuadamente el relato del desastre. No obstante, la voz en off presenta una cadencia sintética evidente y las figuras humanas en la animación exhiben leves deformaciones características de generación automática.",
-  "fidelidad": null,
-  "problemas": []
- },
- {
-  "nombre": "tangshan-1976_15-17",
-  "fecha": "2026-12-31",
-  "modelo": "gemini-3.8-flash",
-  "error": null,
-  "nota": 6.8,
-  "resumen": "El fragmento narra con claridad histórica el despliegue tras el terremoto y el impacto de la fuerte réplica. Sin embargo, la locución es marcadamente sintética y resta peso dramático al trágico relato.",
+  "nota": 6.5,
+  "resumen": "El vídeo combina animación explicativa clara y ritmo adecuado. Sin embargo, a mitad del metraje cambia bruscamente la voz del narrador por otra completamente distinta y con tono sintético.",
   "fidelidad": null,
   "problemas": [
    {
     "tipo": "voz_robotica",
-    "t": "00:00",
-    "cita": "El gobierno envió a unos 100.000 soldados...",
-    "gravedad": "media",
+    "t": "00:12",
+    "cita": "Al amanecer, los supervivientes salieron a la calle...",
+    "gravedad": "alta",
     "confianza": 0.95,
-    "propuesta": "Utilizar un locutor humano o enriquecer la modulación y emotividad del sintetizador de voz para transmitir el tono dramático del documental."
+    "propuesta": "Mantener la misma voz durante todo el vídeo; en el segundo 12 se cambia de golpe a un narrador distinto y notablemente más sintético."
+   }
+  ]
+ },
+ {
+  "nombre": "tangshan-1976_15-17",
+  "fecha": "2027-01-01",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 6.8,
+  "resumen": "El vídeo explica de forma clara y concisa el rechazo de ayuda internacional y la réplica del sismo de Tangshan en 1976. Aunque la sincronización y los recursos gráficos acompañan bien el relato, la narración utiliza una voz sintética con entonación monótona.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:18",
+    "cita": "una nueva sacudida, de magnitud superior a 7, golpeó la zona",
+    "gravedad": "media",
+    "confianza": 0.85,
+    "propuesta": "Modular la entonación y la pausa tras 'magnitud superior a 7' para darle un tono de dramatismo más orgánico y humano."
    }
   ]
  },
  {
   "nombre": "tangshan-1976",
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "modelo": "gemini-3.8-flash",
   "error": null,
-  "nota": 6.8,
-  "resumen": "El relato histórico y la dicción son claros y precisos, siguiendo la cronología del desastre de Tangshan con corrección. Sin embargo, la locución sintética carece de la carga dramática necesaria para una tragedia de esta escala y aparecen algunas ilustraciones con artefactos de IA o metáforas visuales excesivamente surrealistas.",
-  "fidelidad": 0.997,
+  "nota": 7.0,
+  "resumen": "El documental mantiene un ritmo narrativo claro y una animación 2D predominantemente eficaz, con una sincronización de efectos sonoros muy correcta. Sin embargo, la voz sintética carece de dramatismo en momentos clave y se intercalan ilustraciones generadas por IA que rompen el estilo visual, además de presentar una errata en el mapa.",
+  "fidelidad": 0.998,
   "problemas": [
    {
-    "tipo": "voz_robotica",
-    "t": "00:00",
-    "cita": "A las 3:42 de la madrugada...",
+    "tipo": "imagen_no_cuadra",
+    "t": "00:42",
+    "cita": "Ilustración de pasillo con funcionarios",
     "gravedad": "media",
     "confianza": 0.95,
-    "propuesta": "La voz es un sintetizador TTS con cadencia monótona y plana. Conviene utilizar un locutor humano o ajustar la modulación para transmitir la tensión y gravedad de la catástrofe."
+    "propuesta": "La imagen generada por IA tiene rostros y manos deformadas y rompe con el estilo de animación vectorial 'flat' del resto del vídeo; unificar el estilo con ilustraciones planas vectoriales."
    },
    {
     "tipo": "imagen_no_cuadra",
-    "t": "02:58",
-    "cita": "Sobre/carta gigante en primer plano frente a los soldados en fila",
+    "t": "02:06",
+    "cita": "Mano emergiendo de la cama entre escombros",
     "gravedad": "media",
     "confianza": 0.9,
-    "propuesta": "Aparece un sobre de correo recortado y flotando en la esquina inferior derecha como metáfora visual forzada de la carta de rechazo internacional. Sustituir por una ilustración más integrada de ayuda humanitaria o diplomática."
+    "propuesta": "La mano generada por IA tiene anatomía deforme y contrasta fuertemente con la estética bidimensional del vídeo; ilustrar la escena con el mismo estilo de dibujo plano."
    },
    {
     "tipo": "imagen_no_cuadra",
-    "t": "03:47",
-    "cita": "Desierto infinito cubierto de camas con un soldado en medio",
-    "gravedad": "media",
-    "confianza": 0.8,
-    "propuesta": "La escena es excesivamente surrealista y desentona con el tono documental del resto del vídeo. Sustituir por una vista de cementerio conmemorativo, ruinas o listas de fallecidos."
+    "t": "03:10",
+    "cita": "Rótulo en el mapa: 'TAI GSHAN'",
+    "gravedad": "alta",
+    "confianza": 1.0,
+    "propuesta": "Corregir la errata en la etiqueta del mapa; debe decir 'TANGSHAN' en lugar de 'TAI GSHAN'."
    }
   ]
  }

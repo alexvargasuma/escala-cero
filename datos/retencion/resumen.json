@@ -1,7 +1,31 @@
 {
- "actualizado": "2027-01-01T15:28:33.998490Z",
+ "actualizado": "2027-01-02T14:10:45.954622Z",
  "umbral_s3": 15.0,
  "videos": [
+  {
+   "id": "IoBGmt3DMeg",
+   "titulo": "De las 45 personas que subieron al vuelo, 16 vuelven a casa #Shorts",
+   "publicado": "2027-01-02",
+   "duracion_s": 25,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "_p-e7rnw4xs",
+   "titulo": "Un error de 3 minutos estrelló este avión en los Andes con 45 personas #Shorts",
+   "publicado": "2027-01-01",
+   "duracion_s": 33,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "KnTwJBtteE4",
+   "titulo": "El peor año para estar vivo: 18 meses casi sin sol (año 536)",
+   "publicado": "2027-01-01",
+   "duracion_s": 273,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
   {
    "id": "M1kjpEnSXU4",
    "titulo": "Un avión, 45 personas y 72 días en la nieve: solo 16 volvieron a casa #Shorts",
@@ -71,8 +95,11 @@
    "titulo": "Anunciaron olas de 6 metros y el agua subió hasta 40 #Shorts",
    "publicado": "2026-12-30",
    "duracion_s": 23,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": -18.8,
+   "alerta_s3": false,
+   "final_pct": 18.8
   },
   {
    "id": "bz-sd8l-02Q",
@@ -110,15 +137,18 @@
    "estado": "ok",
    "perdida_s3": -29.2,
    "alerta_s3": false,
-   "final_pct": 46.6
+   "final_pct": 47.1
   },
   {
    "id": "F8om1N_ViCI",
    "titulo": "El agua subió 40 metros: el tsunami que superó los muros de Japón (2011)",
    "publicado": "2026-12-28",
    "duracion_s": 272,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 0.4,
+   "alerta_s3": false,
+   "final_pct": 33.3
   },
   {
    "id": "qw6iOPJ-Rzc",
@@ -149,9 +179,9 @@
    "duracion_s": 26,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -34.8,
+   "perdida_s3": -35.0,
    "alerta_s3": false,
-   "final_pct": 45.3
+   "final_pct": 45.9
   },
   {
    "id": "PLuQUt0j9CI",
@@ -203,9 +233,9 @@
    "duracion_s": 28,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -5.9,
+   "perdida_s3": 0.0,
    "alerta_s3": false,
-   "final_pct": 41.2
+   "final_pct": 36.8
   },
   {
    "id": "mO-IUkWr02Y",
@@ -236,9 +266,9 @@
    "duracion_s": 25,
    "puntos": 100,
    "estado": "ok",
-   "perdida_s3": -157.9,
+   "perdida_s3": -151.1,
    "alerta_s3": false,
-   "final_pct": 172.7
+   "final_pct": 166.3
   },
   {
    "id": "7oddNTCzEBY",
@@ -311,6 +341,22 @@
    "final_pct": 45.8
   },
   {
+   "id": "n60IOlEiSV4",
+   "titulo": "Una ola de melaza a 56 km/h: la gente no pudo huir #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 28,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
+   "id": "bvmQXC9nD34",
+   "titulo": "La inundación más absurda de la historia: 8 metros de melaza y 21 muertos #Shorts",
+   "publicado": "2026-12-23",
+   "duracion_s": 17,
+   "puntos": 0,
+   "estado": "sin datos suficientes (poca audiencia todavía)"
+  },
+  {
    "id": "5dWQzgo1rAY",
    "titulo": "El cielo rojo de «El grito» podría ser de Krakatoa #Shorts",
    "publicado": "2026-12-23",
@@ -326,8 +372,11 @@
    "titulo": "Omayra resistió 60 horas atrapada en el lodo de Armero #Shorts",
    "publicado": "2026-12-23",
    "duracion_s": 14,
-   "puntos": 0,
-   "estado": "sin datos suficientes (poca audiencia todavía)"
+   "puntos": 100,
+   "estado": "ok",
+   "perdida_s3": 0.0,
+   "alerta_s3": false,
+   "final_pct": 50.0
   },
   {
    "id": "kAu5gsFwDbM",

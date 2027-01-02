@@ -1580,7 +1580,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "G4TRy0wBCNc",
+   "slot": "2027-01-04T15:00:00Z",
+   "subido_el": "2027-01-02T00:53:25Z"
   },
   {
    "id": "ano-536_09-11",
@@ -1600,7 +1603,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "u_Y_BU_0ivA",
+   "slot": "2027-01-05T07:30:00Z",
+   "subido_el": "2027-01-02T00:53:25Z"
   },
   {
    "id": "ano-536_15-17",
@@ -1660,7 +1666,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "ByOgJcUtcL8",
+   "slot": "2027-01-04T18:00:00Z",
+   "subido_el": "2027-01-02T00:53:25Z"
   },
   {
    "id": "ano-536_12-14",
@@ -1680,7 +1689,10 @@
    "manual": true,
    "voz": "Iapetus",
    "no_antes": "2027-01-01T19:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "yt_id": "6wU5PqSZf2g",
+   "slot": "2027-01-05T15:00:00Z",
+   "subido_el": "2027-01-02T00:53:25Z"
   },
   {
    "id": "ano-536_01-02",

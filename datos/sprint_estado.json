@@ -1,14 +1,14 @@
 {
- "dia": 18,
+ "dia": 19,
  "semana": 3,
  "shorts_publicados_desde_inicio": 33,
  "meta_acumulada_shorts": 70,
- "shorts_en_cola": 24,
- "shorts_programados": 8,
- "vistas_shorts_total": 3718,
- "media_vistas_short": 112.7,
- "mediana_vistas_short": 29,
- "suscriptores": 26,
+ "shorts_en_cola": 20,
+ "shorts_programados": 10,
+ "vistas_shorts_total": 3711,
+ "media_vistas_short": 112.5,
+ "mediana_vistas_short": 30,
+ "suscriptores": 27,
  "meta_semana": {
   "n": 3,
   "hasta": "2027-01-04",
@@ -31,12 +31,12 @@
   {
    "id": "JhzRBTeGJ9k",
    "titulo": "La ola más rápida de la Tierra: 800 km/h, como un avión de pasajeros #Shorts",
-   "vistas": 584
+   "vistas": 583
   },
   {
    "id": "Dr8NXGb0OlA",
    "titulo": "El peor accidente de tren de la historia: 1.700 muertos arrastrados por una ola #Shorts",
-   "vistas": 371
+   "vistas": 383
   },
   {
    "id": "p-cf7pRIFSc",
@@ -47,7 +47,7 @@
  "vistas_por_voz": {
   "Iapetus": {
    "shorts": 33,
-   "media": 112.7
+   "media": 112.5
   }
  }
 }

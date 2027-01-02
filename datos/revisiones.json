@@ -490,5 +490,73 @@
     "propuesta": "Corregir la errata en la etiqueta del mapa; debe decir 'TANGSHAN' en lugar de 'TAI GSHAN'."
    }
   ]
+ },
+ {
+  "nombre": "halifax-1917_13-15",
+  "fecha": "2027-01-02",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "La narración y la animación tienen un ritmo adecuado y explican con claridad los hechos de la explosión de Halifax. No obstante, se aprecia una incorrección gramatical en la locución y una cadencia ligeramente sintética en el audio.",
+  "fidelidad": null,
+  "problemas": [
+   {
+    "tipo": "frase_confusa",
+    "t": "00:23",
+    "cita": "se hicieron añicos y hirieron a las personas",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "Corregir la conjunción por cacofonía: en español debe decirse 'e hirieron' en lugar de 'y hirieron'."
+   }
+  ]
+ },
+ {
+  "nombre": "halifax-1917_11-12",
+  "fecha": "2027-01-02",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.0,
+  "resumen": "La narración y el diseño sonoro acompañan adecuadamente a la animación explicativa, manteniéndose clara y bien sincronizada. No obstante, la locución presenta cadencias sintéticas y carece de la emoción dramática que requiere el relato histórico.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "halifax-1917_08-09",
+  "fecha": "2027-01-02",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.5,
+  "resumen": "El fragmento narra de forma clara y concisa la evacuación de la tripulación del Mont-Blanc y la reacción desprevenida de los habitantes de Halifax. La locución sintética tiene una dicción comprensible, aunque mantiene la cadencia algo rígida característica de las voces generadas por IA.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "halifax-1917_16-17",
+  "fecha": "2027-01-02",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7.0,
+  "resumen": "La narración es clara y las animaciones ilustran adecuadamente los datos de la explosión de Halifax y la onda expansiva. No obstante, la voz es generada por IA y mantiene un tono algo plano y uniforme para la gravedad de los hechos narrados.",
+  "fidelidad": null,
+  "problemas": []
+ },
+ {
+  "nombre": "halifax-1917",
+  "fecha": "2027-01-02",
+  "modelo": "gemini-3.8-flash",
+  "error": null,
+  "nota": 7,
+  "resumen": "El documental está muy bien editado y estructurado cronológicamente, con efectos de sonido cuidados y buen ritmo divulgativo. Sin embargo, la locución es claramente sintética (TTS) con una entonación lineal poco emotiva ante la tragedia, y se introduce una imagen generada por IA que rompe la coherencia gráfica del resto de la animación.",
+  "fidelidad": 0.997,
+  "problemas": [
+   {
+    "tipo": "voz_robotica",
+    "t": "00:00",
+    "cita": "locución general del vídeo",
+    "gravedad": "media",
+    "confianza": 0.95,
+    "propuesta": "La voz sintética mantiene una cadencia monótona y carece de modulación emocional en los momentos de mayor impacto dramático (la explosión o el número de víctimas). Grabar con un locutor humano o ajustar las curvas de prosodia."
+   }
+  ]
  }
 ]
